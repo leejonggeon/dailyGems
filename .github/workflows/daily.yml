@@ -1,0 +1,29 @@
+# GitHub에 올려 매일 자동 수집 + GitHub Pages로 공개하려면 사용하세요.
+# Settings > Secrets > Actions 에 DATA_GO_KR_KEY 등록 (선택),
+# Settings > Pages > Source: "Deploy from a branch" / main / (root)
+name: daily-collect
+on:
+  schedule:
+    - cron: "0 22 * * *"   # 매일 07:00 KST
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  collect:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Collect
+        env:
+          DATA_GO_KR_KEY: ${{ secrets.DATA_GO_KR_KEY }}
+        run: python -X utf8 collector/collect.py
+      - name: Commit data
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add data
+          git diff --cached --quiet || git commit -m "data: $(TZ=Asia/Seoul date +%F)"
+          git push
