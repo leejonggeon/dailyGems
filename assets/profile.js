@@ -9,7 +9,8 @@
  */
 window.Profile = (function () {
   "use strict";
-  const KEY = "alzza.profile.v2";
+  const KEY = "alzza.profile.v3", OLD_KEY = "alzza.profile.v2";
+  const R = window.Regions;
   const DEFAULT = {
     on: false, home: "", metro: ["서울", "경기", "인천"], allRegions: false,
     household: 1, age: "30대 초중반", kids: "",
@@ -18,25 +19,11 @@ window.Profile = (function () {
   };
   const AGE_BANDS = [["20대", 20], ["30대 초중반", 30], ["30대 후반", 37], ["40대 초반", 40], ["40대 중반", 44], ["40대 후반", 47], ["50대", 50], ["60대 이상", 60]];
   const METRO_ALL = ["서울", "경기", "인천"];
-  // 화면에서 고르는 관심 지역. 광역시·특별자치시는 둘러싼 도에 포함한다 (PARENT). 제주는 '전국'에서만 보인다.
-  const REGION_OPTIONS = ["서울", "경기", "인천", "강원", "충남", "충북", "경북", "경남", "전북", "전남"];
-  const PARENT = { 부산: "경남", 울산: "경남", 대구: "경북", 광주: "전남", 대전: "충남", 세종: "충남" };
-  const groupOf = (r) => PARENT[r] || r;
-  // 제목에서 지역을 알아보는 단어. 하나라도 걸리면 그 지역 소식으로 본다.
-  const REGIONS = {
-    서울: ["서울", "송파", "강남", "서초", "강동", "마포", "용산", "성동", "노원", "강북", "동작", "영등포", "양천", "위례", "잠실", "둔촌"],
-    경기: ["경기", "과천", "성남", "하남", "수원", "용인", "고양", "안양", "화성", "평택", "파주", "김포", "남양주", "의왕", "광명", "구리",
-      "시흥", "안산", "부천", "오산", "의정부", "양주", "동탄", "판교", "분당", "일산", "광교", "다산", "별내", "위례"],
-    인천: ["인천", "송도", "청라", "검단", "영종"],
-    강원: ["강원", "춘천", "원주", "강릉", "속초"],
-    충남: ["충남", "천안", "아산", "당진", "서산", "대전", "세종"],
-    충북: ["충북", "청주", "충주", "제천"],
-    경북: ["경북", "포항", "구미", "경산", "대구"],
-    경남: ["경남", "창원", "김해", "진주", "거제", "부산", "울산"],   // '양산'은 대량생산 뜻과 겹쳐 제외
-    전북: ["전북", "전주", "익산", "군산"],
-    전남: ["전남", "목포", "여수", "순천", "광양"],   // 광주는 regionsIn 에서 따로 ('경기 광주'와 구분)
-    제주: ["제주"],
-  };
+  // v2 화면은 광역시를 도에 묶어 골랐다(부산·울산→경남 등). v3 로 옮길 때 묶여 있던 광역시도 함께 선택해 준다.
+  const V2_PARENT = { 경남: ["부산", "울산"], 경북: ["대구"], 전남: ["광주"], 충남: ["대전", "세종"] };
+  // 청약홈 단지명 → 지역. 기사 제목에 단지명이 나오면 그 공고의 지역으로 본다 (collect.py attach_related_news 와 같은 정규화)
+  const NAME_TRIM = /\(.*?\)|\[.*?\]|[\s'"‘’“”·]/g;
+  let complexes = [];
   // 이 표현이 있으면 폭넓게 신청 가능한 소식으로 보고 '대상 불일치'로 숨기지 않는다
   const KEEP = ["다자녀", "분양정보", "일반공급", "무순위", "1순위", "가점", "무주택", "생애최초", "전 연령", "누구나"];
   // 부부합산 연소득 상한(만원, 4인 가구 기준 대략치 — 제도 개편으로 달라질 수 있음). 소득이 이보다 높으면 신청 불가로 본다.
@@ -51,12 +38,19 @@ window.Profile = (function () {
   let onChange = () => {};
 
   function load() {
-    try { return Object.assign({}, DEFAULT, JSON.parse(localStorage.getItem(KEY)) || {}); } catch { return Object.assign({}, DEFAULT); }
+    try {
+      let saved = JSON.parse(localStorage.getItem(KEY));
+      if (!saved) {
+        saved = JSON.parse(localStorage.getItem(OLD_KEY));
+        if (saved && Array.isArray(saved.metro)) saved.metro = [...new Set(saved.metro.flatMap((r) => [r, ...(V2_PARENT[r] || [])]))];
+      }
+      return Object.assign({}, DEFAULT, saved || {});
+    } catch { return Object.assign({}, DEFAULT); }
   }
   function save() { try { localStorage.setItem(KEY, JSON.stringify(p)); } catch { /* ignore */ } }
 
   const ageMin = () => (AGE_BANDS.find(([l]) => l === p.age) || [0, 0])[1];
-  const selected = () => new Set(p.allRegions ? Object.keys(REGIONS) : p.metro);
+  const selected = () => new Set(p.allRegions ? R.ALL : p.metro);
   const isHot = (s) => p.hotScore > 0 && (hot.get(s.id) || 0) >= p.hotScore;
   const kidAges = () => String(p.kids || "").split(/[^\d]+/).filter(Boolean).map(Number);
 
@@ -86,11 +80,10 @@ window.Profile = (function () {
     return w;
   }
 
+  /** 텍스트의 지역: 지역 사전 + 청약홈 단지명 */
   function regionsIn(text) {
-    text = text.replace(/원주민|대전환/g, "");   // 지명과 겹치는 일반 단어
-    const hit = Object.keys(REGIONS).filter((r) => REGIONS[r].some((w) => text.includes(w)));
-    if (text.includes("광주") && !text.includes("경기")) hit.push("전남");   // '경기 광주'와 구분
-    if (text.includes("수도권")) hit.push(...METRO_ALL);
+    const hit = R.detect(text), flat = text.replace(NAME_TRIM, "");
+    complexes.forEach(([key, region]) => { if (flat.includes(key) && !hit.includes(region)) hit.push(region); });
     return hit;
   }
 
@@ -113,7 +106,7 @@ window.Profile = (function () {
 
   function sub(s) {
     if (!p.on) return null;
-    if (!p.allRegions && s.region && !selected().has(groupOf(s.region))) return "region";
+    if (!p.allRegions && s.region && !selected().has(s.region)) return "region";
     const r = reason(s.name || "");
     if (r && r !== "region") return r;
     const sizes = (s.models || []).map(areaOf).filter((a) => a > 0);
@@ -161,6 +154,8 @@ window.Profile = (function () {
   /** 렌더링 전에 호출: 시장 관심도를 공고와 연결 */
   function setData(data) {
     hot = new Map((data.interest || []).filter((r) => r.ref && r.ref.startsWith("a-")).map((r) => [r.ref.slice(2), r.score]));
+    complexes = (data.subscriptions || []).filter((s) => s.region && R.ALL.includes(s.region))
+      .map((s) => [String(s.name || "").replace(NAME_TRIM, ""), s.region]).filter(([key]) => key.length >= 4);
   }
 
   /** 화면에 표시 중인 데이터 중 숨겨진 건수 */
@@ -176,11 +171,19 @@ window.Profile = (function () {
   }
 
   /** 요약용 관심 지역 표시: 4곳 이상이면 '서울·경기·인천 외 N' */
-  const regionLabel = () => p.allRegions ? "전국" : p.metro.length > 3 ? `${p.metro.slice(0, 3).join("·")} 외 ${p.metro.length - 3}` : p.metro.join("·");
+  /** 관심 지역 표시: 권역이 통째로 선택되면 권역 이름으로 줄인다 (예: 수도권·부산·대구) */
+  function regionNames() {
+    if (p.allRegions) return ["전국"];
+    return R.GROUPS.flatMap(([g, list]) => {
+      const on = list.filter((r) => p.metro.includes(r));
+      return list.length > 1 && on.length === list.length ? [g] : on;
+    });
+  }
+  const regionLabel = () => { const n = regionNames(); return n.length > 4 ? `${n.slice(0, 3).join("·")} 외 ${n.length - 3}` : n.join("·"); };
   const esc = (s) => String(s).replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
 
   function rulesHtml() {
-    const sel = p.allRegions ? "전국" : (p.metro.join("·") || "선택 없음");
+    const sel = regionNames().join("·") || "선택 없음";
     const ex = excludeWords(), hard = hardWords(), sc = score();
     const hardTxt = hard.length ? hard.map(([w, r]) => `'${esc(w)}'(${REASON_LABEL[r]})`).join(" ") : "없음";
     return `<li><b>지역</b> ${esc(sel)} 밖의 공고·기사를 숨김${p.allRegions ? " (전국 선택 시 지역 필터 꺼짐)" : ""}</li>
@@ -210,10 +213,11 @@ window.Profile = (function () {
           ${num("incomeEok", "부부합산 연소득(억 원)", 'min="0" max="50" step="0.1"')}
           ${num("areaMin", "희망 전용면적(㎡ 이상)", 'min="0" max="300"')}
           ${num("hotScore", "관심도 N점↑는 평형 무관(0=끔)", 'min="0" max="100"')}
-          <fieldset><legend>관심 지역</legend>
-            ${REGION_OPTIONS.map((r) => `<label class="chk"><input type="checkbox" name="metro" value="${r}">${r}</label>`).join("")}
-            <label class="chk"><input type="checkbox" name="allRegions">전국</label></fieldset>
-          <div class="prof-actions"><button type="submit" class="primary">저장</button><button type="button" id="profReset">기본값(내 정보)으로</button></div>
+          <fieldset class="regions"><legend>관심 지역 <small>권역 이름을 누르면 한꺼번에 선택·해제</small></legend>
+            ${R.GROUPS.map(([g, list]) => `<div class="region-row"><button type="button" class="region-group" data-group="${g}">${g}</button>
+              ${list.map((r) => `<label class="chk"><input type="checkbox" name="metro" value="${r}">${r}</label>`).join("")}</div>`).join("")}
+            <label class="chk"><input type="checkbox" name="allRegions">전국 (지역 필터 끄기)</label></fieldset>
+          <div class="prof-actions"><button type="submit" class="primary">저장</button><button type="button" id="profReset">기본값으로</button></div>
         </form>
         <ul class="prof-rules" id="profRules"></ul>
       </details>
@@ -247,6 +251,10 @@ window.Profile = (function () {
       });
       save(); fill(); onChange();
     });
+    f.querySelectorAll(".region-group").forEach((b) => b.addEventListener("click", () => {
+      const boxes = [...b.parentElement.querySelectorAll("[name=metro]")], on = !boxes.every((c) => c.checked);
+      boxes.forEach((c) => (c.checked = on));
+    }));
     el.querySelector("#profReset").addEventListener("click", () => { p = Object.assign({}, DEFAULT); save(); fill(); onChange(); });
     el.querySelector("#profOn").addEventListener("change", (e) => { p.on = e.target.checked; save(); fill(); onChange(); });
   }
