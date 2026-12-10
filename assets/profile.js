@@ -18,15 +18,24 @@ window.Profile = (function () {
   };
   const AGE_BANDS = [["20대", 20], ["30대 초중반", 30], ["30대 후반", 37], ["40대 초반", 40], ["40대 중반", 44], ["40대 후반", 47], ["50대", 50], ["60대 이상", 60]];
   const METRO_ALL = ["서울", "경기", "인천"];
+  // 화면에서 고르는 관심 지역. 광역시·특별자치시는 둘러싼 도에 포함한다 (PARENT). 제주는 '전국'에서만 보인다.
+  const REGION_OPTIONS = ["서울", "경기", "인천", "강원", "충남", "충북", "경북", "경남", "전북", "전남"];
+  const PARENT = { 부산: "경남", 울산: "경남", 대구: "경북", 광주: "전남", 대전: "충남", 세종: "충남" };
+  const groupOf = (r) => PARENT[r] || r;
   // 제목에서 지역을 알아보는 단어. 하나라도 걸리면 그 지역 소식으로 본다.
   const REGIONS = {
     서울: ["서울", "송파", "강남", "서초", "강동", "마포", "용산", "성동", "노원", "강북", "동작", "영등포", "양천", "위례", "잠실", "둔촌"],
     경기: ["경기", "과천", "성남", "하남", "수원", "용인", "고양", "안양", "화성", "평택", "파주", "김포", "남양주", "의왕", "광명", "구리",
       "시흥", "안산", "부천", "오산", "의정부", "양주", "동탄", "판교", "분당", "일산", "광교", "다산", "별내", "위례"],
     인천: ["인천", "송도", "청라", "검단", "영종"],
-    부산: ["부산"], 대구: ["대구"], 광주: [], 대전: ["대전"], 울산: ["울산"], 세종: ["세종"],
-    강원: ["강원"], 충북: ["충북", "청주"], 충남: ["충남", "천안", "아산"], 전북: ["전북", "전주"], 전남: ["전남", "목포"],
-    경북: ["경북", "포항", "구미"], 경남: ["경남", "창원", "김해"], 제주: ["제주"],
+    강원: ["강원", "춘천", "원주", "강릉", "속초"],
+    충남: ["충남", "천안", "아산", "당진", "서산", "대전", "세종"],
+    충북: ["충북", "청주", "충주", "제천"],
+    경북: ["경북", "포항", "구미", "경산", "대구"],
+    경남: ["경남", "창원", "김해", "진주", "거제", "부산", "울산"],   // '양산'은 대량생산 뜻과 겹쳐 제외
+    전북: ["전북", "전주", "익산", "군산"],
+    전남: ["전남", "목포", "여수", "순천", "광양"],   // 광주는 regionsIn 에서 따로 ('경기 광주'와 구분)
+    제주: ["제주"],
   };
   // 이 표현이 있으면 폭넓게 신청 가능한 소식으로 보고 '대상 불일치'로 숨기지 않는다
   const KEEP = ["다자녀", "분양정보", "일반공급", "무순위", "1순위", "가점", "무주택", "생애최초", "전 연령", "누구나"];
@@ -78,8 +87,9 @@ window.Profile = (function () {
   }
 
   function regionsIn(text) {
+    text = text.replace(/원주민|대전환/g, "");   // 지명과 겹치는 일반 단어
     const hit = Object.keys(REGIONS).filter((r) => REGIONS[r].some((w) => text.includes(w)));
-    if (text.includes("광주") && !text.includes("경기")) hit.push("광주");   // '경기 광주'와 구분
+    if (text.includes("광주") && !text.includes("경기")) hit.push("전남");   // '경기 광주'와 구분
     if (text.includes("수도권")) hit.push(...METRO_ALL);
     return hit;
   }
@@ -103,7 +113,7 @@ window.Profile = (function () {
 
   function sub(s) {
     if (!p.on) return null;
-    if (!p.allRegions && s.region && !selected().has(s.region)) return "region";
+    if (!p.allRegions && s.region && !selected().has(groupOf(s.region))) return "region";
     const r = reason(s.name || "");
     if (r && r !== "region") return r;
     const sizes = (s.models || []).map(areaOf).filter((a) => a > 0);
@@ -165,6 +175,8 @@ window.Profile = (function () {
     return t;
   }
 
+  /** 요약용 관심 지역 표시: 4곳 이상이면 '서울·경기·인천 외 N' */
+  const regionLabel = () => p.allRegions ? "전국" : p.metro.length > 3 ? `${p.metro.slice(0, 3).join("·")} 외 ${p.metro.length - 3}` : p.metro.join("·");
   const esc = (s) => String(s).replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
 
   function rulesHtml() {
@@ -199,8 +211,8 @@ window.Profile = (function () {
           ${num("areaMin", "희망 전용면적(㎡ 이상)", 'min="0" max="300"')}
           ${num("hotScore", "관심도 N점↑는 평형 무관(0=끔)", 'min="0" max="100"')}
           <fieldset><legend>관심 지역</legend>
-            ${METRO_ALL.map((r) => `<label class="chk"><input type="checkbox" name="metro" value="${r}">${r}</label>`).join("")}
-            <label class="chk"><input type="checkbox" name="allRegions">지방 포함(전국)</label></fieldset>
+            ${REGION_OPTIONS.map((r) => `<label class="chk"><input type="checkbox" name="metro" value="${r}">${r}</label>`).join("")}
+            <label class="chk"><input type="checkbox" name="allRegions">전국</label></fieldset>
           <div class="prof-actions"><button type="submit" class="primary">저장</button><button type="button" id="profReset">기본값(내 정보)으로</button></div>
         </form>
         <ul class="prof-rules" id="profRules"></ul>
@@ -245,7 +257,7 @@ window.Profile = (function () {
     if (!sum) return;
     const kids = kidAges();
     const me = [p.home, `${p.household}인 가구${kids.length ? `(자녀 ${kids.length})` : ""}`, p.age, `가점 ${score().total}점`,
-      p.areaMin > 0 ? `전용 ${p.areaMin}㎡↑` : "", p.allRegions ? "전국" : p.metro.join("·")].filter(Boolean).join(" · ");
+      p.areaMin > 0 ? `전용 ${p.areaMin}㎡↑` : "", regionLabel()].filter(Boolean).join(" · ");
     if (!p.on) { sum.textContent = `${me} · 필터 꺼짐`; return; }
     const t = tally(data), hidden = t.sub + t.news + t.sched + t.interest;
     sum.textContent = `${me} · 숨김 ${hidden}건 (공고 ${t.sub} · 소식 ${t.news} · 일정 ${t.sched} · 관심도 ${t.interest})`;
