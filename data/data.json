@@ -1,207 +1,13 @@
 {
  "site_title": "알짜정보 데일리",
- "generated_at": "2026-12-17T10:43:33+09:00",
- "date": "2026-12-17",
+ "generated_at": "2026-12-18T09:13:57+09:00",
+ "date": "2026-12-18",
  "applyhome_enabled": true,
  "applyhome_status": {
   "state": "ok",
   "message": ""
  },
  "subscriptions": [
-  {
-   "id": "ba27f5489248",
-   "manage_no": "2026000547",
-   "pblanc_no": "2026000547",
-   "type": "APT 분양",
-   "name": "서초 롯데캐슬 아트팰리스",
-   "detail_type": "민영",
-   "region": "서울",
-   "address": "서울특별시 서초구 서초동 1448번지",
-   "households": "146",
-   "notice_date": "2026-12-03",
-   "receipt_start": "2026-12-14",
-   "receipt_end": "2026-12-17",
-   "winner_date": "2026-12-23",
-   "contract": "2027-01-04 ~ 2027-01-06",
-   "move_in": "202702",
-   "builder": "롯데건설(주)",
-   "phone": "15518567",
-   "homepage": "https://www.lottecastle.co.kr",
-   "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000547&pblancNo=2026000547",
-   "overheated": true,
-   "regulated": true,
-   "models": [
-    {
-     "type": "035.3230 ",
-     "area": "61.1484",
-     "count": 16,
-     "price": 88350
-    },
-    {
-     "type": "037.9190A",
-     "area": "66.2614",
-     "count": 16,
-     "price": 101820
-    },
-    {
-     "type": "037.8344B",
-     "area": "65.7102",
-     "count": 19,
-     "price": 101970
-    },
-    {
-     "type": "037.6645C",
-     "area": "65.0711",
-     "count": 14,
-     "price": 100480
-    },
-    {
-     "type": "039.9628B",
-     "area": "68.4173",
-     "count": 18,
-     "price": 109260
-    },
-    {
-     "type": "046.7159 ",
-     "area": "80.2139",
-     "count": 9,
-     "price": 117340
-    }
-   ],
-   "price_min": 88350,
-   "price_max": 117340,
-   "first_seen": "2026-12-09",
-   "is_new": false,
-   "related": [
-    {
-     "title": "롯데건설, ‘서초 롯데캐슬 아트팰리스’ 특별공급 시작…14일 청약 돌입",
-     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBqSlVKV0tXTmhPZDh0TDk4WjNpRnRlSHNjMXlrMWpOTk0tcXpkN21haU03YWRXcDBvQ1E4dEJ2S1B1bXpTM3BCTkpZdWphQ25FOGhNcS1JYzNzMjQ1RGJlZnpIWE1FSEhXMWdCaUtB?oc=5",
-     "source": "업코리아",
-     "count": 20
-    }
-   ],
-   "news_facts": {
-    "competition": "최고 64.1:1"
-   }
-  },
-  {
-   "id": "277d3e56c77e",
-   "manage_no": "2026000595",
-   "pblanc_no": "2026000595",
-   "type": "APT 분양",
-   "name": "용인반도체클러스터 라온프라이빗 파크원",
-   "detail_type": "민영",
-   "region": "경기",
-   "address": "경기도 용인시 처인구 원삼면 용인반도체클러스터 일반산업단지 D2BL",
-   "households": "564",
-   "notice_date": "2026-12-04",
-   "receipt_start": "2026-12-14",
-   "receipt_end": "2026-12-17",
-   "winner_date": "2026-12-23",
-   "contract": "2027-01-04 ~ 2027-01-06",
-   "move_in": "202908",
-   "builder": "라온건설(주)",
-   "phone": "15333262",
-   "homepage": "http://yongin-raon.com",
-   "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000595&pblancNo=2026000595",
-   "overheated": false,
-   "regulated": false,
-   "models": [
-    {
-     "type": "059.9800A",
-     "area": "80.5753",
-     "count": 9,
-     "price": 43950
-    },
-    {
-     "type": "059.9800B",
-     "area": "80.7653",
-     "count": 3,
-     "price": 43000
-    },
-    {
-     "type": "084.9800 ",
-     "area": "112.6637",
-     "count": 8,
-     "price": 56130
-    }
-   ],
-   "price_min": 43000,
-   "price_max": 56130,
-   "first_seen": "2026-12-09",
-   "is_new": false,
-   "related": [
-    {
-     "title": "[오늘의 청약 일정] '용인반도체클러스터 라온프라이빗 파크원' 1순위 공급 등",
-     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE8tTFM1RkhvS2tMNFd4V2s5MzM2UExTRUQwNlB2MGpMcGpqUm1xczY4V3FLZ3BPMURSX3BIZm9BVHdmRUYtTkF6U0Q1UzFtMnpUVlVTTQ?oc=5",
-     "source": "이투데이",
-     "count": 2
-    }
-   ],
-   "news_facts": {}
-  },
-  {
-   "id": "b8784c3ca531",
-   "manage_no": "2026000618",
-   "pblanc_no": "2026000618",
-   "type": "APT 분양",
-   "name": "의왕역 한신더휴(조합원 취소분)",
-   "detail_type": "민영",
-   "region": "경기",
-   "address": "경기도 의왕시 삼동 244-1번지 일원",
-   "households": "16",
-   "notice_date": "2026-12-02",
-   "receipt_start": "2026-12-14",
-   "receipt_end": "2026-12-17",
-   "winner_date": "2026-12-23",
-   "contract": "2027-01-04 ~ 2027-01-06",
-   "move_in": "202906",
-   "builder": "한신공영(주)",
-   "phone": "15660879",
-   "homepage": "https://의왕역한신더휴.kr",
-   "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000618&pblancNo=2026000618",
-   "overheated": true,
-   "regulated": true,
-   "models": [
-    {
-     "type": "049.9881 ",
-     "area": "70.2764",
-     "count": 1,
-     "price": 55700
-    },
-    {
-     "type": "059.9942A",
-     "area": "84.0902",
-     "count": 2,
-     "price": 73500
-    },
-    {
-     "type": "074.9930 ",
-     "area": "104.2502",
-     "count": 2,
-     "price": 86200
-    },
-    {
-     "type": "084.9956A",
-     "area": "118.1551",
-     "count": 5,
-     "price": 96200
-    }
-   ],
-   "price_min": 55700,
-   "price_max": 96200,
-   "first_seen": "2026-12-09",
-   "is_new": false,
-   "related": [
-    {
-     "title": "16가구 청약 시작…' 의왕역 한신더휴' 분양가는?",
-     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE4yMVlOWDRlSmRXdHNGQVNGaDBCdFpxQk1fS0FyRUhzWUdLVE81MGNnS3J0ODRtNmRPQ2tPRGRFVmRCZ19aaEZXcW1nRjJCMjY1UV8wZDFR?oc=5",
-     "source": "위키트리",
-     "count": 1
-    }
-   ],
-   "news_facts": {}
-  },
   {
    "id": "7dcb89ffd228",
    "manage_no": "2026000621",
@@ -657,14 +463,7 @@
    "price_max": 44600,
    "first_seen": "2026-12-12",
    "is_new": false,
-   "related": [
-    {
-     "title": "시흥 은계 에피트(조합원 취소분) 줍줍 2차 (’26. 12/21~22)",
-     "url": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE42OGRwSDBkb3FGNHFqYmNwSUpOVTYyVEZzaGxURDBBZmdLRkdKaU51Ui0wWE1MT05OeWZDNGM4RnA?oc=5",
-     "source": "홈두부",
-     "count": 1
-    }
-   ],
+   "related": [],
    "news_facts": {}
   },
   {
@@ -816,7 +615,7 @@
    "price_min": 25400,
    "price_max": 51000,
    "first_seen": "2026-12-17",
-   "is_new": true,
+   "is_new": false,
    "related": [],
    "news_facts": {}
   },
@@ -874,33 +673,249 @@
    "is_new": false,
    "related": [],
    "news_facts": {}
+  },
+  {
+   "id": "92dec5b3ef91",
+   "manage_no": "2026910324",
+   "pblanc_no": "2026910324",
+   "type": "무순위·잔여세대",
+   "name": "두산위브더제니스 센트럴 사하",
+   "detail_type": "무순위",
+   "region": "부산",
+   "address": "부산광역시 사하구 장림로 199 (장림동 1154번지)",
+   "households": "1",
+   "notice_date": "2026-12-17",
+   "receipt_start": "2026-12-22",
+   "receipt_end": "2026-12-22",
+   "winner_date": "2026-12-28",
+   "contract": "2027-01-05 ~ 2027-01-05",
+   "move_in": "202701",
+   "builder": "장림1구역주택재개발정비사업조합",
+   "phone": "0512631333",
+   "homepage": "",
+   "url": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910324&pblancNo=2026910324",
+   "overheated": false,
+   "regulated": false,
+   "models": [
+    {
+     "type": "084.9557B",
+     "area": "",
+     "count": 1,
+     "price": 46000
+    }
+   ],
+   "price_min": 46000,
+   "price_max": 46000,
+   "first_seen": "2026-12-18",
+   "is_new": true,
+   "related": [
+    {
+     "title": "두산위브더제니스 센트럴 사하 1가구 줍줍…22일 무순위 청약",
+     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1kZzlfR0RFM0xjWlJzU0cwZ3NiWTlKNmZnWkItd1JlNlBLV1dYeTBzVXZNVjFYTExzX3FzUlZWbnlwa293UVB6SUFRbmcxeGRiekI3VVNzUEtma3hLSEpXem5JZ1JNdw?oc=5",
+     "source": "비건뉴스",
+     "count": 1
+    }
+   ],
+   "news_facts": {}
+  },
+  {
+   "id": "1ec60ae27fd9",
+   "manage_no": "2026000640",
+   "pblanc_no": "2026000640",
+   "type": "APT 분양",
+   "name": "힐스테이트 고덕엘리스트 A31BL",
+   "detail_type": "국민",
+   "region": "경기",
+   "address": "경기도 평택시 고덕동 고덕면 일원(평택고덕국제화계획지구 A31BL)",
+   "households": "690",
+   "notice_date": "2026-12-17",
+   "receipt_start": "2026-12-22",
+   "receipt_end": "2026-12-24",
+   "winner_date": "2027-01-06",
+   "contract": "2027-02-15 ~ 2027-02-18",
+   "move_in": "202907",
+   "builder": "현대건설(주), 금호건설 주식회사, 계룡건설산업(주), (주)다원앤컴퍼니, 에스씨건설(주)",
+   "phone": "03180299099",
+   "homepage": "https://hillstate.co.kr/s/gd",
+   "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000640&pblancNo=2026000640",
+   "overheated": false,
+   "regulated": false,
+   "models": [
+    {
+     "type": "084.9700A",
+     "area": "110.7078",
+     "count": 116,
+     "price": 57146
+    },
+    {
+     "type": "084.9700B",
+     "area": "111.1178",
+     "count": 36,
+     "price": 56578
+    },
+    {
+     "type": "084.9700C",
+     "area": "111.1278",
+     "count": 27,
+     "price": 56657
+    }
+   ],
+   "price_min": 56578,
+   "price_max": 57146,
+   "first_seen": "2026-12-18",
+   "is_new": true,
+   "related": [],
+   "news_facts": {}
+  },
+  {
+   "id": "562a9152e086",
+   "manage_no": "2026000645",
+   "pblanc_no": "2026000645",
+   "type": "APT 분양",
+   "name": "힐스테이트 고덕엘리스트 A34BL",
+   "detail_type": "국민",
+   "region": "경기",
+   "address": "경기도 평택시 고덕동 고덕면 일원(평택고덕구제화계획지구 34BL)",
+   "households": "679",
+   "notice_date": "2026-12-17",
+   "receipt_start": "2026-12-22",
+   "receipt_end": "2026-12-24",
+   "winner_date": "2027-01-05",
+   "contract": "2027-02-15 ~ 2027-02-18",
+   "move_in": "203006",
+   "builder": "현대건설(주), 금호건설 주식회사, 계룡건설산업(주), (주)다원앤컴퍼니, 에스씨건설(주)",
+   "phone": "03180299099",
+   "homepage": "https://hillstate.co.kr/s/gd",
+   "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000645&pblancNo=2026000645",
+   "overheated": false,
+   "regulated": false,
+   "models": [
+    {
+     "type": "058.1400A",
+     "area": "81.0218",
+     "count": 116,
+     "price": 45398
+    },
+    {
+     "type": "058.4900B",
+     "area": "81.5628",
+     "count": 37,
+     "price": 44989
+    },
+    {
+     "type": "058.1600C",
+     "area": "81.1276",
+     "count": 29,
+     "price": 44725
+    }
+   ],
+   "price_min": 44725,
+   "price_max": 45398,
+   "first_seen": "2026-12-18",
+   "is_new": true,
+   "related": [],
+   "news_facts": {}
+  },
+  {
+   "id": "a770afe47d03",
+   "manage_no": "2026000646",
+   "pblanc_no": "2026000646",
+   "type": "APT 분양",
+   "name": "힐스테이트 고덕엘리스트 A35BL",
+   "detail_type": "국민",
+   "region": "경기",
+   "address": "경기도 평택시 고덕동 고덕면 일원(평택고덕국제화계획지구  A35BL)",
+   "households": "753",
+   "notice_date": "2026-12-17",
+   "receipt_start": "2026-12-22",
+   "receipt_end": "2026-12-24",
+   "winner_date": "2027-01-04",
+   "contract": "2027-02-15 ~ 2027-02-18",
+   "move_in": "203006",
+   "builder": "현대건설 주식회사, 금호건설 주식회사, 계룡건설산업 주식회사, 주식회사 다원앤컴퍼니, 에스씨건설 주식회사",
+   "phone": "03180299099",
+   "homepage": "https://hillstate.co.kr/s/gd",
+   "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000646&pblancNo=2026000646",
+   "overheated": false,
+   "regulated": false,
+   "models": [
+    {
+     "type": "084.9700A",
+     "area": "109.6825",
+     "count": 127,
+     "price": 57936
+    },
+    {
+     "type": "084.9700B",
+     "area": "109.9725",
+     "count": 41,
+     "price": 57261
+    },
+    {
+     "type": "084.9700C",
+     "area": "110.0425",
+     "count": 21,
+     "price": 57267
+    }
+   ],
+   "price_min": 57261,
+   "price_max": 57936,
+   "first_seen": "2026-12-18",
+   "is_new": true,
+   "related": [],
+   "news_facts": {}
+  },
+  {
+   "id": "8577be6787a1",
+   "manage_no": "2026000623",
+   "pblanc_no": "2026000623",
+   "type": "APT 분양",
+   "name": "대전도안 라온프라이빗",
+   "detail_type": "민영",
+   "region": "대전",
+   "address": "대전광역시 서구 도안동 1573 번지 일원",
+   "households": "264",
+   "notice_date": "2026-12-17",
+   "receipt_start": "2026-12-28",
+   "receipt_end": "2026-12-30",
+   "winner_date": "2027-01-06",
+   "contract": "2027-01-18 ~ 2027-01-20",
+   "move_in": "202912",
+   "builder": "라온건설주식회사",
+   "phone": "16601774",
+   "homepage": "http://www.대전도안라온프라이빗.com",
+   "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000623&pblancNo=2026000623",
+   "overheated": false,
+   "regulated": false,
+   "models": [
+    {
+     "type": "084.7671A",
+     "area": "109.9306",
+     "count": 80,
+     "price": 69980
+    },
+    {
+     "type": "084.4602B",
+     "area": "109.8309",
+     "count": 27,
+     "price": 70060
+    },
+    {
+     "type": "084.2492C",
+     "area": "109.7284",
+     "count": 15,
+     "price": 69440
+    }
+   ],
+   "price_min": 69440,
+   "price_max": 70060,
+   "first_seen": "2026-12-18",
+   "is_new": true,
+   "related": [],
+   "news_facts": {}
   }
  ],
  "schedule": [
-  {
-   "name": "서초 롯데캐슬 아트팰리스",
-   "start": "2026-12-14",
-   "end": "2026-12-17",
-   "kind": "APT 분양",
-   "origin": "공식",
-   "ref": "ba27f5489248"
-  },
-  {
-   "name": "용인반도체클러스터 라온프라이빗 파크원",
-   "start": "2026-12-14",
-   "end": "2026-12-17",
-   "kind": "APT 분양",
-   "origin": "공식",
-   "ref": "277d3e56c77e"
-  },
-  {
-   "name": "의왕역 한신더휴(조합원 취소분)",
-   "start": "2026-12-14",
-   "end": "2026-12-17",
-   "kind": "APT 분양",
-   "origin": "공식",
-   "ref": "b8784c3ca531"
-  },
   {
    "name": "의정부법조타운지구 S1블록 공공분양주택",
    "start": "2026-12-15",
@@ -990,12 +1005,68 @@
    "ref": "90db59c70cf6"
   },
   {
+   "name": "교육급여 바우처 현장 접수",
+   "start": "2026-12-21",
+   "end": "2026-12-30",
+   "kind": "benefit",
+   "origin": "기사",
+   "ref": "221e3f1c953b"
+  },
+  {
    "name": "시흥거모지구 A-10블록 공공분양주택(본청약)",
    "start": "2026-12-21",
    "end": "2027-01-05",
    "kind": "APT 분양",
    "origin": "공식",
    "ref": "dc63919671db"
+  },
+  {
+   "name": "두산위브더제니스 센트럴 사하",
+   "start": "2026-12-22",
+   "end": "2026-12-22",
+   "kind": "무순위·잔여세대",
+   "origin": "공식",
+   "ref": "92dec5b3ef91"
+  },
+  {
+   "name": "힐스테이트 고덕엘리스트 A31BL",
+   "start": "2026-12-22",
+   "end": "2026-12-24",
+   "kind": "APT 분양",
+   "origin": "공식",
+   "ref": "1ec60ae27fd9"
+  },
+  {
+   "name": "힐스테이트 고덕엘리스트 A34BL",
+   "start": "2026-12-22",
+   "end": "2026-12-24",
+   "kind": "APT 분양",
+   "origin": "공식",
+   "ref": "562a9152e086"
+  },
+  {
+   "name": "힐스테이트 고덕엘리스트 A35BL",
+   "start": "2026-12-22",
+   "end": "2026-12-24",
+   "kind": "APT 분양",
+   "origin": "공식",
+   "ref": "a770afe47d03"
+  },
+  {
+   "name": "대전도안 라온프라이빗",
+   "start": "2026-12-28",
+   "end": "2026-12-30",
+   "kind": "APT 분양",
+   "origin": "공식",
+   "ref": "8577be6787a1"
+  },
+  {
+   "name": "괴정역 푸르지오 더 센트럴",
+   "start": "2026-12-29",
+   "end": "2026-12-29",
+   "kind": "schedule",
+   "origin": "기사",
+   "ref": "db7d20876706"
   },
   {
    "name": "소상공인 경영안정 바우처 신청 12월 31일까지 …",
@@ -1009,90 +1080,54 @@
  "interest": [
   {
    "name": "서초 롯데캐슬 아트팰리스",
-   "kind": "APT 분양",
-   "ref": "a-ba27f5489248",
-   "articles": 88,
-   "sources": 65,
-   "recent7": 58,
-   "momentum": 0.26,
+   "kind": "schedule",
+   "ref": "s-59c523dade11",
+   "articles": 84,
+   "sources": 63,
+   "recent7": 38,
+   "momentum": 0.25,
    "gain": 0.0,
-   "gain_titles": 4,
+   "gain_titles": 3,
    "daily": [
-    10,
+    2,
     0,
-    0,
-    5,
+    6,
     1,
     3,
     0,
-    11,
-    6,
-    6,
-    15,
+    7,
+    3,
+    2,
+    14,
     5,
-    15,
+    14,
+    0,
     0
    ],
    "latest": "2026-12-16T21:52:59+09:00",
    "parts": {
     "매체 수": 45.0,
     "최근 7일 기사": 25.0,
-    "최근 3일 비중": 3.9,
+    "최근 3일 비중": 3.8,
     "차익 신호": 15.0
    },
    "score": 89
   },
   {
-   "name": "e편한세상 센텀 리버루체",
-   "kind": "APT 분양",
-   "ref": "a-df57cb011590",
-   "articles": 78,
-   "sources": 60,
-   "recent7": 55,
-   "momentum": 0.05,
-   "gain": 0.0,
-   "gain_titles": 0,
-   "daily": [
-    1,
-    0,
-    0,
-    0,
-    0,
-    1,
-    1,
-    45,
-    2,
-    1,
-    4,
-    3,
-    0,
-    0
-   ],
-   "latest": "2026-12-15T16:26:08+09:00",
-   "parts": {
-    "매체 수": 44.2,
-    "최근 7일 기사": 24.7,
-    "최근 3일 비중": 0.8,
-    "차익 신호": 0.0
-   },
-   "score": 70
-  },
-  {
    "name": "힐스테이트 울산역리버포레",
    "kind": "APT 분양",
    "ref": "a-a0f93f841a0f",
-   "articles": 25,
-   "sources": 24,
-   "recent7": 7,
-   "momentum": 0.56,
+   "articles": 40,
+   "sources": 36,
+   "recent7": 20,
+   "momentum": 0.75,
    "gain": 0.0,
    "gain_titles": 0,
    "daily": [
     0,
     0,
     0,
-    0,
-    0,
+    1,
     2,
     0,
     1,
@@ -1101,33 +1136,33 @@
     0,
     1,
     1,
-    3
+    15,
+    2
    ],
-   "latest": "2026-12-17T10:39:00+09:00",
+   "latest": "2026-12-18T05:00:27+09:00",
    "parts": {
-    "매체 수": 34.6,
-    "최근 7일 기사": 12.7,
-    "최근 3일 비중": 8.4,
+    "매체 수": 39.1,
+    "최근 7일 기사": 20.8,
+    "최근 3일 비중": 11.2,
     "차익 신호": 0.0
    },
-   "score": 56
+   "score": 71
   },
   {
    "name": "대신 해모로 클래시움",
    "kind": "APT 분양",
    "ref": "a-47f0fa1c1380",
-   "articles": 14,
-   "sources": 14,
-   "recent7": 8,
-   "momentum": 0.78,
+   "articles": 22,
+   "sources": 21,
+   "recent7": 11,
+   "momentum": 0.69,
    "gain": 0.0,
    "gain_titles": 0,
    "daily": [
     0,
     0,
     0,
-    0,
-    1,
+    4,
     0,
     0,
     1,
@@ -1136,59 +1171,305 @@
     0,
     0,
     6,
-    1
+    5,
+    0
    ],
-   "latest": "2026-12-17T08:30:00+09:00",
+   "latest": "2026-12-17T15:58:40+09:00",
    "parts": {
-    "매체 수": 29.1,
-    "최근 7일 기사": 13.5,
-    "최근 3일 비중": 11.7,
+    "매체 수": 33.4,
+    "최근 7일 기사": 17.0,
+    "최근 3일 비중": 10.3,
     "차익 신호": 0.0
    },
-   "score": 54
+   "score": 61
   },
   {
-   "name": "용인반도체클러스터 라온프라이빗 파크원",
+   "name": "e편한세상 센텀 리버루체",
    "kind": "APT 분양",
-   "ref": "a-277d3e56c77e",
-   "articles": 25,
-   "sources": 22,
-   "recent7": 8,
-   "momentum": 0.4,
+   "ref": "a-df57cb011590",
+   "articles": 56,
+   "sources": 44,
+   "recent7": 12,
+   "momentum": 0.09,
    "gain": 0.0,
    "gain_titles": 0,
    "daily": [
-    1,
     0,
     0,
     0,
     0,
     1,
+    1,
+    19,
+    2,
+    1,
+    4,
+    2,
+    0,
+    3,
+    0
+   ],
+   "latest": "2026-12-17T11:23:54+09:00",
+   "parts": {
+    "매체 수": 41.2,
+    "최근 7일 기사": 17.5,
+    "최근 3일 비중": 1.3,
+    "차익 신호": 0.0
+   },
+   "score": 60
+  },
+  {
+   "name": "괴정역 푸르지오 더 센트럴",
+   "kind": "schedule",
+   "ref": "s-db7d20876706",
+   "articles": 19,
+   "sources": 17,
+   "recent7": 8,
+   "momentum": 0.89,
+   "gain": 0.0,
+   "gain_titles": 0,
+   "daily": [
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    8
+   ],
+   "latest": "2026-12-18T09:01:32+09:00",
+   "parts": {
+    "매체 수": 31.3,
+    "최근 7일 기사": 15.0,
+    "최근 3일 비중": 13.3,
+    "차익 신호": 0.0
+   },
+   "score": 60
+  },
+  {
+   "name": "용인반도체클러스터 라온프라이빗 파크원",
+   "kind": "schedule",
+   "ref": "s-d38a2a3267b9",
+   "articles": 26,
+   "sources": 24,
+   "recent7": 6,
+   "momentum": 0.57,
+   "gain": 0.0,
+   "gain_titles": 0,
+   "daily": [
+    0,
+    0,
+    0,
+    0,
+    0,
     0,
     1,
     0,
     2,
-    1,
     0,
-    4,
+    0,
+    3,
+    1,
     0
    ],
-   "latest": "2026-12-16T10:26:00+09:00",
+   "latest": "2026-12-17T10:47:30+09:00",
    "parts": {
-    "매체 수": 33.7,
-    "최근 7일 기사": 13.5,
-    "최근 3일 비중": 6.0,
+    "매체 수": 34.8,
+    "최근 7일 기사": 13.3,
+    "최근 3일 비중": 8.5,
     "차익 신호": 0.0
    },
-   "score": 53
+   "score": 57
   },
   {
-   "name": "더샵 일산 센트로",
+   "name": "더샵 일산센트로",
    "kind": "musunwi",
-   "ref": "s-8e78ecd5a821",
-   "articles": 71,
+   "ref": "s-c0d1bd9de381",
+   "articles": 72,
    "sources": 58,
-   "recent7": 2,
+   "recent7": 1,
+   "momentum": 0.0,
+   "gain": 0.0,
+   "gain_titles": 0,
+   "daily": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "latest": "2026-12-12T10:15:00+09:00",
+   "parts": {
+    "매체 수": 44.1,
+    "최근 7일 기사": 4.7,
+    "최근 3일 비중": 0.0,
+    "차익 신호": 0.0
+   },
+   "score": 49
+  },
+  {
+   "name": "영등 해모로 에클라임",
+   "kind": "APT 분양",
+   "ref": "a-1d72383e9e84",
+   "articles": 8,
+   "sources": 8,
+   "recent7": 4,
+   "momentum": 0.6,
+   "gain": 0.0,
+   "gain_titles": 0,
+   "daily": [
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    1,
+    2,
+    0
+   ],
+   "latest": "2026-12-17T16:15:00+09:00",
+   "parts": {
+    "매체 수": 23.8,
+    "최근 7일 기사": 11.0,
+    "최근 3일 비중": 7.2,
+    "차익 신호": 0.0
+   },
+   "score": 42
+  },
+  {
+   "name": "대전도안 라온프라이빗",
+   "kind": "APT 분양",
+   "ref": "a-8577be6787a1",
+   "articles": 13,
+   "sources": 11,
+   "recent7": 4,
+   "momentum": 0.25,
+   "gain": 0.0,
+   "gain_titles": 0,
+   "daily": [
+    0,
+    0,
+    1,
+    0,
+    1,
+    1,
+    1,
+    0,
+    0,
+    1,
+    1,
+    0,
+    0,
+    2
+   ],
+   "latest": "2026-12-18T08:54:05+09:00",
+   "parts": {
+    "매체 수": 26.9,
+    "최근 7일 기사": 11.0,
+    "최근 3일 비중": 3.0,
+    "차익 신호": 0.0
+   },
+   "score": 41
+  },
+  {
+   "name": "청라 아크원 푸르지오",
+   "kind": "musunwi",
+   "ref": "s-7dbbfdd747b0",
+   "articles": 14,
+   "sources": 11,
+   "recent7": 4,
+   "momentum": 0.17,
+   "gain": 0.0,
+   "gain_titles": 0,
+   "daily": [
+    0,
+    0,
+    1,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    2,
+    1,
+    1,
+    0,
+    0
+   ],
+   "latest": "2026-12-16T15:33:00+09:00",
+   "parts": {
+    "매체 수": 26.9,
+    "최근 7일 기사": 11.0,
+    "최근 3일 비중": 2.0,
+    "차익 신호": 0.0
+   },
+   "score": 40
+  },
+  {
+   "name": "남한산성입구역 한신더휴 아르크엘",
+   "kind": "APT 분양",
+   "ref": "a-90db59c70cf6",
+   "articles": 11,
+   "sources": 11,
+   "recent7": 3,
+   "momentum": 0.11,
+   "gain": 0.0,
+   "gain_titles": 0,
+   "daily": [
+    0,
+    0,
+    1,
+    1,
+    0,
+    0,
+    4,
+    1,
+    1,
+    0,
+    0,
+    0,
+    1,
+    0
+   ],
+   "latest": "2026-12-17T10:04:53+09:00",
+   "parts": {
+    "매체 수": 26.9,
+    "최근 7일 기사": 9.5,
+    "최근 3일 비중": 1.0,
+    "차익 신호": 0.0
+   },
+   "score": 37
+  },
+  {
+   "name": "천왕역 모아엘가 트레뷰",
+   "kind": "musunwi",
+   "ref": "s-1466a303c43f",
+   "articles": 6,
+   "sources": 6,
+   "recent7": 5,
    "momentum": 0.0,
    "gain": 0.0,
    "gain_titles": 0,
@@ -1203,159 +1484,19 @@
     0,
     2,
     0,
-    0,
-    0,
-    0,
-    0
-   ],
-   "latest": "2026-12-12T11:00:00+09:00",
-   "parts": {
-    "매체 수": 43.8,
-    "최근 7일 기사": 6.7,
-    "최근 3일 비중": 0.0,
-    "차익 신호": 0.0
-   },
-   "score": 51
-  },
-  {
-   "name": "천왕역 모아엘가 트레뷰",
-   "kind": "musunwi",
-   "ref": "s-1466a303c43f",
-   "articles": 7,
-   "sources": 7,
-   "recent7": 6,
-   "momentum": 0.5,
-   "gain": 0.0,
-   "gain_titles": 0,
-   "daily": [
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    2,
-    1,
     3,
+    0,
     0,
     0
    ],
    "latest": "2026-12-15T10:37:00+09:00",
    "parts": {
-    "매체 수": 22.3,
-    "최근 7일 기사": 11.9,
-    "최근 3일 비중": 7.5,
+    "매체 수": 21.1,
+    "최근 7일 기사": 12.2,
+    "최근 3일 비중": 0.0,
     "차익 신호": 0.0
    },
-   "score": 42
-  },
-  {
-   "name": "청라 아크원 푸르지오",
-   "kind": "musunwi",
-   "ref": "s-7dbbfdd747b0",
-   "articles": 17,
-   "sources": 13,
-   "recent7": 5,
-   "momentum": 0.2,
-   "gain": 0.0,
-   "gain_titles": 0,
-   "daily": [
-    1,
-    0,
-    0,
-    1,
-    1,
-    1,
-    1,
-    1,
-    0,
-    0,
-    2,
-    1,
-    1,
-    0
-   ],
-   "latest": "2026-12-16T15:33:00+09:00",
-   "parts": {
-    "매체 수": 28.3,
-    "최근 7일 기사": 11.0,
-    "최근 3일 비중": 3.0,
-    "차익 신호": 0.0
-   },
-   "score": 42
-  },
-  {
-   "name": "남한산성입구역 한신더휴 아르크엘",
-   "kind": "APT 분양",
-   "ref": "a-90db59c70cf6",
-   "articles": 9,
-   "sources": 9,
-   "recent7": 7,
-   "momentum": 0.14,
-   "gain": 0.0,
-   "gain_titles": 0,
-   "daily": [
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    4,
-    1,
-    1,
-    0,
-    0,
-    0,
-    1
-   ],
-   "latest": "2026-12-17T10:04:53+09:00",
-   "parts": {
-    "매체 수": 24.7,
-    "최근 7일 기사": 12.7,
-    "최근 3일 비중": 2.1,
-    "차익 신호": 0.0
-   },
-   "score": 40
-  },
-  {
-   "name": "영등 해모로 에클라임",
-   "kind": "APT 분양",
-   "ref": "a-1d72383e9e84",
-   "articles": 5,
-   "sources": 5,
-   "recent7": 2,
-   "momentum": 1.0,
-   "gain": 0.0,
-   "gain_titles": 0,
-   "daily": [
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    1,
-    1,
-    0
-   ],
-   "latest": "2026-12-16T14:48:00+09:00",
-   "parts": {
-    "매체 수": 19.2,
-    "최근 7일 기사": 6.7,
-    "최근 3일 비중": 6.0,
-    "차익 신호": 0.0
-   },
-   "score": 32
+   "score": 33
   },
   {
    "name": "중앙하이츠 구성 플랫폼시티",
@@ -1370,7 +1511,6 @@
    "daily": [
     0,
     0,
-    0,
     1,
     0,
     0,
@@ -1381,23 +1521,24 @@
     2,
     0,
     0,
+    0,
     0
    ],
    "latest": "2026-12-14T10:03:00+09:00",
    "parts": {
-    "매체 수": 14.9,
-    "최근 7일 기사": 6.7,
+    "매체 수": 15.0,
+    "최근 7일 기사": 7.5,
     "최근 3일 비중": 0.0,
     "차익 신호": 0.0
    },
    "score": 22
   },
   {
-   "name": "더샵 트리센트",
-   "kind": "schedule",
-   "ref": "s-efb039d45efc",
-   "articles": 4,
-   "sources": 3,
+   "name": "힐스테이트 고덕엘리스트 A31BL",
+   "kind": "APT 분양",
+   "ref": "a-1ec60ae27fd9",
+   "articles": 2,
+   "sources": 2,
    "recent7": 1,
    "momentum": 1.0,
    "gain": 0.0,
@@ -1414,25 +1555,25 @@
     0,
     0,
     0,
-    1,
     0,
+    1,
     0
    ],
-   "latest": "2026-12-15T15:25:28+09:00",
+   "latest": "2026-12-17T17:06:45+09:00",
    "parts": {
-    "매체 수": 14.9,
-    "최근 7일 기사": 4.2,
+    "매체 수": 11.9,
+    "최근 7일 기사": 4.7,
     "최근 3일 비중": 3.0,
     "차익 신호": 0.0
    },
-   "score": 22
+   "score": 20
   },
   {
-   "name": "용인 양지 서희스타힐스 하이뷰",
+   "name": "더샵 트리센트",
    "kind": "schedule",
-   "ref": "s-19a77c9da248",
+   "ref": "s-efb039d45efc",
    "articles": 3,
-   "sources": 3,
+   "sources": 2,
    "recent7": 1,
    "momentum": 0.0,
    "gain": 0.0,
@@ -1453,19 +1594,19 @@
     0,
     0
    ],
-   "latest": "2026-12-14T06:00:00+09:00",
+   "latest": "2026-12-15T15:25:28+09:00",
    "parts": {
-    "매체 수": 14.9,
-    "최근 7일 기사": 4.2,
+    "매체 수": 11.9,
+    "최근 7일 기사": 4.7,
     "최근 3일 비중": 0.0,
     "차익 신호": 0.0
    },
-   "score": 19
+   "score": 17
   },
   {
-   "name": "더루나스535",
-   "kind": "APT 분양",
-   "ref": "a-098dd5247810",
+   "name": "두산위브더제니스 센트럴 사하",
+   "kind": "무순위·잔여세대",
+   "ref": "a-92dec5b3ef91",
    "articles": 1,
    "sources": 1,
    "recent7": 1,
@@ -1484,23 +1625,128 @@
     0,
     0,
     0,
-    1,
     0,
-    0
+    0,
+    1
    ],
-   "latest": "2026-12-15T13:47:23+09:00",
+   "latest": "2026-12-18T08:57:47+09:00",
    "parts": {
-    "매체 수": 7.4,
-    "최근 7일 기사": 4.2,
+    "매체 수": 7.5,
+    "최근 7일 기사": 4.7,
     "최근 3일 비중": 3.0,
     "차익 신호": 0.0
    },
    "score": 15
   },
   {
-   "name": "의왕역 한신더휴(조합원 취소분)",
+   "name": "힐스테이트 고덕엘리스트 A34BL",
    "kind": "APT 분양",
-   "ref": "a-b8784c3ca531",
+   "ref": "a-562a9152e086",
+   "articles": 2,
+   "sources": 1,
+   "recent7": 1,
+   "momentum": 1.0,
+   "gain": 0.0,
+   "gain_titles": 0,
+   "daily": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0
+   ],
+   "latest": "2026-12-17T11:45:11+09:00",
+   "parts": {
+    "매체 수": 7.5,
+    "최근 7일 기사": 4.7,
+    "최근 3일 비중": 3.0,
+    "차익 신호": 0.0
+   },
+   "score": 15
+  },
+  {
+   "name": "힐스테이트 고덕엘리스트 A35BL",
+   "kind": "APT 분양",
+   "ref": "a-a770afe47d03",
+   "articles": 2,
+   "sources": 1,
+   "recent7": 1,
+   "momentum": 1.0,
+   "gain": 0.0,
+   "gain_titles": 0,
+   "daily": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0
+   ],
+   "latest": "2026-12-17T11:46:14+09:00",
+   "parts": {
+    "매체 수": 7.5,
+    "최근 7일 기사": 4.7,
+    "최근 3일 비중": 3.0,
+    "차익 신호": 0.0
+   },
+   "score": 15
+  },
+  {
+   "name": "더루나스535",
+   "kind": "APT 분양",
+   "ref": "a-098dd5247810",
+   "articles": 1,
+   "sources": 1,
+   "recent7": 1,
+   "momentum": 0.0,
+   "gain": 0.0,
+   "gain_titles": 0,
+   "daily": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0
+   ],
+   "latest": "2026-12-15T13:47:23+09:00",
+   "parts": {
+    "매체 수": 7.5,
+    "최근 7일 기사": 4.7,
+    "최근 3일 비중": 0.0,
+    "차익 신호": 0.0
+   },
+   "score": 12
+  },
+  {
+   "name": "의정부법조타운지구 S1블록 공공분양주택",
+   "kind": "APT 분양",
+   "ref": "a-7dcb89ffd228",
    "articles": 1,
    "sources": 1,
    "recent7": 0,
@@ -1523,50 +1769,85 @@
     0,
     0
    ],
-   "latest": "2026-12-02T17:00:00+09:00",
+   "latest": "2026-12-04T00:00:00+09:00",
    "parts": {
-    "매체 수": 7.4,
+    "매체 수": 7.5,
     "최근 7일 기사": 0.0,
     "최근 3일 비중": 0.0,
     "차익 신호": 0.0
    },
-   "score": 7
+   "score": 8
+  },
+  {
+   "name": "의정부법조타운지구 S3블록 공공분양주택",
+   "kind": "APT 분양",
+   "ref": "a-11e8c4ee09d1",
+   "articles": 1,
+   "sources": 1,
+   "recent7": 0,
+   "momentum": 0.0,
+   "gain": 0.0,
+   "gain_titles": 0,
+   "daily": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "latest": "2026-12-04T00:00:00+09:00",
+   "parts": {
+    "매체 수": 7.5,
+    "최근 7일 기사": 0.0,
+    "최근 3일 비중": 0.0,
+    "차익 신호": 0.0
+   },
+   "score": 8
   }
  ],
  "market": {
   "fear_greed": {
-   "score": 21,
-   "label": "극단적 공포",
+   "score": 39,
+   "label": "공포",
    "parts": [
     {
      "name": "모멘텀",
-     "score": 0,
-     "detail": "S&P500이 125일 평균 대비 -8.7%"
+     "score": 4,
+     "detail": "S&P500이 125일 평균 대비 -4.6%"
     },
     {
      "name": "주가 강도",
-     "score": 37,
-     "detail": "52주 범위 내 위치 37%"
+     "score": 58,
+     "detail": "52주 범위 내 위치 58%"
     },
     {
      "name": "변동성",
-     "score": 13,
-     "detail": "VIX 25.4 (50일 평균 20.8)"
+     "score": 55,
+     "detail": "VIX 20.4 (50일 평균 21.1)"
     },
     {
      "name": "안전자산 선호",
-     "score": 0,
-     "detail": "최근 20일 주식−장기국채 수익률 -10.8%p"
+     "score": 32,
+     "detail": "최근 20일 주식−장기국채 수익률 -2.2%p"
     },
     {
      "name": "정크본드 수요",
-     "score": 0,
-     "detail": "최근 20일 하이일드−투자등급 -2.1%p"
+     "score": 30,
+     "detail": "최근 20일 하이일드−투자등급 -0.8%p"
     },
     {
      "name": "시장 폭",
-     "score": 78,
-     "detail": "최근 20일 동일가중−시총가중 +1.7%p"
+     "score": 53,
+     "detail": "최근 20일 동일가중−시총가중 +0.2%p"
     }
    ],
    "history": [
@@ -2081,9 +2362,17 @@
     [
      "2026-12-15",
      21
+    ],
+    [
+     "2026-12-16",
+     27
+    ],
+    [
+     "2026-12-17",
+     39
     ]
    ],
-   "asof": "2026-12-15"
+   "asof": "2026-12-17"
   },
   "fear_greed_kr": {
    "score": 53,
@@ -2634,109 +2923,114 @@
   }
  },
  "sentiment": {
-  "score": 62,
-  "label": "탐욕",
-  "asof": "2026-12-17",
+  "score": 36,
+  "label": "공포",
+  "asof": "2026-12-18",
   "basis_days": 3,
   "articles": 643,
-  "scored": 91,
-  "greed_n": 54,
-  "fear_n": 32,
-  "mixed_n": 5,
+  "scored": 128,
+  "greed_n": 40,
+  "fear_n": 76,
+  "mixed_n": 12,
   "top_words": [
    {
-    "word": "상승",
-    "n": 38,
-    "kind": "greed"
-   },
-   {
     "word": "하락",
-    "n": 15,
+    "n": 66,
     "kind": "fear"
    },
    {
+    "word": "상승",
+    "n": 28,
+    "kind": "greed"
+   },
+   {
     "word": "신고가",
-    "n": 12,
+    "n": 14,
     "kind": "greed"
    },
    {
     "word": "미분양",
-    "n": 9,
+    "n": 8,
     "kind": "fear"
-   },
-   {
-    "word": "영끌",
-    "n": 5,
-    "kind": "greed"
    },
    {
     "word": "하락세",
-    "n": 3,
+    "n": 8,
     "kind": "fear"
    },
    {
-    "word": "들썩",
-    "n": 3,
+    "word": "급락",
+    "n": 5,
+    "kind": "fear"
+   },
+   {
+    "word": "상승세",
+    "n": 4,
     "kind": "greed"
    },
    {
-    "word": "급등",
+    "word": "폭락",
     "n": 3,
-    "kind": "greed"
+    "kind": "fear"
    }
   ],
   "greed_top": [
    {
-    "title": "[포토] ‘집값 상승·대출 규제’···실수요자 빌라로 몰렸다",
-    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5ZNHFVOFphd3dxNEFYdWdyWjgzbnRmcWdVSVpnRjNWVXktRjhJTHZPbDRVTWxQV1RzaXlxcmttLVY2VTFKbkNnWGlSRVlMQ0s3dHVWb2RpUzZtMlpMUGh5dUJGU1B6VjlpTWp6dnpWQ3rSAXRBVV95cUxPTkVsLXdJWkJWQXFCNm45WFZDSUVYb1RmV3FxSzNJVVJoQnN6amxLT3pSMndZTFF0Ym40cURwb1BKUnpkT1hSVVN6eTZzbUczRTE5OXBpS3AxRDdoazhsNzhEQW1GdUF6SkNDcE5wWnhYOThqbQ?oc=5",
-    "source": "이뉴스투데이",
-    "date": "2026-12-15",
+    "title": "아파트 장기수선충당금 5년 새 46% 급등",
+    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBQLTVrUUNMcmVaUUl1aDhfajRGRmRCdXVieXF2akk4SGJoLV9nZEctVFBtendldnhxOEdub21jMHpJSGd4YXVSN2NRSEpKLXFaUW9hSU1DVTVheWxiZHpUTWN1SnhkR1U?oc=5",
+    "source": "Dosya Haber",
+    "date": "2026-12-17",
     "words": [
-     "몰렸",
-     "상승"
+     "급등"
     ]
    },
    {
-    "title": "서울 단독주택 공시가 5.45% 급등…고가 주택 보유세 최대 48% 뛴다",
-    "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBCTTEwVzRkVF9ROE53dkNFNzBUdE8yQXhjZUt0dWhrV2FVMW50S0F0eGx5WHFHbEdnT0lzSEVyTEVIblJ0VnBTWktQajlaTjduMS03LThaVXFGb2RINmZWOWxPSmdCYk9CbWE2R01tZzQzbGPSAXdBVV95cUxQSGJ0VklPZFBEOTBnWWtlZVNjS0xLOWFjZGlOR0FpSlZ3NWhIdFBWWTU2ZlpDNFFQeF95dm5xRkp1VlNXVWNjSlNLREtJc3FvUDQtZUVMLU50UEdpblN1QUs5bi1xelNrc25kRlZEMHlabTNmcFZudw?oc=5",
-    "source": "핀포인트뉴스",
-    "date": "2026-12-15",
+    "title": "삼성 임원방 몰래 들어간 직원…가족까지 동원해 주식 영끌 풀매수 [세상&]",
+    "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9EZGI5T1c3NG1LRGxUX1R4V3M3RTNzWjFmR0l6c1ktcFMtSEJBLUZ4ZUMxOGVBeWVIaG5jV29HbjdINHl6Q2FibVJvWEhUeElCQkdkcHZB?oc=5",
+    "source": "헤럴드경제",
+    "date": "2026-12-17",
     "words": [
-     "급등",
-     "뛴다"
+     "영끌"
     ]
    },
    {
-    "title": "군포 인근 '의왕' 아파트값 국평 14억 신고가 ... 12.8% 올라 경기 상승률 2위",
-    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE4xV1BxMmwzaXRaYkRGQTQtSURHc2JoVkJiVDlqZFJMTjl6TURUWFZVSmViVXd3ZVJCalJQbU9KSGttSzFiTGo4UDVQRWM1Y1VBRVZjcTM1ZkpfYVNpbmVLdEtlS3JFTHZmQkE?oc=5",
-    "source": "Queen 이코노미퀸",
-    "date": "2026-12-15",
-    "words": [
-     "신고가",
-     "상승"
-    ]
-   },
-   {
-    "title": "노원구 ‘삼호4’ 15평, 3.5억원 상승한 9억원 거래 [일일 신고가]",
-    "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5MZkx1dzlqbjlMUXFVUUhLLUE2RUxGeHBRY0FuTWRaZ3llaGNRLWJYTlhaZmk4QVpOQ0w4aU1EQkt2XzNMUEliYThZRm1DS3FFdlZraTVjUWRTaG5oUUFIZEdXLTJrZGMxbUZqS2JpaGdLVVI3TzFzakJxWQ?oc=5",
-    "source": "한국금융신문",
-    "date": "2026-12-15",
-    "words": [
-     "신고가",
-     "상승"
-    ]
-   },
-   {
-    "title": "금천구 럭키남서울아파트 49.75㎡ 5억 8천만원 거래… 최근 3년 신고가 [MAI부동산]",
-    "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5QczFWeUt5bzVjUEdVWlpUUFQyaXA4eVhTREVTX1ZfbEZONVZFWWwtWWtTWHByUHZfeTlTNk1waUxoOXAwZS1KbGgtcnVNaEQ5Qk11aXN4clA?oc=5",
-    "source": "매일경제",
+    "title": "서울 집값 주춤한데…신당동 남산타운 19억 신고가",
+    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5IN1NmT1RGbmxzYW5HZThpdU96b2ZBNDJUM25wSmtET3kyMVViUGhUaXhtdUlnWXZjR3JmeVZlRmFVS3lGejQtV0hYZ21hbGJuc1NGdVl3OEJGOGNPUDl5TFI3QU4?oc=5",
+    "source": "Dosya Haber",
     "date": "2026-12-17",
     "words": [
      "신고가"
     ]
+   },
+   {
+    "title": "\"서울 집값 꺾인다는데 19억 신고가\" 8년째 표류한 남산타운, 왜?",
+    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBFdmlFT0J0aUFQQkItOWVlWGFGSjVsbi1Ka3J3ekZSMDh4cUFZQjg5cWJvbWRZcTZkS2dvclN0LWdSMW50VXpteVJrN1gyTlNsU3FnY0pwcmtCTGFtUXJ1RkpVZjdmd255dXBKZmR0dVZVVWg1QXRPdEdJU05IWDjSAXNBVV95cUxQd3o0T0xHNDhIMzNFV0NjXzcyTE40eTJYZmxmSEs1Z19uZUpBVEhkZ0xPcGFHWlBVQzNGODUxTXJxQllMWGJXNGFQaHFBMnItUW5sTkUxU0g4T21zRFJGSnA2R2w5WFN2Tm9CNW0zSEdSbjQw?oc=5",
+    "source": "땅집고",
+    "date": "2026-12-17",
+    "words": [
+     "신고가"
+    ]
+   },
+   {
+    "title": "[속보] 강남4구 올 집값 상승분 반납…노도강도 상승폭 ‘뚝’",
+    "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1jYjlwWGxhTnRsZ25sRGFjT0ZwOEpqVUc3TXNCcEo3dDhRNmI4T3Jnck1na3ZjbXJuc254UHBhbjZIdkZURnNTbGlqNmJySjk2Z1RPa0hBb1NWSmI1bzNmOFBJUW1hUFZUTHliNkRKSnFpQQ?oc=5",
+    "source": "매일경제",
+    "date": "2026-12-17",
+    "words": [
+     "상승"
+    ]
    }
   ],
   "fear_top": [
+   {
+    "title": "서울 미분양 20.1% 감소…'악성 미분양'도 빠르게 줄어",
+    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOZEZPRnZJdHNWM1BZemMtQUNpeERyRmNNQnZWWmhnVXNKQ0NyZlZTZWZlN3lTSHZ0UlQ5M0VFTm1Rc3ZvN0RrRjk2Z2k3WW1qR1l6Q3g0ekctZVF5OUdCUzhUVEphRFNnYlJ1dEFyNDJlT1BDTDlfNDd6a3FYelVpRjhLb3k?oc=5",
+    "source": "글로벌이코노믹",
+    "date": "2026-12-17",
+    "words": [
+     "미분양"
+    ]
+   },
    {
     "title": "다비오 청약경쟁률 5.22대 1 쇼크, 균등 미달이 바꾼 상장일 수급 A/S",
     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQQlNScTN0RFlza0FfTzdVVFZ4RFRpT3Bja2NDVm1ZUm41bGVpeUp1Y0xDZUVQYXBDYmlid014cm42UkxBVjd3Q0pRQW5zUG9VSUJ5Ti1ObV9PVzlNc01FV2lPMVd5VHJCMUtGd050S1lqZElSSEVYOGU3T1RKaVFfbGJrYw?oc=5",
@@ -2748,40 +3042,33 @@
     ]
    },
    {
-    "title": "서울 아파트 거래절벽 심화… 토지거래허가 신청 26.8% 급감",
-    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE14UDJDazdES01LNkJDc0ViU1dvOWQzZVk5TG03Q3FQUnBoblA5NE4tQUwwVUR6SkxndTlqSmE4UFk4OC1uRF96ZVp0V1ZQZEk3M0V5Q1NmZm1BWFk3NGNmaFVBcDJNNmhsamVz?oc=5",
-    "source": "현대경제",
-    "date": "2026-12-15",
-    "words": [
-     "거래절벽",
-     "급감"
-    ]
-   },
-   {
-    "title": "주담대 금리 5% 턱밑…서울 아파트 거래절벽 깊어져...강남3구 급매물 늘었다",
-    "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFB2TDhYVl9wcXhjaTBqWXhYUWZWcUhtNzVJcUppR093RTRBejEtMHBCc29jQUVsQThqVWstcExzVkItOV85clRQNnYxVQ?oc=5",
-    "source": "재경일보",
+    "title": "서울 아파트값 하락세 확산…광진·중구도 내림세, 송파 0.76% 급락",
+    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFAxcmRCUW93TGpSNkJJbmhtbEhLUmNZNU1QR1B5VktNQTE0Z2VxUzduSkJzX1B4Wl9aVXRicGZnWDJNTmZTeWpUUF9KTmRMTDdUYkl5Zk1uM09lUEVRQmJGN2dBNFd3NF83cnZ5RQ?oc=5",
+    "source": "센머니",
     "date": "2026-12-17",
     "words": [
-     "거래절벽"
+     "하락세",
+     "급락"
     ]
    },
    {
-    "title": "강남권 대출·세금·재건축·금리 부담에 ‘호가’ 폭락",
-    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5rQnVmNjdJUUl3b0l5bW9weEh1STM5ZkoySzFOcEhpUHRId1l2dDhWX1ZhdFc2Zk40SkZNTVFfSkdDVUl3dm1hSHNRaUFXUFNCY0Q2bVRZcHJJSGxOaTdaelZHQUg?oc=5",
-    "source": "매일일보",
-    "date": "2026-12-16",
+    "title": "서울 아파트값 3주 연속 하락⋯강남 3구 급락에 낙폭 2배 확대",
+    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1RRVE2V0MzTXNYbTZfUTMtSzlpN0ZJc1FueXJVSXphcjdFc0p3b1pVY0pUODA5SWFVMnBTNmNiSk9ydGs3RHFEQTVsUzgyS1czaGtwSHRXTmh5bEdzbU5VQUZBamJSMlVTQzlIYUJtMA?oc=5",
+    "source": "엠투데이",
+    "date": "2026-12-17",
     "words": [
-     "폭락"
+     "급락",
+     "하락"
     ]
    },
    {
-    "title": "\"‘집값 폭락 중’ 발언은 가짜뉴스\"...이 대통령 \"직접 인용 표시 안 돼\"",
-    "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOczhTNGkwMTdjYmlBeVZEOVZjQlA2OVRKc3dHZ0tDUmRfcDZmNFVSeGVkaWNlUjI4SW9ZU0tFd0RtWWpPNVJpOW5lWjdvUWNnaENqdUhlWWNPbXJ6eVlFTTh2VUo5RDdCRjNEZ3ZVNTl4TGdfRVptM1RxSTQzZjBEMFk2WFRUNVE?oc=5",
-    "source": "JTBC",
-    "date": "2026-12-16",
+    "title": "광주특별시 아파트값 4주째 하락…미분양 아파트 두 달 연속 감소",
+    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE84cHlEMjZ4dnZfODdDUFh4OFVsUlZrVDBEOGV4VEpsRHpHY241eDRUaHh6V1hZUE81WTYxbXl0UW9TQWM3YVk1OTd4dl84djh4YlkycnRqSk1YblYxVXlsYw?oc=5",
+    "source": "아시아경제",
+    "date": "2026-12-17",
     "words": [
-     "폭락"
+     "미분양",
+     "하락"
     ]
    }
   ],
@@ -2833,8 +3120,8 @@
    ],
    [
     "2026-12-05",
-    44,
-    5
+    58,
+    3
    ],
    [
     "2026-12-06",
@@ -2843,58 +3130,63 @@
    ],
    [
     "2026-12-07",
-    59,
-    8
+    61,
+    11
    ],
    [
     "2026-12-08",
     38,
-    13
+    14
    ],
    [
     "2026-12-09",
-    45,
-    16
+    37,
+    26
    ],
    [
     "2026-12-10",
-    15,
-    67
+    17,
+    33
    ],
    [
     "2026-12-11",
-    38,
-    37
+    50,
+    21
    ],
    [
     "2026-12-12",
-    40,
-    12
+    44,
+    6
    ],
    [
     "2026-12-13",
-    28,
-    17
+    20,
+    12
    ],
    [
     "2026-12-14",
-    44,
-    48
+    45,
+    34
    ],
    [
     "2026-12-15",
-    64,
-    46
+    60,
+    42
    ],
    [
     "2026-12-16",
     59,
-    31
+    29
    ],
    [
     "2026-12-17",
-    58,
-    14
+    29,
+    92
+   ],
+   [
+    "2026-12-18",
+    40,
+    7
    ]
   ]
  },
@@ -2945,6 +3237,89 @@
       }
      ],
      "name": "천왕역 모아엘가 트레뷰"
+    },
+    {
+     "id": "e4706b94de65",
+     "title": "두산위브더제니스 센트럴 사하 1가구 줍줍…22일 무순위 청약",
+     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1kZzlfR0RFM0xjWlJzU0cwZ3NiWTlKNmZnWkItd1JlNlBLV1dYeTBzVXZNVjFYTExzX3FzUlZWbnlwa293UVB6SUFRbmcxeGRiekI3VVNzUEtma3hLSEpXem5JZ1JNdw?oc=5",
+     "source": "비건뉴스",
+     "published": "2026-12-18T08:57:47+09:00",
+     "hot": [
+      "줍줍"
+     ],
+     "is_new": true,
+     "facts": {
+      "receipt": [
+       "2026-12-22",
+       "2026-12-22"
+      ],
+      "supply": "1가구"
+     },
+     "guides": [
+      {
+       "name": "무순위(사후) 청약",
+       "text": "성년 무주택 세대구성원만 신청 가능(2025년 개편, 유주택자 불가). 지역 거주요건은 지자체·공고마다 다름. 청약통장 불필요. 당첨 시 재당첨 제한·전매제한 적용될 수 있음."
+      }
+     ],
+     "others": []
+    },
+    {
+     "id": "b0a6dbb4c231",
+     "title": "[계층] 폐지 줍줍",
+     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1RUmRyVDBmYk1GOGZKcjJEX0x1NEpHWHIyUDJNOEpyaElFbE9IYldVdTlWZmpmYWZqdnFoTU9QdG1CV3owUW0tbDRJZm1OVXAtT09hLWFkdDlvWENZ?oc=5",
+     "source": "인벤",
+     "published": "2026-12-18T06:25:59+09:00",
+     "hot": [
+      "줍줍"
+     ],
+     "is_new": false,
+     "facts": {},
+     "guides": [
+      {
+       "name": "무순위(사후) 청약",
+       "text": "성년 무주택 세대구성원만 신청 가능(2025년 개편, 유주택자 불가). 지역 거주요건은 지자체·공고마다 다름. 청약통장 불필요. 당첨 시 재당첨 제한·전매제한 적용될 수 있음."
+      }
+     ],
+     "others": []
+    },
+    {
+     "id": "faa011479f1a",
+     "title": "[주간 캘린더] 12월 4째주 청약 특공/줍줍",
+     "url": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE5ZQng1U2hQQjdXUi0yRXNHcUpCdE9KUHBVU0lueGp2bHM5Qjd0am5tWXFsYVdzelZsTFA4cUdFUlQ?oc=5",
+     "source": "홈두부",
+     "published": "2026-12-17T17:27:48+09:00",
+     "hot": [
+      "줍줍"
+     ],
+     "is_new": true,
+     "facts": {},
+     "guides": [
+      {
+       "name": "무순위(사후) 청약",
+       "text": "성년 무주택 세대구성원만 신청 가능(2025년 개편, 유주택자 불가). 지역 거주요건은 지자체·공고마다 다름. 청약통장 불필요. 당첨 시 재당첨 제한·전매제한 적용될 수 있음."
+      }
+     ],
+     "others": []
+    },
+    {
+     "id": "57c2f3f11d3a",
+     "title": "공개매수가 턱밑까지 오른 유수홀딩스… ‘막차 탑승’ 주의보 [줍줍리포트]",
+     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5Hemtmb3dvSW9SWFNWcmhTM0VzSzZRR1NXbjR2Zmd2bGlralJ3WXU0YV92WnlhNkZEOFd3MkRqZEJ6RGQzUGtUUWlTMko3QnBCaXfSAVNBVV95cUxQdUlxbk9IOEFsRVlMTW9PZjBhaklUR01ybkxkbEVsa3ZOeEJNVGNiaVJhMktCdWVVM0VBR3RaZ3I1TExMVm45blVEQmNacnp3N0Nzbw?oc=5",
+     "source": "서울경제",
+     "published": "2026-12-16T09:38:20+09:00",
+     "hot": [
+      "줍줍"
+     ],
+     "is_new": true,
+     "facts": {},
+     "guides": [
+      {
+       "name": "무순위(사후) 청약",
+       "text": "성년 무주택 세대구성원만 신청 가능(2025년 개편, 유주택자 불가). 지역 거주요건은 지자체·공고마다 다름. 청약통장 불필요. 당첨 시 재당첨 제한·전매제한 적용될 수 있음."
+      }
+     ],
+     "others": [],
+     "name": "막차 탑승"
     },
     {
      "id": "67f8dc44a10c",
@@ -3029,7 +3404,7 @@
        "2026-12-14",
        "2026-12-14"
       ],
-      "supply": "21가구"
+      "supply": "21세대"
      },
      "guides": [
       {
@@ -3071,86 +3446,17 @@
      "others": []
     },
     {
-     "id": "8e78ecd5a821",
-     "title": "‘더샵 일산 센트로’ 12일부터 잔여세대 계약… 선착순 전환 전동·호수 선점 ‘골든타임’",
-     "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFB3NkZQS1RtejRkOU1rZk9HandpRFRaRHc2OUVQbTNDVTkydV9RR3o1SnpEQi14Mk5VU044Y2RVZHpxR2xNMDdNOGNsUkNVQQ?oc=5",
-     "source": "www.dt.co.kr",
-     "published": "2026-12-12T11:00:00+09:00",
-     "hot": [
-      "선착순"
-     ],
-     "is_new": false,
-     "facts": {
-      "start": [
-       "2026-12-12",
-       "2026-12-12"
-      ],
-      "eligibility": [
-       "선착순"
-      ]
-     },
-     "guides": [
-      {
-       "name": "잔여세대 선착순",
-       "text": "청약이 아닌 사업주체 자체 분양. 주택 소유·통장 여부와 무관한 경우가 많음. 계약 조건(중도금 대출 등)은 분양사무소 확인."
-      }
-     ],
-     "others": [
-      {
-       "title": "로열층·선호 타입 미리 선점하는 예비 당첨자 계약… '더샵 일산센트로' 잔여 물량 공급",
-       "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE00V0NaUVItTk9ob01rbll3RDFuNUZxSU82bkRSUlg1ZExOVG5kRUJZZVVIVXFTeEs0M2tOYlk5WmRIaGlkY2EwM3g2T0V2QUl2eFlxM2hxNjk4Z1gycWNRV1VWallBYjk20gFsQVVfeXFMTnpRZVBZdTBlb1BYeEk5Y2FhV21LQ3k5N0xCMVlIc3Z5b1M1Nk1YZURYOEtibVI1MG1CNWpHNzZCOUtlc0Y5RDFLS0l0ck9SaFVjanE4VzRqd1lxT2IyVDdVcG5pal9CZXZuYlRU?oc=5",
-       "source": "리얼캐스트",
-       "published": "2026-12-12T10:15:00+09:00"
-      }
-     ],
-     "name": "더샵 일산 센트로"
-    },
-    {
-     "id": "114e5a3acc5d",
-     "title": "시흥 은계 에피트(조합원 취소분) 줍줍 2차 (’26. 12/21~22)",
-     "url": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE42OGRwSDBkb3FGNHFqYmNwSUpOVTYyVEZzaGxURDBBZmdLRkdKaU51Ui0wWE1MT05OeWZDNGM4RnA?oc=5",
-     "source": "홈두부",
-     "published": "2026-12-11T08:22:32+09:00",
-     "hot": [
-      "줍줍"
-     ],
+     "id": "c0d1bd9de381",
+     "title": "로열층·선호 타입 미리 선점하는 예비 당첨자 계약… '더샵 일산센트로' 잔여 물량 공급",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE00V0NaUVItTk9ob01rbll3RDFuNUZxSU82bkRSUlg1ZExOVG5kRUJZZVVIVXFTeEs0M2tOYlk5WmRIaGlkY2EwM3g2T0V2QUl2eFlxM2hxNjk4Z1gycWNRV1VWallBYjk20gFsQVVfeXFMTnpRZVBZdTBlb1BYeEk5Y2FhV21LQ3k5N0xCMVlIc3Z5b1M1Nk1YZURYOEtibVI1MG1CNWpHNzZCOUtlc0Y5RDFLS0l0ck9SaFVjanE4VzRqd1lxT2IyVDdVcG5pal9CZXZuYlRU?oc=5",
+     "source": "리얼캐스트",
+     "published": "2026-12-12T10:15:00+09:00",
+     "hot": [],
      "is_new": false,
      "facts": {},
-     "guides": [
-      {
-       "name": "무순위(사후) 청약",
-       "text": "성년 무주택 세대구성원만 신청 가능(2025년 개편, 유주택자 불가). 지역 거주요건은 지자체·공고마다 다름. 청약통장 불필요. 당첨 시 재당첨 제한·전매제한 적용될 수 있음."
-      },
-      {
-       "name": "계약취소주택 재공급",
-       "text": "해당 주택건설지역(시·군) 거주 무주택 세대구성원 대상이 원칙. 최초 분양 당시 분양가로 공급. 청약통장 불필요."
-      }
-     ],
-     "others": []
-    },
-    {
-     "id": "e51b009c063b",
-     "title": "서울대벤처타운역 푸르지오 줍줍 (’26. 12/14)",
-     "url": "https://news.google.com/rss/articles/CBMiQEFVX3lxTFBmSi1jOHgxaWcxMXNzemstZnJzZXBxM0Vuc292V1dTVVg3elM0TEo4bmVpV1N3OC1EaXgtZWxwYkk?oc=5",
-     "source": "홈두부",
-     "published": "2026-12-10T12:10:23+09:00",
-     "hot": [
-      "줍줍"
-     ],
-     "is_new": false,
-     "facts": {
-      "receipt": [
-       "2026-12-14",
-       "2026-12-14"
-      ]
-     },
-     "guides": [
-      {
-       "name": "무순위(사후) 청약",
-       "text": "성년 무주택 세대구성원만 신청 가능(2025년 개편, 유주택자 불가). 지역 거주요건은 지자체·공고마다 다름. 청약통장 불필요. 당첨 시 재당첨 제한·전매제한 적용될 수 있음."
-      }
-     ],
-     "others": []
+     "guides": [],
+     "others": [],
+     "name": "더샵 일산센트로"
     }
    ]
   },
@@ -3160,12 +3466,80 @@
    "icon": "🏢",
    "items": [
     {
+     "id": "dc6935c9dd8b",
+     "title": "청약홈 분양정보 한국부동산원 공고 5건 정리｜2026년 12월 18일 신혼부부 청약 접수·당첨 일정",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5WaFYzc0ZydGwxRG5vX053SFVWbEh3WDBwYlEwYXZzNDVxWE1UV1h1VmwzUHg1SzhnUW9JaUlFd2lLWGxPWWo0RzBhajFsSFgzTzRoNEZVR2xDV1ZaMENDMlVBQ0hFUmlhWlZfSzNB?oc=5",
+     "source": "민심뉴스",
+     "published": "2026-12-18T05:00:41+09:00",
+     "hot": [],
+     "is_new": false,
+     "facts": {
+      "receipt": [
+       "2026-12-18",
+       "2026-12-18"
+      ],
+      "eligibility": [
+       "신혼부부"
+      ]
+     },
+     "guides": [],
+     "others": [
+      {
+       "title": "청약홈 분양정보 청약 접수·당첨 발표 언제? 30건 일정 정리｜2026년 12월 17일 한국부동산원 기준",
+       "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1KR2pza0FfT192LXR6ZmJqeUpHdk5rSjNDY3ZXNkFEMFZ6VVl2cl9nOVpLVHdEYjhHR1BhTFpGZ00xQjhtbzNXNGhtdXdMT2tISUh2RzZWZ2daR3ZpZFc3S0Q4aFpYQ29BU0xXSTFB?oc=5",
+       "source": "민심뉴스",
+       "published": "2026-12-17T05:00:56+09:00"
+      },
+      {
+       "title": "청약홈 분양정보 한국부동산원 공고 7건 정리｜2026년 12월 16일 신혼부부 청약 접수·당첨 일정",
+       "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFB2V1FXTEY5VzVFY1lrekZwQlRta094X1IwSGlDcjRidEpyekFmUHJ6MEYwTTAwYkF3d2RfNzdVWGs2LTVYaFpocUhNQWJyZHdjRXlKSm1uRUNVckFsc3lyd3cyTnBocHhJd3JzU09n?oc=5",
+       "source": "민심뉴스",
+       "published": "2026-12-16T05:00:35+09:00"
+      }
+     ]
+    },
+    {
+     "id": "6dd53225a031",
+     "title": "청약홈 분양정보 오늘 뜬 분양·임대 20건｜접수·당첨·계약 일정 확인 (2026년 12월 18일)",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBvMkZ2WUc5cTRsWEU1MnAyZlhYR0xlVGN3SFhZV0lGRnlXSDhfNWp0ZlJEWVdjZ0JOZFdxbTBQTndiZ3JwczU4RkRHckoyZ0tWX1d6d1JhaEpWSVlVa3M1ZTFkZEFOb042dDNCeGtn?oc=5",
+     "source": "민심뉴스",
+     "published": "2026-12-18T05:00:23+09:00",
+     "hot": [],
+     "is_new": false,
+     "facts": {
+      "receipt": [
+       "2026-12-18",
+       "2026-12-18"
+      ],
+      "contract": [
+       "2026-12-17",
+       "2026-12-17"
+      ]
+     },
+     "guides": [],
+     "others": [
+      {
+       "title": "청약홈 분양정보 청약 접수 D-day 7건 공고 링크 정리｜2026년 12월 17일 당첨·계약 일정 확인",
+       "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFAzTlhSaHQ3NlljTmc3Q084N1BvZDBpMHoxUmVlQzZfbllBUlloeWd2VUJaYzlNSE5ZT3Y5WTJUa050blp2N1NwUEZGd3Y2SFZmSVBHN1h1SDA2YldtRjlvbVlZUUtZd2gtS0hoWVJn?oc=5",
+       "source": "민심뉴스",
+       "published": "2026-12-17T05:00:39+09:00"
+      },
+      {
+       "title": "청약홈 분양정보 오늘 뜬 분양·임대 18건｜접수·당첨·계약 일정 확인 (2026년 12월 16일)",
+       "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9yV2FyQ3VmNS1GdWR5MzE0eWN5SlFQemNIZkV4V0JDbWsyYzdxQWFzOHoyMURfekp0V1JJQ0RvTk56QmhCb0E2SHdHQzRIRUcyQ05Eb1dCMlNMOU1sX0FNcFhQaWhhRS15b3ZteDZR?oc=5",
+       "source": "민심뉴스",
+       "published": "2026-12-16T05:00:18+09:00"
+      }
+     ]
+    },
+    {
      "id": "59c523dade11",
-     "title": "롯데건설, ‘서초 롯데캐슬 아트팰리스’ 특별공급 시작…14일 청약 돌입",
-     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBqSlVKV0tXTmhPZDh0TDk4WjNpRnRlSHNjMXlrMWpOTk0tcXpkN21haU03YWRXcDBvQ1E4dEJ2S1B1bXpTM3BCTkpZdWphQ25FOGhNcS1JYzNzMjQ1RGJlZnpIWE1FSEhXMWdCaUtB?oc=5",
-     "source": "업코리아",
+     "title": "롯데건설, ‘서초 롯데캐슬 아트팰리스’ 특별공급 시작… 14일 청약 돌입",
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9OTzhadlVENlJWMWdMZmF6WGc0QUpORnVpQzhETWU0ejRlNDg3WG1OWWtQZEdYNGRqMnM1SUZLMjhIZXdGN0lCa1dSYnRBZE8wcFJyeVh3VnE2aWRER3Z3OGwzUExfbGtCM2pobktieVltUQ?oc=5",
+     "source": "한국미래일보",
      "published": "2026-12-16T17:03:07+09:00",
      "hot": [
+      "로또",
       "반값"
      ],
      "is_new": false,
@@ -3178,14 +3552,12 @@
        "2026-12-14",
        "2026-12-14"
       ],
-      "price": "8억",
-      "supply": "1821가구",
+      "supply": "146세대",
       "competition": "최고 64.1:1",
       "area": [
        "46㎡"
       ],
       "eligibility": [
-       "전국 거주자",
        "특별공급"
       ]
      },
@@ -3227,6 +3599,12 @@
        "published": "2026-12-16T14:45:38+09:00"
       },
       {
+       "title": "[카드] \"서초 로또 분양\" 롯데캐슬 아트팰리스, 1순위 평균 24.5대 1로 마감",
+       "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE00SUdrczZGQkV1bld0bEh3OW90U1BrODB1THBhRWIxbHRuLTl3Rk81RWFlSUllN3VoQjFZR2kzeE5CaHJ3TzZLZjlyX0ZsQkxCdWpqck80OHZPUTJCbmM3SlBhQ2g4elhoX1Z4bS1kb0RiUQ?oc=5",
+       "source": "프라임경제",
+       "published": "2026-12-16T13:15:30+09:00"
+      },
+      {
        "title": "서초 롯데캐슬 아트팰리스, 1순위 평균 24.5대 1로 전 주택형 마감",
        "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBzQ3pMTkZVbjY1dE15WkZ1RlMtd3d3WjdLWm1ZVVdmMk4yUGE0cW9BZEREUmcySy0yd1AtU3VpUy0yR0k5UTJTZE02czZVSTRiOVdNYWVMVXRiN3Uxemw1UlJEN2k1U29yRkdSUndiclBkcVdrRGFwMnFVVlE?oc=5",
        "source": "비욘드포스트",
@@ -3251,10 +3629,22 @@
        "published": "2026-12-15T20:51:57+09:00"
       },
       {
+       "title": "'서초 로또' 아트팰리스 1순위 24.5대1",
+       "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE9aY0dsQ2RwdVJJVldjU05RTlJNQ3NDUUJzMDJOdWVxMXhIVDBoSnhNdm02ZmFPMU5ZanRRZUJ1aVFJTktVZ0E?oc=5",
+       "source": "매일경제",
+       "published": "2026-12-15T17:39:18+09:00"
+      },
+      {
        "title": "[오늘의 청약 일정] '서초 롯데캐슬 아트팰리스' 1순위 청약 등",
        "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBVdWtDMlpOcXdSWTZfajd1ZzVKS2hpcDZlU01Xek5BQ1JFb3p3QVl0RTB0bEVkVGhMNllKZHQ4X2czdzA0R2cxQVF0SHctcllhdGRqLQ?oc=5",
        "source": "이투데이",
        "published": "2026-12-15T06:00:00+09:00"
+      },
+      {
+       "title": "당첨되면 로또급이라는데…'서초 롯데캐슬 아트팰리스' 분양가는?",
+       "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE90M016UGhlWGVFUkNVSGNwUjRnZi1xS2k5YVJTdFd2dWpldHZQdzdUTWtPY0FmX3JZdTkydThJZjRKU3NfTHYxdGZneTZYRWtONmRUU1ZB?oc=5",
+       "source": "위키트리",
+       "published": "2026-12-14T11:23:00+09:00"
       },
       {
        "title": "롯데건설, '서초 롯데캐슬 아트팰리스' 특별공급 시작… 14일 청약",
@@ -3279,87 +3669,155 @@
        "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE94djA5MDVtLUdvdEVMMWRCLTh4aTU4MXJHWXhOZVBtVVAzUzVNN3J4R0NQQkpJOU5HZVI5RlhXTVFObTNNcGNzVUdDV2wzaFNZLVM1MkhKTWt4YmtQeWJTbjdnNzduYVZWMm5taA?oc=5",
        "source": "센머니",
        "published": "2026-12-14T09:00:00+09:00"
-      },
-      {
-       "title": "‘서초 롯데캐슬 아트팰리스’ 등 전국 8곳 1821가구 청약 [분양캘린더]",
-       "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBUUnBZejBjel9wXzQ4WmhWSTQ4WmZuMXp5WFp3WDlQNTNLSlFGUmRvU25oLXhOSlpaTlpwSWV1Yi15bHBCMHdCQ1RQWWZqektCVGfSAVNBVV95cUxQdXl4WGg4OFl3dENub0k2UU9xc2RTSUQ5Q0ZZU2RGNUhGb0dZWXNIODl1Q1gxLUJYcVE3RlRZZmtVQTZQV0lEd1A5N1lQcFgwSjA1QQ?oc=5",
-       "source": "서울경제",
-       "published": "2026-12-13T17:54:27+09:00"
-      },
-      {
-       "title": "[이번주 청약 길잡이] '서초 롯데캐슬 아트팰리스'등 전국 1821가구 분양",
-       "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1FVkloRHRUckM1TV9CeDFtTTViNlJNenFYZEFmVDkxeXNFdWNWTGFSSllidGhPODFwQ0FmSnBOb1pPYlJFei02Ynp0VVJueTM5OHdPODFNN3FLbGFkVDBXemQ5LWk4Zm9WTUZiU0tfckFweWRNQkYw0gF3QVVfeXFMTUVWSWhEdFRyQzVNX0J4MW1NNWI2Uk16cVhkQWZUOTF5c0V1Y1ZMYVJKWWJ0aE84MXBDQWZKcE5vWk9iUkV6LTZienRVUm55Mzk4d084MU03cUtsYWRUMFd6ZDktaThmb1ZNRmJTS19yQXB5ZE1CRjA?oc=5",
-       "source": "핀포인트뉴스",
-       "published": "2026-12-13T16:20:45+09:00"
-      },
-      {
-       "title": "서초 롯데캐슬 아트팰리스 청약 14일 시작! 분양가 8억~11억, 추첨제 60%·청약 일정 총정리",
-       "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9oS0szT3M5SnViRDY1emJVRnBUS0N6aHRENWxpRWZob3puRmJUN0dTOUV3bnNJSnhLUHlfRTN5RXFBMTZmclkycjlfRGthczFpaG9BYzhKVmlZUFk1OUxWZjZTSzNPOGUyREVabEJicGMweWk2OU53?oc=5",
-       "source": "진주인터넷뉴스",
-       "published": "2026-12-13T16:00:05+09:00"
-      },
-      {
-       "title": "[이번주 분양] ‘서초 롯데캐슬 아트팰리스’ 등 전국 1821가구 청약 접수",
-       "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBRWnMySUZISjNtZy02MmZ2WDBiVjE0RWQtX0Jjb2wySTFUZC1kOVY3bFlhcE5aTlBiUllfNzhBUzVIa2JnTXkyM2l1QzlKVGZxQXh0bnZkTGs5bVA5Q25faTFuUzE4UnAyS2VWX3JFVlFiQQ?oc=5",
-       "source": "오피니언뉴스",
-       "published": "2026-12-13T09:00:00+09:00"
-      },
-      {
-       "title": "[분양캘린더] 전국 1821가구 청약…서초 분양가상한제 단지 공급",
-       "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5fZ2xwRTd4a1NHVDFNNGEzX2VDQ0pSVEp1ZjJBRmNrR1RVSDZvZHdpbzNyeTlweVVScTRDVDk3TlZNcE85WUxObE9CdnRxN19jcThlQmpkdlY4SDl3TGt2dnJZei1xc19FSTZjMVNFWVPSAXRBVV95cUxOSkVnb1hpMkI1R3pDV0Z2dlJsNWFmdEJ1QldCTlExd2NlUWkzUl9OSzlobDhpUHcwUE1LUTU5NmwwR0lYUGNqaUdON3hOclh2cDRuTVJsYkt5LVM4TWo4aUk1TG5PeDFqSzNxTV9scHdDeVJVMg?oc=5",
-       "source": "산경투데이",
-       "published": "2026-12-12T11:04:25+09:00"
       }
      ],
      "name": "서초 롯데캐슬 아트팰리스"
     },
     {
-     "id": "80ad3789b1f3",
-     "title": "[부동산캘린더] 12월 셋째 주 전국 1821가구 청약…수도권 90% 집중",
-     "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5GeU5YQ2VJWXU1NEhXai1DQzIxemxvcF9pdy1rdWZnLW9rWnhieTdfN2xNLUtsZjk5ZW1RMVVaelZqbzhqVmJDelM3TDBnM0k?oc=5",
-     "source": "딜사이트",
-     "published": "2026-12-14T20:44:28+09:00",
+     "id": "0c4e279425d3",
+     "title": "11월 서울 1순위 청약 경쟁률, 31개월 만에 가장 낮았다",
+     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQZkFidnhkeUh4WGt0ZmlLNUdMczA0Vk5QWWxzUkZWSVdLV1lLVGh0c25WSUl1UXJmYmtOZ0lyVGRFeGVaQlp3dmRmT3FscVd5QmNXM19vUXZqLUdybUsxRHl2dVI5QmdpdkFfUjFSanJuWlVXbEJEN0Y2TEdxLVNpR0djZGlOb0NjVFVtMFFCTjNhYmU3Z01ZNdIBrAFBVV95cUxQa184MUhUZ0VjamFfY2RWRENMMkpUR2x5cENCWjEzVHAzYVFDa1g1WWhYY1dBOUZ6VjBiSktIWDJrOVJJV1h6eWI1Y3FiMUNsRjNYYm50VWVid2tIVXFnM3FzbXl5ZzJtTGZfWGwwSkpRclV3Z0Z4bkRsc2VVV1k3dU9kbzhVNFpVdk8xRVd6OG16bVpHeWpoOXdvNDRBS0VfcDlRc3VrLWJIam5z?oc=5",
+     "source": "Chosunbiz",
+     "published": "2026-12-18T08:59:17+09:00",
+     "hot": [],
+     "is_new": true,
+     "facts": {},
+     "guides": [
+      {
+       "name": "APT 1순위 청약",
+       "text": "청약통장 가입기간·예치금 충족 필요. 규제지역은 세대주·무주택·5년 내 당첨 이력 없음 등 추가 요건."
+      }
+     ],
+     "others": [
+      {
+       "title": "서울 31개월 만에 경쟁률 최저…청약시장 ‘꽁꽁’",
+       "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5tVE1XcGZrajB2N1NvamFzd1BMejRzcV8yS1ZOYm5obV84WlowYVBHeGp3N2xSWDhhYkVIUGJ6NFNBRVgwcDN3cTlyZFpXMHE3MS1yWjd3dXQ?oc=5",
+       "source": "매일경제",
+       "published": "2026-12-18T08:59:17+09:00"
+      }
+     ]
+    },
+    {
+     "id": "2e9b9cadb541",
+     "title": "544가구 모집에 고작 52명…경기 청약시장에 무슨 일이",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5yLUVOTUZwSTRMeWt1Vk9JbGpTTnAxSkQyR2N3SkRIWFpBalFYTWtVLVNxaHBQME8ySERoUkNCbVpsaTZxMXBTNkw1TE1peG5YLUx6SlQ1RUEwUQ?oc=5",
+     "source": "한국경제",
+     "published": "2026-12-18T08:51:08+09:00",
+     "hot": [],
+     "is_new": true,
+     "facts": {
+      "supply": "544가구"
+     },
+     "guides": [],
+     "others": []
+    },
+    {
+     "id": "db7d20876706",
+     "title": "대우건설, 부산 ‘괴정역 푸르지오 더 센트럴’ 분양… 29일 1순위 접수",
+     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOLUd0OUpjZWU0MGxGbUpUZ0RzRWt6Y3EyZy1uc25MdXZtOHpaSFl4VWRPRjlCVk5EbURfZExFY2RwM1E3Z0NBMklueWtBYjNmUlZSWlZ2dXg3T0s4MkllSjRUV3Q3MUUtR1ljVEtkU3hwZ1dvNFJDSE9Qb0RtTzlhZWNITTgyMTF0bGdROVJUb3ZiTE01cXJHOdIBrAFBVV95cUxObHEwTElyRFhHaWkzZk56VFA2ZjgyOWNtMDhyN2JqNC1ZOHpjNE9zM3ZkNzlwTFB1NHp2b0ZsRmFZazN1SHVua2plWVVfNERyTmpiNEZ3b05rUUZ4aE1nRVlwcjlTMmFTUmRLYWRHZld4dDktdW9sVjE5aURGMnVDQlJEWEtlVjR0LU1JMEJFUTgzWG4yeS0yLWcxWHpkcUFlNDBJX21obDJzVWJq?oc=5",
+     "source": "Chosunbiz",
+     "published": "2026-12-18T08:13:00+09:00",
+     "hot": [],
+     "is_new": true,
+     "facts": {
+      "receipt": [
+       "2026-12-29",
+       "2026-12-29"
+      ],
+      "supply": "228가구"
+     },
+     "guides": [
+      {
+       "name": "APT 1순위 청약",
+       "text": "청약통장 가입기간·예치금 충족 필요. 규제지역은 세대주·무주택·5년 내 당첨 이력 없음 등 추가 요건."
+      }
+     ],
+     "others": [
+      {
+       "title": "대우건설, '괴정역 푸르지오 더 센트럴' 견본주택 개관…228가구 일반분양",
+       "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5BYWRkdk9MQmQxaU5meXVJcWh0NFd6UVVSd0wtMTlHQVh2ZTVDVjU4R1VKOWFQbENqb0I4Tk1RTWUtWDZXVVpJYmUyS0luQnczSmwwU0l5TVhYekNjS1NkODU2VnBOZVhiMHBzNnpVYw?oc=5",
+       "source": "비즈니스플러스",
+       "published": "2026-12-18T07:54:40+09:00"
+      }
+     ],
+     "name": "괴정역 푸르지오 더 센트럴"
+    },
+    {
+     "id": "18304e734142",
+     "title": "청약홈 분양정보 분양 공고 1건 접수 시작·종료·당첨일｜2026년 12월 18일 우리 지역 청약 일정",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5sMHBqYm5uT0N5V1VHbVNzR1FKbGphbGtYQVV3NUlnRGZMZDVGTFNTajhaNEVQVndFTnlxdVhEamNjZUg1Rlk5TjJNREJ0VnVBRE5rQ1l3NzRHQ3lrWHh6VlFOcVBLWGREVk95cWZR?oc=5",
+     "source": "민심뉴스",
+     "published": "2026-12-18T05:00:32+09:00",
      "hot": [],
      "is_new": false,
      "facts": {
-      "supply": "1821가구",
-      "eligibility": [
-       "전국 거주자"
+      "receipt": [
+       "2026-12-14",
+       "2026-12-14"
       ]
      },
      "guides": [],
      "others": [
       {
-       "title": "[부동산캘린더] 12월 셋째 주 전국 1821가구 청약…수도권 90% 집중 : 네이버 블로그",
-       "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOYTBBQmI1NTdpNFlqYWRFXy1Ncy0tQWxDNmdDOFpDSWtKLTluLV9faUlKZ2o0SG1OVmlpRDVwUmRQczRlcE54Wk1PQU51bmlXLVVoN1NIRElhUExRWTBYbEJLU0dod19Obk9DZ2MzQ182d1VHdkJYY1prcGpyX0NneDJ3SzFCekRvTDkzLVpYTQ?oc=5",
-       "source": "Naver Blog",
-       "published": "2026-12-14T20:44:28+09:00"
-      },
-      {
-       "title": "[12월 셋째주 분양동향] 전국 1,821가구 청약…물량 91.8% 수도권 ‘쏠림’",
-       "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9kejZNWkpqX0VrTWF6THZEeWpPX29vWVpwUWdOQ3NuUHA0YmNZMUVYclJEaVczYVA2cnV6bFlPM19sMkRTc2RKT3RoLVFyS0hCMXRzWW9VVmVyeXczcUNaa0pfUGQycmxxaGZF0gFrQVVfeXFMT2R6Nk1aSmpfRWtNYXpMdkR5ak9fb29ZWnBRZ05Dc25QcDRiY1kxRVhyUkRpVzNhUDZydXpsWU8zX2wyRFNzZEpPdGgtUXJLSEIxdHNZb1VWZXJ5dzNxQ1prSl9QZDJybHFoZkU?oc=5",
-       "source": "SR타임스",
-       "published": "2026-12-13T20:14:53+09:00"
-      },
-      {
-       "title": "[이번 주 분양 일정] 12월 셋째 주 1821가구 청약…92% 수도권 집중",
-       "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBYcHBBMi1ic0tubWdBSnMzeVpQVF9KN2dzNmR4MVJEai1wbTFVS0huMHRaUGtwa0R3X3lvLVQ4Y05jUGhIQmNrUU9zYmxpYm9TOVJlMVdZWWhwS2RkNzFSMFhfZUliVkVLNVpDNzM2RDVnQTQ?oc=5",
-       "source": "대한경제",
-       "published": "2026-12-13T14:32:06+09:00"
-      },
-      {
-       "title": "12월 셋째 주 전국 8곳, 1821가구 청약 접수",
-       "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBlQ1J0bzR6LXVVYzhWVWpXZmNnQVBGaWM2SUIyQ0EyRWpfMXRnVDZHOHFXLUlncXpLejFjc3ZPODE2ZVhGelMycVZWMzh3bldDeTlydDNSdm01VUEta3RBc21EYWY?oc=5",
-       "source": "매일일보",
-       "published": "2026-12-13T10:52:34+09:00"
-      },
-      {
-       "title": "이번주 전국 8곳 1821가구 청약…92%가 수도권 포진",
-       "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE0yTnBEbUhyV1AtT0NMdDYyMHJTNU5RUVg4bzdBS3RxUnpNWEFvYVVheVB6WXRzZjM3Mk9TRW9Lck9yUTBYOHp0RHR1SVMzVjhPUkJoM1NfWk5zTDFLX2VXZdIBeEFVX3lxTE9pMkIxSFJqV2FoOTdGd2hZRmM3Q2stSDNGclVCVjI3OFlMRGxJX3FTMGVMM0lhVDZMZzB6NEJ0N0psYjA5ckNSUjU3anBWRkRod083amxVa1dSME9XYjBpcUNjRW1XMVVGQUxCbVRlYkUya1lfQ3dRYQ?oc=5",
-       "source": "뉴시스",
-       "published": "2026-12-13T10:15:09+09:00"
+       "title": "청약홈 분양정보 분양 공고 2건 접수 시작·종료·당첨일｜2026년 12월 14일 우리 지역 청약 일정",
+       "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE42RDdEVWlUZmFVREVTSXdtRXBOMU5uSjlnaUFZcHRCaTRSa2UzQk9TRUZSaGRpUlpxXzE1aTJZRTB4ZDRwT0VHbHRQQzdURkdsUGVoV0Q4MWhUWkNMTnlmRzRqaXBwdWF6M180SHp3?oc=5",
+       "source": "민심뉴스",
+       "published": "2026-12-14T05:00:34+09:00"
       }
      ]
+    },
+    {
+     "id": "61886775ce2d",
+     "title": "KTX울산역세권 첫 힐스테이트 분양",
+     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE4xTU9OM0Q1ek5xcXE1cmdIWHcwU3JYNXd6YmdjWFRzOEZoS2p0UFRXcDU2Zl9CX1BuZUdHY3VxRmtqeHVrRUl5dUp1bkQzMHBpYkxDNVhmd01PV1RSOW1RQ2lKdjJsUQ?oc=5",
+     "source": "울산제일일보",
+     "published": "2026-12-17T19:16:00+09:00",
+     "hot": [],
+     "is_new": true,
+     "facts": {},
+     "guides": [],
+     "others": []
+    },
+    {
+     "id": "1660fafc8626",
+     "title": "연말 청약은 21~24일 나흘에 몰렸다…평택고덕 690세대 중 511세대가 특별공급",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBpNlJ3cHlZbGxkZngzXzctamxGckZKYWN3a2hZYjFvT2FFZnVkSHctLW9OM1RaQU5uc0FpXzg1NjFoOTRRMzY2R19xazhFOUNPX09LdlBYcFF3QTV4M29jY1phdC1FZ3pT?oc=5",
+     "source": "CBC뉴스",
+     "published": "2026-12-17T18:57:58+09:00",
+     "hot": [],
+     "is_new": true,
+     "facts": {
+      "supply": "511세대",
+      "eligibility": [
+       "특별공급"
+      ]
+     },
+     "guides": [],
+     "others": []
+    },
+    {
+     "id": "22fbf57e7705",
+     "title": "역세권 아파트 선호 이어져… 청약 경쟁률·매매가격서 입지 차이 나타나",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE83Sk14cmhtR1hiVnk0RF9GZjQyTmgzbVRDaGo1UHd4a20zYXU0Mmg5NC1VNHNTVGlKNW1CbUdpd2VlZk1DdnNSNzhyR010WGMwa3lWdHhB?oc=5",
+     "source": "헤럴드경제",
+     "published": "2026-12-17T15:33:06+09:00",
+     "hot": [],
+     "is_new": true,
+     "facts": {},
+     "guides": [],
+     "others": []
+    },
+    {
+     "id": "e76ec378cf81",
+     "title": "출퇴근 시간 줄이는 역세권 아파트…청약·매매시장서 입지 경쟁력",
+     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9reXRzLTh5WnFXNnppQTFzOXdQNE9OVVVMSU8wM0JTSjBBakRpMkFzTDdUbUFjUHdVSVdPTS1OeUdrYktablItOF9tbGI2Ny1GY0NvTTdNNUg?oc=5",
+     "source": "뷰어스",
+     "published": "2026-12-17T15:28:35+09:00",
+     "hot": [],
+     "is_new": true,
+     "facts": {},
+     "guides": [],
+     "others": []
     },
     {
      "id": "9f3b3e8e826a",
@@ -3368,7 +3826,7 @@
      "source": "한국정경신문",
      "published": "2026-12-17T08:38:36+09:00",
      "hot": [],
-     "is_new": true,
+     "is_new": false,
      "facts": {
       "supply": "394가구"
      },
@@ -3379,33 +3837,6 @@
       }
      ],
      "others": []
-    },
-    {
-     "id": "1fb411c23551",
-     "title": "청약홈 분양정보 한국부동산원 공고 7건 정리｜2026년 12월 16일 신혼부부 청약 접수·당첨 일정",
-     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFB2V1FXTEY5VzVFY1lrekZwQlRta094X1IwSGlDcjRidEpyekFmUHJ6MEYwTTAwYkF3d2RfNzdVWGs2LTVYaFpocUhNQWJyZHdjRXlKSm1uRUNVckFsc3lyd3cyTnBocHhJd3JzU09n?oc=5",
-     "source": "민심뉴스",
-     "published": "2026-12-17T05:00:56+09:00",
-     "hot": [],
-     "is_new": false,
-     "facts": {
-      "receipt": [
-       "2026-12-16",
-       "2026-12-16"
-      ],
-      "eligibility": [
-       "신혼부부"
-      ]
-     },
-     "guides": [],
-     "others": [
-      {
-       "title": "청약홈 분양정보 청약 접수·당첨 발표 언제? 30건 일정 정리｜2026년 12월 17일 한국부동산원 기준",
-       "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1KR2pza0FfT192LXR6ZmJqeUpHdk5rSjNDY3ZXNkFEMFZ6VVl2cl9nOVpLVHdEYjhHR1BhTFpGZ00xQjhtbzNXNGhtdXdMT2tISUh2RzZWZ2daR3ZpZFc3S0Q4aFpYQ29BU0xXSTFB?oc=5",
-       "source": "민심뉴스",
-       "published": "2026-12-17T05:00:56+09:00"
-      }
-     ]
     },
     {
      "id": "bff46fce27fc",
@@ -3431,34 +3862,6 @@
        "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE00RFVILS04QWdwcmpFbWlRdEhLcnhuNUJRaWFIS3J5RkQtVHAxdzhkSS1jVUZoX2d6OU80c1VSdFZCdGRIVVU0ZzdIT2toVkFzWHFyUWVYcXY1UHFpZUU3bGNBeU93OG4tUm5ia0lB?oc=5",
        "source": "민심뉴스",
        "published": "2026-12-16T05:00:44+09:00"
-      }
-     ]
-    },
-    {
-     "id": "7d2e272ffe52",
-     "title": "청약홈 분양정보 오늘 뜬 분양·임대 18건｜접수·당첨·계약 일정 확인 (2026년 12월 16일)",
-     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9yV2FyQ3VmNS1GdWR5MzE0eWN5SlFQemNIZkV4V0JDbWsyYzdxQWFzOHoyMURfekp0V1JJQ0RvTk56QmhCb0E2SHdHQzRIRUcyQ05Eb1dCMlNMOU1sX0FNcFhQaWhhRS15b3ZteDZR?oc=5",
-     "source": "민심뉴스",
-     "published": "2026-12-17T05:00:39+09:00",
-     "hot": [],
-     "is_new": false,
-     "facts": {
-      "contract": [
-       "2026-12-17",
-       "2026-12-17"
-      ],
-      "receipt": [
-       "2026-12-16",
-       "2026-12-16"
-      ]
-     },
-     "guides": [],
-     "others": [
-      {
-       "title": "청약홈 분양정보 청약 접수 D-day 7건 공고 링크 정리｜2026년 12월 17일 당첨·계약 일정 확인",
-       "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFAzTlhSaHQ3NlljTmc3Q084N1BvZDBpMHoxUmVlQzZfbllBUlloeWd2VUJaYzlNSE5ZT3Y5WTJUa050blp2N1NwUEZGd3Y2SFZmSVBHN1h1SDA2YldtRjlvbVlZUUtZd2gtS0hoWVJn?oc=5",
-       "source": "민심뉴스",
-       "published": "2026-12-17T05:00:39+09:00"
       }
      ]
     },
@@ -3508,13 +3911,13 @@
     {
      "id": "aa1ea3ae6763",
      "title": "[공모주 현황] 피지티 공모주 청약 40일 연기…희망공모가 최대 16.7% 낮춰",
-     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1laXNPQmNTdFkxZ2dlRFR1Vl9LQVU3ZFRnYlJId1RuS2F2amVyejBNY1dlU0lUaWdFYlczWmF5SmhkWjYwaG16dFBFWE9hbHk4TU0xUjQyLTIydG5BaVFTM3RrVVdGek5v?oc=5",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9ocHh4dVdoOTcxdDdlR05kYzZyd2FoTW05UDdfZmxPbVBwS3lBamEtcnJaN0l1SUVUSk8tUml1djJKcVVfSTBSdDJqYjc5ZUxOdmk4cloyaElESDd6bm5BbmEtTkNwYVE?oc=5",
      "source": "CBC뉴스",
      "published": "2026-12-16T23:06:00+09:00",
      "hot": [
       "최대"
      ],
-     "is_new": true,
+     "is_new": false,
      "facts": {},
      "guides": [],
      "others": []
@@ -3526,7 +3929,7 @@
      "source": "CBC뉴스",
      "published": "2026-12-16T20:12:26+09:00",
      "hot": [],
-     "is_new": true,
+     "is_new": false,
      "facts": {},
      "guides": [],
      "others": []
@@ -3538,7 +3941,7 @@
      "source": "뉴스투데이",
      "published": "2026-12-16T17:36:00+09:00",
      "hot": [],
-     "is_new": true,
+     "is_new": false,
      "facts": {},
      "guides": [],
      "others": []
@@ -3556,22 +3959,22 @@
      "others": []
     },
     {
-     "id": "7318c1cf978f",
-     "title": "[청약 브리핑] 용인 반도체클러스터 456가구 1순위..의정부 671가구 특공",
-     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1sc2tMcDJvTy1qZkpPeDFWdm9ZLTRORUk4UWp0bjVHME9CQ2hxU19vcElsbHJEbFJwWWRmTkRJalZIT0V5RTQ4ZlNkWl9fZkJxZEE?oc=5",
-     "source": "한국정경신문",
-     "published": "2026-12-16T09:12:41+09:00",
-     "hot": [],
-     "is_new": false,
-     "facts": {
-      "supply": "456가구"
-     },
-     "guides": [
-      {
-       "name": "APT 1순위 청약",
-       "text": "청약통장 가입기간·예치금 충족 필요. 규제지역은 세대주·무주택·5년 내 당첨 이력 없음 등 추가 요건."
-      }
+     "id": "955a1c9918b3",
+     "title": "\"30억 로또 잡으려면 현금 30억 있어야\"…디에이치 반포124, 청약 초읽기",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBHeG9BMjFZU2NiekNyWkpWcnh2UTdncGJnU2VLWVFxUnIxRTA0QXpTdXlfdHRFaE11eDRQQjVNX3prQ04yVlhxbVZURms4QzZjUFBJc0ZfNHlEWll1eWthOGlKNURfNUZlRWfSAW9BVV95cUxPa3BuWFJhdHlIRnoybHZUQTdET0xyMjZsUkNweWhsQ0ZKTmNZUEJqNGJfXzdBTDc4dlZYb3VEOE9ZMEJDOWlFYlBLWjNqOEhpZ2J3RnVDbWpiWTI0WGh2eGFLUXM1a0ZDM0lPU09RMEU?oc=5",
+     "source": "머니투데이",
+     "published": "2026-12-16T15:12:09+09:00",
+     "hot": [
+      "로또"
      ],
+     "is_new": true,
+     "facts": {
+      "gain": "30억",
+      "eligibility": [
+       "자금 여력 필요"
+      ]
+     },
+     "guides": [],
      "others": []
     },
     {
@@ -3579,14 +3982,15 @@
      "title": "[오늘의 청약 일정] '용인반도체클러스터 라온프라이빗 파크원' 1순위 공급 등",
      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE8tTFM1RkhvS2tMNFd4V2s5MzM2UExTRUQwNlB2MGpMcGpqUm1xczY4V3FLZ3BPMURSX3BIZm9BVHdmRUYtTkF6U0Q1UzFtMnpUVlVTTQ?oc=5",
      "source": "이투데이",
-     "published": "2026-12-16T06:00:00+09:00",
+     "published": "2026-12-16T09:12:41+09:00",
      "hot": [],
      "is_new": false,
      "facts": {
       "receipt": [
-       "2026-12-14",
-       "2026-12-17"
-      ]
+       "2026-12-16",
+       "2026-12-16"
+      ],
+      "supply": "671가구"
      },
      "guides": [
       {
@@ -3596,13 +4000,37 @@
      ],
      "others": [
       {
-       "title": "직주근접에 국민평형 중심 구성…‘용인반도체클러스터 라온프라이빗 파크원’ 14~17일 청약",
-       "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1VY3ZWYWlpd2ZpRTFlZzA4cU5GMGhtQUtzVDQtclFfeGUxaTB3QVlSemRROG1wd29BR3JleW8wMDE4RGtGdHJ3SEUyMl9mckJwdFVRVXgtdUNoa2xwalcxbg?oc=5",
-       "source": "헤럴드경제 미주판",
-       "published": "2026-12-13T20:37:00+09:00"
+       "title": "[청약 브리핑] 용인 반도체클러스터 456가구 1순위..의정부 671가구 특공",
+       "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1sc2tMcDJvTy1qZkpPeDFWdm9ZLTRORUk4UWp0bjVHME9CQ2hxU19vcElsbHJEbFJwWWRmTkRJalZIT0V5RTQ4ZlNkWl9fZkJxZEE?oc=5",
+       "source": "한국정경신문",
+       "published": "2026-12-16T09:12:41+09:00"
       }
      ],
      "name": "용인반도체클러스터 라온프라이빗 파크원"
+    },
+    {
+     "id": "2d155b81994f",
+     "title": "[12월 셋째주 분양동향] 전국 1,821가구 청약…물량 91.8% 수도권 ‘쏠림’",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9kejZNWkpqX0VrTWF6THZEeWpPX29vWVpwUWdOQ3NuUHA0YmNZMUVYclJEaVczYVA2cnV6bFlPM19sMkRTc2RKT3RoLVFyS0hCMXRzWW9VVmVyeXczcUNaa0pfUGQycmxxaGZF0gFrQVVfeXFMT2R6Nk1aSmpfRWtNYXpMdkR5ak9fb29ZWnBRZ05Dc25QcDRiY1kxRVhyUkRpVzNhUDZydXpsWU8zX2wyRFNzZEpPdGgtUXJLSEIxdHNZb1VWZXJ5dzNxQ1prSl9QZDJybHFoZkU?oc=5",
+     "source": "SR타임스",
+     "published": "2026-12-16T08:58:14+09:00",
+     "hot": [],
+     "is_new": false,
+     "facts": {
+      "supply": "1821가구",
+      "eligibility": [
+       "전국 거주자"
+      ]
+     },
+     "guides": [],
+     "others": [
+      {
+       "title": "[부동산캘린더] 12월 셋째 주 전국 1821가구 청약…수도권 90% 집중 : 네이버 블로그",
+       "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOYTBBQmI1NTdpNFlqYWRFXy1Ncy0tQWxDNmdDOFpDSWtKLTluLV9faUlKZ2o0SG1OVmlpRDVwUmRQczRlcE54Wk1PQU51bmlXLVVoN1NIRElhUExRWTBYbEJLU0dod19Obk9DZ2MzQ182d1VHdkJYY1prcGpyX0NneDJ3SzFCekRvTDkzLVpYTQ?oc=5",
+       "source": "Naver Blog",
+       "published": "2026-12-16T08:58:14+09:00"
+      }
+     ]
     },
     {
      "id": "1877bb1e1b82",
@@ -3616,30 +4044,6 @@
      "guides": [],
      "others": [],
      "name": "국민평형"
-    },
-    {
-     "id": "f5caac7f365d",
-     "title": "청약홈 분양정보 분양 공고 1건 접수 시작·종료·당첨일｜2026년 12월 16일 우리 지역 청약 일정",
-     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9YVjJrQXl3RGgzX2xTQVVmSVhQM3gtc1hLaWgtOFpXQXVyd3JvVFBTMmhQaU1wTDUybl9iVVJaLVhiQTQwUkN2ejdJQUpJUGJOVF9qczNxMzBodHZBamVoQktEb0JSbUY1QWdhOVlB?oc=5",
-     "source": "민심뉴스",
-     "published": "2026-12-16T05:00:27+09:00",
-     "hot": [],
-     "is_new": false,
-     "facts": {
-      "receipt": [
-       "2026-12-14",
-       "2026-12-14"
-      ]
-     },
-     "guides": [],
-     "others": [
-      {
-       "title": "청약홈 분양정보 분양 공고 2건 접수 시작·종료·당첨일｜2026년 12월 14일 우리 지역 청약 일정",
-       "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE42RDdEVWlUZmFVREVTSXdtRXBOMU5uSjlnaUFZcHRCaTRSa2UzQk9TRUZSaGRpUlpxXzE1aTJZRTB4ZDRwT0VHbHRQQzdURkdsUGVoV0Q4MWhUWkNMTnlmRzRqaXBwdWF6M180SHp3?oc=5",
-       "source": "민심뉴스",
-       "published": "2026-12-14T05:00:34+09:00"
-      }
-     ]
     },
     {
      "id": "02c2b25a6289",
@@ -3685,23 +4089,24 @@
      "name": "더샵 트리센트"
     },
     {
+     "id": "2dcbf632cdec",
+     "title": "[이슈 분양] 산곡역 품은 부평 새 대장주 '자이힐스테이트앤하늘채'",
+     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE43eGFPMWhMakM3S1hCaDdpektiTzViVkVHSnIxNU5PY0ZUc3FSaGM5VS1qRlpRVlFXTXh2LU9oV2c4YmFhbnhIVGwtRWdkMEFFM0Fab0FYTURFcDVTang0OUE5N3BXamY4MFQ3SkhpVjlqTHPSAXdBVV95cUxPYWNSamM3UlgtXzBabzBST09pNEpYMHVDR19zMF9TR21PQlRjWWFzOXM1b2V2eno1YUZmMTBwd2NCc2pIWFVCMTRxTVFIQVVhZUcwSUNOeUM5bkdaWndvS0NjT0k1Y2J5dFdyTHQwdGFuaUI2RXN2TQ?oc=5",
+     "source": "스트레이트뉴스",
+     "published": "2026-12-14T17:00:00+09:00",
+     "hot": [],
+     "is_new": false,
+     "facts": {},
+     "guides": [],
+     "others": [],
+     "name": "자이힐스테이트앤하늘채"
+    },
+    {
      "id": "e8cde4327129",
      "title": "도시철도 도보권 아파트 공급…지방 청약서 ‘역세권’ 인기",
      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5PSDRLTVkxdGNCZnlyd19KRFVFUHBKdkt0WG50dDZqX19CVlctdklhZkRwX0R2MFptRUI5Z2R5Q0R1UkVFTUZwdEI5VzZ1c2NtMXNiS1A4cjVPUQ?oc=5",
      "source": "파이낸셜뉴스",
      "published": "2026-12-14T13:34:36+09:00",
-     "hot": [],
-     "is_new": false,
-     "facts": {},
-     "guides": [],
-     "others": []
-    },
-    {
-     "id": "14dcabb0aad2",
-     "title": "공모철회에 얼어붙은 IPO 시장…이번주 상장·수요예측 없이 4곳 청약만",
-     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBodkNsQm9Rd3dZejNDRVk3RHFjZExCYThYbzFERkZvTUFhdUZaRXVpZlVkeVJ2WjZaSF9VUUFpSTE1b3BrZDY0aV9sd0xwZzJkZzhyMExEcUp3YXVIMFE2ci1fMlRQMXpnY1JOcTZBakk?oc=5",
-     "source": "연합인포맥스",
-     "published": "2026-12-14T09:38:00+09:00",
      "hot": [],
      "is_new": false,
      "facts": {},
@@ -3751,88 +4156,6 @@
      "facts": {},
      "guides": [],
      "others": []
-    },
-    {
-     "id": "4362354eddb4",
-     "title": "16가구 청약 시작…' 의왕역 한신더휴' 분양가는?",
-     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE4yMVlOWDRlSmRXdHNGQVNGaDBCdFpxQk1fS0FyRUhzWUdLVE81MGNnS3J0ODRtNmRPQ2tPRGRFVmRCZ19aaEZXcW1nRjJCMjY1UV8wZDFR?oc=5",
-     "source": "위키트리",
-     "published": "2026-12-13T15:56:00+09:00",
-     "hot": [],
-     "is_new": false,
-     "facts": {
-      "supply": "16가구"
-     },
-     "guides": [],
-     "others": [],
-     "name": "의왕역 한신더휴"
-    },
-    {
-     "id": "85aca9073f8f",
-     "title": "전남 동부권 광양 신축 아파트도 1순위 청약 0.19대 1",
-     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBlSzBlZl9PUC0wSFE0THAzWnlBNmN0WS1jNGpBQ2FTWDlRLU1reFZqcy1IczJpWmVfY0hzb3JUNVlKWDZWamVkZEF1d1hsWDNMU3dGZ3ZfQnE5VzRuenRMWmY2YXZmNUM4TXJzMHd6SQ?oc=5",
-     "source": "전남일보|진일보",
-     "published": "2026-12-13T14:38:50+09:00",
-     "hot": [],
-     "is_new": false,
-     "facts": {
-      "competition": "최고 0.19:1"
-     },
-     "guides": [
-      {
-       "name": "APT 1순위 청약",
-       "text": "청약통장 가입기간·예치금 충족 필요. 규제지역은 세대주·무주택·5년 내 당첨 이력 없음 등 추가 요건."
-      }
-     ],
-     "others": []
-    },
-    {
-     "id": "90532fb40276",
-     "title": "[공모주달력]연말 한파에도 수요예측 선방…엠디에스코리아 청약",
-     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBaRXNwLVk3UDFzUENrOXFSYWhCenNYNDdnUTRVSW9yRTBrOVNYLW1GQkdHenlrUURLa2plTFo0MnR4ZDNtLWMtcEVodzhKVFZVWVNDVnNQUDRrTmVSZmRlcERkdnowQlY0ZkE?oc=5",
-     "source": "비즈워치",
-     "published": "2026-12-13T08:00:03+09:00",
-     "hot": [],
-     "is_new": false,
-     "facts": {},
-     "guides": [],
-     "others": []
-    },
-    {
-     "id": "33c1e01447d9",
-     "title": "[이번주 IPO]12월 셋째 주 수요예측·청약 일정",
-     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFA5eG1fbTdhcmZfeGdYcXRiR2RNckdDZENnajZwclRSeU5Ia3VjVXNjNjFPdDZXdEI5Nlp3czdEZDQteUE1UmhWU05fdDRlRGFaLTJUck52WDFOV2R1R2wtMQ?oc=5",
-     "source": "아시아경제",
-     "published": "2026-12-13T08:00:00+09:00",
-     "hot": [],
-     "is_new": false,
-     "facts": {},
-     "guides": [],
-     "others": []
-    },
-    {
-     "id": "72921658670c",
-     "title": "이번주 공모주 청약, 제논·엠디에스코리아·피지티 등 3개사",
-     "url": "https://news.google.com/rss/articles/CBMirgJBVV95cUxNSGtxdkV5bzhPeHJrQW5jQVhGaXVQcEJuN2pNaFljNWxSR2ZTd2dHb2xPTFBQamdkeWFOR183YmM1S1RxNjlIMnJWVUJOY1hCTFZOSHFwdDhWSWRkc01HeHF6dURzOXdod3hDcUZ2SHpZQ1IwSlg5UWNKaEtuci1iY3dkbjluZVZ4X2Z1Q28wdGk5N0poWDJXZHl0U29vX3JEN2tTUE1QUzBocG5HM1JDQXluTndhTV82M3VnZS1GSktYQzBncVlKTHBESWY0WThtV3lsNWhxNzVwS0laczVNN21iUkNIMm1zUTVESVRfYnZ5bHMxQUg0RnNQYXpXOHBLdklteUdfRmNuMnU3Z2FfRW5UeG90ZlNGLS0zc0oyNWZ0eHF5VDBuZmZ0a0ZqQQ?oc=5",
-     "source": "데일리안",
-     "published": "2026-12-13T00:10:00+09:00",
-     "hot": [],
-     "is_new": false,
-     "facts": {},
-     "guides": [],
-     "others": []
-    },
-    {
-     "id": "bc771ed51e01",
-     "title": "12월 셋째 주 분양시장, 수도권에 청약 물량 92% 집중",
-     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBzMVBKdmRveFhyeXBveUV0RlVDQWVPTE5VUXNPVXA3VVMzNzRfVHNpOFhBREQzWGxpdXRRYU9nZ3YtUFpkZDE0S19zRV9QMUJ5U3JjWl9kSTFneUE5XzJEX3NUOHdnbW1JSGJnUw?oc=5",
-     "source": "워크투데이",
-     "published": "2026-12-12T11:37:51+09:00",
-     "hot": [],
-     "is_new": false,
-     "facts": {},
-     "guides": [],
-     "others": []
     }
    ]
   },
@@ -3842,13 +4165,114 @@
    "icon": "🏠",
    "items": [
     {
+     "id": "274a300c2013",
+     "title": "남원시 행복주택 입주자 모집…예비 귀농귀촌인 대상",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE40Z3JMd1BnQ2JoMWJHSzV6RXc2M0c3NUk1cG1vYjhYQXRJMHJjQ1hfTGRFSk54R2dxN1MwNUhOc1ZlY0Z1WXZsMzhRdk5PUGRnWU9ocTRKUExHYTdRNGtRNno5NTFWeFRnTWE3akNn?oc=5",
+     "source": "국제뉴스",
+     "published": "2026-12-17T19:45:21+09:00",
+     "hot": [],
+     "is_new": true,
+     "facts": {},
+     "guides": [
+      {
+       "name": "행복주택",
+       "text": "청년·신혼부부·고령자·주거급여수급자 등. 무주택 + 소득(도시근로자 월평균소득 100~150% 이하)·자산 기준. 임대료 시세 60~80%."
+      }
+     ],
+     "others": [
+      {
+       "title": "남원시 아영면 율동지구 행복주택 입주자 모집",
+       "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9CQWZjanBLLWpXRXhIc1FOUGpacXRiOEhVNF9aUTRXMHdEVXR2Nk00aEl6dkp0R0JUWnZaQTFCSnhFZF9qaW9mSE1nRlNmWkZfQmFwMGQ2eTdOY1h6QURRSmxQbGNzRlU5amc?oc=5",
+       "source": "한국시사경제",
+       "published": "2026-12-17T11:11:02+09:00"
+      }
+     ]
+    },
+    {
+     "id": "e7498712a553",
+     "title": "포항 블루밸리 행복주택, 입주 4년째에도 178세대 추가모집",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5hSTRXNGh6UFBpUFl4ckRlbDRaZ2tyeHZ4T3k0bFRDV2dSeXdaVWhiNDM1V3BZQVBaZm1BTGZBeXMtUEg3blNtMklKUEZqTUhnY29HdGM4MHNza0M4OUowaHZsTERUdmZ2clE?oc=5",
+     "source": "www.hidomin.com",
+     "published": "2026-12-17T17:43:50+09:00",
+     "hot": [],
+     "is_new": true,
+     "facts": {
+      "supply": "178세대"
+     },
+     "guides": [
+      {
+       "name": "행복주택",
+       "text": "청년·신혼부부·고령자·주거급여수급자 등. 무주택 + 소득(도시근로자 월평균소득 100~150% 이하)·자산 기준. 임대료 시세 60~80%."
+      }
+     ],
+     "others": []
+    },
+    {
+     "id": "fa4a3d616a0b",
+     "title": "“농촌에도 새 아파트 공급”…LH, 지방 5곳에 공공임대 404가구",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBoWmFId3AyUkJZMVdmYTEtclY2cEJ6SFNXM1IyRVg5RVFnT2JIY3p6MnI0TWNGem9ybW5namRJWWsyNXA0dUczM1R2M0lWaVFLcHY1Q0hn?oc=5",
+     "source": "헤럴드경제",
+     "published": "2026-12-17T14:11:17+09:00",
+     "hot": [],
+     "is_new": true,
+     "facts": {
+      "supply": "404가구"
+     },
+     "guides": [],
+     "others": [],
+     "name": "농촌에도 새 아파트 공급"
+    },
+    {
+     "id": "9f7235055b55",
+     "title": "경실련 “고양창릉 공공분양가 24.4% 거품…분양원가 공개하라”",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9JMjloN3hqTUZ0X2swZnd2OGR4eFFGOXZvR0pBSGowZi1aZWhkVjNuVnI1NXdsSGVjaElDcTFpRVVJd09wdjlLblRGNXhXaWF3ZlFxOW9QWFF3aFU?oc=5",
+     "source": "경기일보",
+     "published": "2026-12-17T13:22:00+09:00",
+     "hot": [],
+     "is_new": true,
+     "facts": {},
+     "guides": [
+      {
+       "name": "공공분양(뉴홈 등)",
+       "text": "무주택 세대구성원 + 소득·자산 기준. 일반공급은 청약저축 납입 인정금액·횟수 순, 특별공급(신혼·생애최초·다자녀 등) 별도."
+      }
+     ],
+     "others": [
+      {
+       "title": "경실련 “고양창릉 공공분양 5천억 폭리...원가 공개하라”",
+       "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1RWWZPazQ2VDVUYkNWMzAtZEtyOVI4cU1zRGF4dnZfdkRSUGFjM2g4d0ZjWXhXclpEaW9wdHZxRW9FX2JQSktWY0plblVCVlJEa01vcjFhcGZHZTBOTVdRQkdRRHVLN2VZZ3c?oc=5",
+       "source": "고양신문",
+       "published": "2026-12-17T12:22:23+09:00"
+      }
+     ]
+    },
+    {
+     "id": "d1aaa0f08d9a",
+     "title": "맞벌이 행복주택 939만원 확정, 통합임대는 발표보다 42만원 낮다",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE14TjhuMXpOWFlSekx3RnNlelhsbmtVQklzNUJoa205R1AxNlowVUlxOE0yclVCTjhvcXJPWjJ4aGI5bDcxRlpOanhNSVZraTd4SEVtSktFeXFJb3NITzc2Wi1UQnduZkIwSk9z?oc=5",
+     "source": "한국신용신문",
+     "published": "2026-12-17T12:42:00+09:00",
+     "hot": [],
+     "is_new": true,
+     "facts": {
+      "amount": "939만원"
+     },
+     "guides": [
+      {
+       "name": "행복주택",
+       "text": "청년·신혼부부·고령자·주거급여수급자 등. 무주택 + 소득(도시근로자 월평균소득 100~150% 이하)·자산 기준. 임대료 시세 60~80%."
+      }
+     ],
+     "others": []
+    },
+    {
      "id": "40ad06e21111",
      "title": "청년매입임대 발표 늦춘 LH…지원자 재도전 막고 \"구제책 없다\"",
-     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE03LXA2c0dIeHA2d0lyWEVIaWZRVDdxMXV3LUt0T3Y3TDRpYV9paTI4ekVxV2oxUEFCOVZhRThSNGpUeHAtbE1KUUY0YnU0OW5LanRpSzRrMkc2cHJWX29INmN5WVE1enpPUnc?oc=5",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9oYjBySmRzYVB0MnFUUThHWGROMUhMQ21FRHZqdVVoQml0RUJCVzRtSjFodzZHSkFocHNPMU15NTRpdjFFa2huUWJ5MjktWExaWGdUSXE0UFl3YTN4aENKM0ZZTnBJc28?oc=5",
      "source": "청년일보",
      "published": "2026-12-17T08:00:00+09:00",
      "hot": [],
-     "is_new": true,
+     "is_new": false,
      "facts": {
       "eligibility": [
        "청년"
@@ -3863,63 +4287,27 @@
      "others": []
     },
     {
+     "id": "428f7ea6a64f",
+     "title": "LH 청약 부적격 처리, 가처분 인용으로 지위 회복",
+     "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBMZVdUanJOZEhvNUFLTC1lVDg5UWttYlpPOFppNmVzSXhySWNhYl8zcmpCYUE4QUN2MEw2TllnenVQN3Y0YWxSdUl5RVozekU?oc=5",
+     "source": "로톡",
+     "published": "2026-12-17T06:46:06+09:00",
+     "hot": [],
+     "is_new": false,
+     "facts": {},
+     "guides": [],
+     "others": []
+    },
+    {
      "id": "fcd9d7474c1f",
      "title": "김이탁 국토부 1차관 “내년은 전월세 예산…20년 장기 민간임대 도입”",
-     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBscWhWSy1ldFd1SFMxOE0xblBiMG1LWXN2SExMV0d0V0FqOEJyYjJNeGJhbGZtWmhBcDYzSUN5VGZWd3FMVVpiS2JGS2lEaUhkLWtXZTJLM01sVEVKMlNxdlpfVDc4OTAyMHRPODVHamZLWW9H?oc=5",
+     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5kNGtVdTNuMGZSWDJxRWd5SEJhX0RVa2NKUW1CMV9VYlJpQXZ1M3JQTzB0d0hxa3o5YzdVSU12M19vZTVDZUlXV2tUb094blVnejBkYw?oc=5",
      "source": "이투데이",
      "published": "2026-12-16T16:21:00+09:00",
      "hot": [],
      "is_new": false,
      "facts": {},
      "guides": [],
-     "others": []
-    },
-    {
-     "id": "a94a7f58101c",
-     "title": "[선발공고] 2027년도 백암복지재단 주거지원장학생(특화형매입임대주택 입주자) 모집",
-     "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1qeEJXUjJQUEtYUXR1QUtRWUtPbXdvbHphWHJYcG5MbllOU18tR0VFa0pYdVBkcnBlSURpWXpBTGQ1Um5DdmJGMVQzNlQ3SmJw?oc=5",
-     "source": "디자인정글",
-     "published": "2026-12-15T17:00:00+09:00",
-     "hot": [],
-     "is_new": true,
-     "facts": {},
-     "guides": [
-      {
-       "name": "매입임대",
-       "text": "청년(19~39세)·신혼부부·저소득층 대상, 무주택 + 소득·자산 기준. 시세 40~80% 수준 임대료."
-      }
-     ],
-     "others": []
-    },
-    {
-     "id": "ec6fb9d2fd25",
-     "title": "SH, 공공주택 입주민 교류 위한 공연 개최…‘위례23공연단’ 대상 수상",
-     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE82NUlZSDl4X3JsOWZjMC1HREdnLWlJMElXSFFEYkFmbFplendFQTE0aHM2Z0IzZThzRDNCNmtRcVFWTlI0eVRxRmtYTV9TM05hYV9Oa2Rpb0xZNTgzUVUtMw?oc=5",
-     "source": "NSP통신",
-     "published": "2026-12-15T16:52:57+09:00",
-     "hot": [],
-     "is_new": false,
-     "facts": {},
-     "guides": [],
-     "others": []
-    },
-    {
-     "id": "a05e16b71720",
-     "title": "대전도시공사, 매입임대주택 111세대 방범시설 개선",
-     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE04MjVER2U1anNnZ1RheElaNzh1N0d3MXRlNGhyMWd2NE9fN3ZiZmNlR3luUlhOMU9XUDk3Mm9qVVF6Q3BjNm95X0hVS2ZzQjJVSmhhdlBhS21FSVd3Z1BqNWdrQV9UM190bmc?oc=5",
-     "source": "뉴스티앤티",
-     "published": "2026-12-15T16:00:23+09:00",
-     "hot": [],
-     "is_new": false,
-     "facts": {
-      "supply": "111세대"
-     },
-     "guides": [
-      {
-       "name": "매입임대",
-       "text": "청년(19~39세)·신혼부부·저소득층 대상, 무주택 + 소득·자산 기준. 시세 40~80% 수준 임대료."
-      }
-     ],
      "others": []
     },
     {
@@ -3990,18 +4378,6 @@
      "others": []
     },
     {
-     "id": "428f7ea6a64f",
-     "title": "LH 청약 부적격 처리, 가처분 인용으로 지위 회복",
-     "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBMZVdUanJOZEhvNUFLTC1lVDg5UWttYlpPOFppNmVzSXhySWNhYl8zcmpCYUE4QUN2MEw2TllnenVQN3Y0YWxSdUl5RVozekU?oc=5",
-     "source": "로톡",
-     "published": "2026-12-15T05:45:31+09:00",
-     "hot": [],
-     "is_new": false,
-     "facts": {},
-     "guides": [],
-     "others": []
-    },
-    {
      "id": "754612ed669f",
      "title": "취업 준비부터 청약 자격 확인까지… 전 국민 무료 '모두의 AI' 15일 출격",
      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9KUWptVW9WTHN5Tk1iM2hsVFBjbzZJSVM3OWdqMm9xZEhpMGViN3huLTVnbFd3U1pRaGVxOU9LUEFEaGhYRkRYS2E0R1FFbThBNHk0UEFyd04xcFJFbzhDbXhSS29RODFEdzJlaThR0gFzQVVfeXFMTXhRYWRjd1hrV2xRR1VfMTFBMlFjaWZ2N25sVnZUTjBpUmxHV2NkOUlZU3lPOU5GdkdtQnI4cXN4MGZIM1k2b05ZRGQ3NldXWnNKcDFnZ3JhcTZMQ3V2bUZhVm9VQzVfVG1CZU8wZzlrVjNObw?oc=5",
@@ -4026,6 +4402,25 @@
      "is_new": false,
      "facts": {},
      "guides": [],
+     "others": []
+    },
+    {
+     "id": "436ba23ae6aa",
+     "title": "부산시청 앞 행복주택2단지 청약 6000명 몰려… 경쟁률 5.5대 1",
+     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9vM0w5S1JTOUtqVmhrNWlSRTJlYnU5dE00UXVzQTVBcWh4WXRoOGJmTV9xQmRQclE0MFNJb1g0RU9qc3BHSFJsWDFRLXBNdl9KTTRuajZPT3VBRHBFdDFsaGcxS2RoUTNSZHRZN0ZHdlMtWFlwTl9IWk93?oc=5",
+     "source": "스카이데일리",
+     "published": "2026-12-14T17:00:00+09:00",
+     "hot": [],
+     "is_new": true,
+     "facts": {
+      "competition": "최고 5.5:1"
+     },
+     "guides": [
+      {
+       "name": "행복주택",
+       "text": "청년·신혼부부·고령자·주거급여수급자 등. 무주택 + 소득(도시근로자 월평균소득 100~150% 이하)·자산 기준. 임대료 시세 60~80%."
+      }
+     ],
      "others": []
     },
     {
@@ -4070,27 +4465,6 @@
      "name": "LH 임대료 꼬박꼬박 내면 신용점수 가점"
     },
     {
-     "id": "026b413d1f73",
-     "title": "'서울 청년 주거 지원' SH·LH, 임대주택 오늘부터 동시 청약",
-     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9WWTFQVGp4aEFONU5UNF9HNTV3MENBNE5YN09oUTdvSWxRUUZ0akV1RnBfZnNVNTBDNE9fM3QtWFRMZWtXODBUQ0xleFdzQW9PUC1GbURvc3poSlBxcWJJ?oc=5",
-     "source": "MTN 머니투데이방송",
-     "published": "2026-12-14T06:00:30+09:00",
-     "hot": [],
-     "is_new": false,
-     "facts": {
-      "start": [
-       "2026-12-14",
-       "2026-12-14"
-      ],
-      "eligibility": [
-       "청년"
-      ]
-     },
-     "guides": [],
-     "others": [],
-     "name": "서울 청년 주거 지원"
-    },
-    {
      "id": "700dd56d0758",
      "title": "\"고흥에 첫 모듈러 임대\"…LH, 고령자복지주택 모집",
      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1ITWJQeXJPOGVjaThLbFN3VktjRXlOTVcyU0R5OEMtM1o3d3cwaHVOVGtXQ0RwbGlMX2RnRHZUUG8zNHVKMHE1S1Z2V0hIcDAtWUhiSXBuOVZNNGJ3d01oRTRpaXVJa0x0NTFKZnk2RQ?oc=5",
@@ -4108,42 +4482,18 @@
      "name": "고흥에 첫 모듈러 임대"
     },
     {
-     "id": "f7e6be9dc8ed",
-     "title": "거제시, 민관 협력으로 도민행복주택 첫 결실 맺어",
-     "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTFB6cm52Y2g5SnQyNnpvdEh0NjY0NTA1ZmpFZWxGb2NOTXRWcVlQR3dVR3FscDhUS2lZRldKWVdUaE1yUnc?oc=5",
-     "source": "뉴스팟",
-     "published": "2026-12-11T12:06:50+09:00",
-     "hot": [],
-     "is_new": false,
-     "facts": {},
-     "guides": [
-      {
-       "name": "행복주택",
-       "text": "청년·신혼부부·고령자·주거급여수급자 등. 무주택 + 소득(도시근로자 월평균소득 100~150% 이하)·자산 기준. 임대료 시세 60~80%."
-      }
-     ],
-     "others": []
-    },
-    {
-     "id": "490e21313fcb",
-     "title": "내년 수도권 공공주택, 5만 6,000가구 나온다",
-     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9tSzFNYzJLN1NVTUY1QzVVSElTb1pkSW5WRnpZOUdEb016Um5TME5NS0NUamhWWENzeU5UZHRkNDZhcjBObDZlc1FkN1p0SlBWUkE?oc=5",
-     "source": "네이버페이 머니스토리",
+     "id": "b4b40cd4ad9b",
+     "title": "[정책안전리포트]노동자 7만6000명 미청구 퇴직연금 1710억원…수도권 공공주택 5만6000호 모집 계획",
+     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5pZXF0TzFXTzJOYkxKUUE3aXkxVlVFWWFwNDEtZ2t0WmphSlJ2bDNvRjFLTWpQalU4clpmVnBkTVd4RGZwazVoQXFrUlA5ZlFFczRXU1J2allDVU1YRGNWOEUzMW5aNzVBQTdyODB5TGlsRW_SAXdBVV95cUxNb1RZU25KSy1kalBtekR5Q05DUGpoSE5CQUZ6VkdHMGhQTDY4VFAtQkFfRXVfcTBkVmRFY0tpSS0zVTlQa3QwckpYMWJ4MW52VWttdjNYdjRza0EzUHNzbDFiZ3EtV0p4UDlkX0NFUGVyTjBfaXZabw?oc=5",
+     "source": "스포츠 피플 타임즈",
      "published": "2026-12-11T11:30:06+09:00",
      "hot": [],
      "is_new": false,
      "facts": {
-      "supply": "6,000가구"
+      "supply": "5만6000호"
      },
      "guides": [],
-     "others": [
-      {
-       "title": "[정책안전리포트]노동자 7만6000명 미청구 퇴직연금 1710억원…수도권 공공주택 5만6000호 모집 계획",
-       "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5pZXF0TzFXTzJOYkxKUUE3aXkxVlVFWWFwNDEtZ2t0WmphSlJ2bDNvRjFLTWpQalU4clpmVnBkTVd4RGZwazVoQXFrUlA5ZlFFczRXU1J2allDVU1YRGNWOEUzMW5aNzVBQTdyODB5TGlsRW_SAXdBVV95cUxNb1RZU25KSy1kalBtekR5Q05DUGpoSE5CQUZ6VkdHMGhQTDY4VFAtQkFfRXVfcTBkVmRFY0tpSS0zVTlQa3QwckpYMWJ4MW52VWttdjNYdjRza0EzUHNzbDFiZ3EtV0p4UDlkX0NFUGVyTjBfaXZabw?oc=5",
-       "source": "스포츠 피플 타임즈",
-       "published": "2026-12-11T11:30:06+09:00"
-      }
-     ]
+     "others": []
     },
     {
      "id": "9fdbe5696a0a",
@@ -4165,6 +4515,23 @@
      "others": []
     },
     {
+     "id": "f7e6be9dc8ed",
+     "title": "거제시, 민관 협력으로 도민행복주택 첫 결실 맺어",
+     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5EdERkV0xUaU4ybXhNd1FydmkzQ0R3MmJOeTBsU0FfMWxtTDBoUUJxdEtJaWZyaHJzRzJFZS1peTBycmZjUlJoYklGS1N3NnZjcTUxWlBzV0RBZUlkWVVsbkhVaUfSAWhBVV95cUxQNXdoVDlRMVUtUjJlbHZXMmVuUnY2eHV1cVE0YjdZcUVRSG1Ua1ItTUN2UUYxMkJ0OUhCRTludVU0UVFKZ18wX1ZTVUtoRlNkLVM5RWVaSW4zU1NlVVZfMGJPZmJnWmh6Vw?oc=5",
+     "source": "경남뉴스통신",
+     "published": "2026-12-11T10:45:38+09:00",
+     "hot": [],
+     "is_new": false,
+     "facts": {},
+     "guides": [
+      {
+       "name": "행복주택",
+       "text": "청년·신혼부부·고령자·주거급여수급자 등. 무주택 + 소득(도시근로자 월평균소득 100~150% 이하)·자산 기준. 임대료 시세 60~80%."
+      }
+     ],
+     "others": []
+    },
+    {
      "id": "5df3c4160d7e",
      "title": "“살아보고 내 집 마련 결정”… ‘신안 남양휴튼 더 퍼스트’ 금일 임차인 모집",
      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE83cndZREVEb0xwaDdEcHlZRlRWR2ZqRWh6T3NTUUN3UEc4ZDU4OWhEVnFZX2ZUV2dDT3AzR3VLMDJHSzRhQXE2QTJ5RFhyZjJUV0xDaWlYZjJOTkF5STIzOWNMZlptRFg0Y1930gFvQVVfeXFMTlRHQWVnb19WdTNhZ3NpaEh3VUItUXdIVkp0dkxpaTZnTnhtYzJuSjdwejlNVmxRLW1KUHRpRnNGcVA0QTdoR1liRmU3dEpDclVoVlBtbWt3alFqZEs2WVR5QXUzUlBWV0Y2X0RyR0JZ?oc=5",
@@ -4181,25 +4548,6 @@
      "guides": [],
      "others": [],
      "name": "살아보고 내 집 마련 결정"
-    },
-    {
-     "id": "ebcf609a7d16",
-     "title": "[주간 캘린더] 12월 3째주 청약 특공/줍줍 | 부동산 뉴스",
-     "url": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE5faTZhdF9jMkZJelJ5V1NtZl92THFjUE9EZzdIWjg2ZHhWdHNsUGhGcGdTcFoyWkxxMklLa2o0Tlk?oc=5",
-     "source": "홈두부",
-     "published": "2026-12-10T11:11:45+09:00",
-     "hot": [
-      "줍줍"
-     ],
-     "is_new": false,
-     "facts": {},
-     "guides": [
-      {
-       "name": "무순위(사후) 청약",
-       "text": "성년 무주택 세대구성원만 신청 가능(2025년 개편, 유주택자 불가). 지역 거주요건은 지자체·공고마다 다름. 청약통장 불필요. 당첨 시 재당첨 제한·전매제한 적용될 수 있음."
-      }
-     ],
-     "others": []
     }
    ]
   },
@@ -4209,10 +4557,223 @@
    "icon": "💰",
    "items": [
     {
-     "id": "eb679bf47b39",
-     "title": "‘청년 생애 첫 연금보험료 지원’ 사전신청 75일 만에 10만 명 돌파",
-     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9aTDk3S1BXcHJjbzlGdG1lQTRueTdjR2FlSXVjVThMMXFsWjBBQ1lSTHFmTVRNSDNhczF0Z3hVdEUzS3dJdWcwVUJSODljWTRwVTZERGQzSUZMdEpic1l1RjVTZHpfTkFfbkVzRQ?oc=5",
-     "source": "베이비뉴스",
+     "id": "221e3f1c953b",
+     "title": "서울시교육청, 21일부터 열흘간 ‘교육급여 바우처 현장 접수’ 한시 운영",
+     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9DWHNXcXNvUVB6SDVNaFNnaEwtNm12TVZvZWp3VWFZVE5kOE04RkQwT1JMWkRCYkQxSVl0dXJDeTV6Wk95QnVNa3dITnF3RW01Vmo2WjREQ1lwMnpTR2RGSURzOU9EUQ?oc=5",
+     "source": "한국대학신문",
+     "published": "2026-12-17T18:15:46+09:00",
+     "hot": [
+      "최대"
+     ],
+     "is_new": true,
+     "facts": {
+      "receipt": [
+       "2026-12-21",
+       "2026-12-30"
+      ],
+      "deadline": [
+       "2026-12-30",
+       "2026-12-30"
+      ],
+      "start": [
+       "2026-12-21",
+       "2026-12-21"
+      ],
+      "amount": "86만원"
+     },
+     "guides": [],
+     "others": [
+      {
+       "title": "서울시교육청, 12월 21~30일 교육급여 바우처 현장 접수 운영",
+       "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1NQTRRRVI0QjlMOFF5aEVMU3dGNlhfcURBSml4SHJoQ0x5T2l1NVg2czY2bTVoMktkUkUzT3pQM21MVnUzcGFCZWVoNDlPM05RVFIxaG9nMmtUSVljV1NzQWxDYnNQenNlQV81Y2V5azM4QQ?oc=5",
+       "source": "웹이코노미",
+       "published": "2026-12-17T18:15:46+09:00"
+      },
+      {
+       "title": "서울시교육청, 12월 21일~30일 교육급여 바우처 현장 접수 한시 운영 > 뉴스",
+       "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE00RjhtTm5uTDZ3T3FOdUlpbllidWlORDQ4MzRINWhUcUppMUtid3ZyTHhHbEQ3MkpMcjlPMXRfQVoxZEFN?oc=5",
+       "source": "더코리아",
+       "published": "2026-12-17T14:40:56+09:00"
+      },
+      {
+       "title": "서울시교육청, 12월 21~30일 교육급여 바우처 현장 접수",
+       "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE54cFpaR2VMX1dJeG42alM3VGN3OGRCV2RoVElyN1FQeTB4RFVDZUN5R2k0bGtGbk9TblA4MFQ1VmZWRkVwU0U2RFZuUkd2YXhQTTVNdmw1dVA0eW4zVDFTT3JuWk1NdlVLX1VIV1A3Rks0Y3fSAXdBVV95cUxOYkRHYW5UV1hyeG1GV3gxVzR4MkQybFQ2RFdyMGprOExISTBLNjVJMFdLajc0cVRxdzJfUzRkaXR3M3FtZDc2OWh5Y3haOFAzZWJQR1N6RFRjX1EzeXNRT2xTcldfT1VsR1lrbkNfWWJLeEhXVVFQSQ?oc=5",
+       "source": "핀포인트뉴스",
+       "published": "2026-12-17T13:29:42+09:00"
+      },
+      {
+       "title": "서울교육청, 교육급여 바우처 현장 접수",
+       "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE81b25VMllNbDhzLWZjdGctaDVHdEVRZ3AxOFVIN0EwVjhRcWRPYzQzXzZXTm1Bcm5nZEhJbGNRejhlZXRQb3NaS1RxQVFzWURuTWN5NUUxMzZVZjBVTnNLTkVIeFZBeFBvN1BtU1NB?oc=5",
+       "source": "아시아투데이",
+       "published": "2026-12-17T13:21:49+09:00"
+      },
+      {
+       "title": "서울시교육청, ‘교육급여 바우처’ 현장 접수 한시 운영",
+       "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5nXzFZZXZxZzFobHRJSGdkSzJJR2lJeWZ2bi1IUVY1cnJmMWdiR2xtaUdoNVpGQnl1a0hOcjhob0xzZUVhSUFFT1FlVWVzNXYzUGVFbW9Xcmtzel8wSzRJNQ?oc=5",
+       "source": "메트로신문",
+       "published": "2026-12-17T13:09:07+09:00"
+      },
+      {
+       "title": "서울교육청, 30일까지 교육급여 바우처 현장접수",
+       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1YOUV2Z3dTblJHTU53VGs3b3ZxQ05vd0lmYUlxbm4xUmtMUG11M0c5aXpNUEZEWGVxZ0FLc2JUYnVHWk44NEpEQ2VfYS1EbEpDWEVkUm5ydTUwdnfSAWBBVV95cUxPMzRrOWEzcWo1NlRFSlJPR1FSUEE1SmpXMFBIRXZQOFFuSWNFNEdma1ItZ2QzRWZTOWtBSTBwMU91aEtDdThWdzVld1hwSjBiVEp1QzVSQnhzSTQ5VVRsNS0?oc=5",
+       "source": "연합뉴스",
+       "published": "2026-12-17T12:00:09+09:00"
+      },
+      {
+       "title": "'최대 86만원' 교육급여 바우처 놓쳤다면…21~30일 현장접수",
+       "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBPRFdjVDBJZ19BX0VWU3VucFJtcjhvVG1NQUtBYmdlWnY1akk3cjFVNkZuT3hSQVZnS09hU0lYalZLZTQ3Y0VqU1V0WDZ6TjJkQzJwb0F2akZJTHByYnc3OdIBeEFVX3lxTE9POTVyQ2NOSnFTaDU4QTlyRzF4UlF6MjlXVnNhdFpMU2hDdlZfZDJWT0JjelZZcHZtTzBSdkFRWU1TZ1BTYS02UHFOdVdYR0szODVfdGhnOFFNMHh3U2lmMS0yM3VTMUctYmdNVUZjZjlVTTBaZ2E0Nw?oc=5",
+       "source": "뉴시스",
+       "published": "2026-12-17T12:00:00+09:00"
+      },
+      {
+       "title": "교육급여 바우처 놓친 가정, 21일부터 서울 12곳서 방문 신청",
+       "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5HNnBrMzhNTWxpZWpKczZOeGZTOGZTRUp1bU5QTUJTYXlvWmVZNUYxZlhPNl9MQ1o5LVVjek54VjBXQlhMcm8tbmdJWGFIX1BRWUlSM2tiQ1lwQQ?oc=5",
+       "source": "뉴스1",
+       "published": "2026-12-17T12:00:00+09:00"
+      },
+      {
+       "title": "서울교육청, 21~30일 교육급여 바우처 현장 접수",
+       "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBlWnFfZWZwbF9LcWpHbDhMeHRMeWlscks2T3VQallRdnlHOE5yTHBJV0ctOGxkeVJJTHZSUVNBVXo1VHpvWTVLVjB1dlEzejhBeVVpU05CNUwzcmNFSWIxdU1zTHBvaDFRNlE?oc=5",
+       "source": "천지일보",
+       "published": "2026-12-17T12:00:00+09:00"
+      },
+      {
+       "title": "교육급여 바우처 아직 신청 안 했다면…서울교육청, 현장 접수 운영",
+       "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5tSi0zTGFYbGNTR0lmUUZSNTAwVWR5cENRaE02SFV4aXNnOHRDMHRVdUV6UDUwQzF3cHI2OHlKbVVoTUMySG1FUi1Hbmo0SnI0TGsxSkFLSUsyMHdu?oc=5",
+       "source": "뉴스핌",
+       "published": "2026-12-17T12:00:00+09:00"
+      }
+     ],
+     "name": "교육급여 바우처 현장 접수"
+    },
+    {
+     "id": "5826030a2f2c",
+     "title": "[군산시] 21일부터 2027년 농식품 바우처 신청 접수…지원금 인상",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1PSmM1TGJpUFFROC1Lek50MEM2VzB6a1RPaEJ6RWhwYzRlRkM0aFp1dUpWcE1hWjlSbDB4MExrS1NpNy1HdTBiOEl0VmxZRXM2VXR6Nk9xcHZob05TaTRPVlNkWlN2cVY0?oc=5",
+     "source": "투데이안",
+     "published": "2026-12-17T18:00:49+09:00",
+     "hot": [],
+     "is_new": false,
+     "facts": {
+      "start": [
+       "2026-12-21",
+       "2026-12-21"
+      ]
+     },
+     "guides": [],
+     "others": [
+      {
+       "title": "창원시 2027년 농식품바우처 사업 21일부터 신청·접수 시작",
+       "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBaYTBTTGxVSnVvbmxMdFJCelA1M0lUci1TN0JiOG9lam5PRXkzZm8yb2RoNy1oUlAyeU9WaXpKbk1WYXdveTFiQlhWbU1keVltYVFNeVlrTU53OUJYdk02cGl2R2FwWlo4?oc=5",
+       "source": "경남도민신문",
+       "published": "2026-12-17T18:00:49+09:00"
+      },
+      {
+       "title": "군산시, 내년 농식품 바우처 지원 확대…21일부터 신청 접수",
+       "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9FSGFIZnlySExjR2ZveXJmTmRTX2xZQXh1MzJZeWNsN3JVd3loRGdhLUdwakh6NTZTdmV0NkNnZ0NxcWEyajFteVp4Z2JibnNDNlVXZmZCdnJzYzFLZmJDSU9nSQ?oc=5",
+       "source": "더펜뉴스",
+       "published": "2026-12-16T13:09:15+09:00"
+      },
+      {
+       "title": "군산시, 21일부터 2027년 농식품 바우처 사업 신청·접수",
+       "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBHQS14QXNEcmN0bjZSQlVaZjcxMEUyd2JXV1hpeHRvQndsalV6SWdTeldRV3FPZEpzWnFoSVJTREVjMGZXTnlZUzM2X3llY2dwSmxEMHc5bTNTWW5vRC1VVVNzbDloTlFsaGc?oc=5",
+       "source": "전북제일신문",
+       "published": "2026-12-16T09:12:38+09:00"
+      }
+     ]
+    },
+    {
+     "id": "21b2f92d6d6d",
+     "title": "전남광주시, 내년부터 '혼인지원금' 부부당 최대 100만원",
+     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE52XzVaOGtiY0FSaHl3UXNOUXlKbjdacDZEbEpyNkwyX0VMMlJlM1RnNkZkaXVxVjZkbXhqbERiRVBSVVRKRVZQbUdEbVQ4ZUdRNnFKU2FRa3NkdEhGa3Ew?oc=5",
+     "source": "뉴스1",
+     "published": "2026-12-17T09:44:25+09:00",
+     "hot": [
+      "최대"
+     ],
+     "is_new": false,
+     "facts": {
+      "amount": "100만원",
+      "eligibility": [
+       "소득 기준"
+      ]
+     },
+     "guides": [],
+     "others": [
+      {
+       "title": "전남광주 혼인지원금 부부 최대 100만 원, 2027년 7월 시행",
+       "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5wcnRZa3RFRVBaRkV5UDh1RWxrUUVCRUg3VnNQdFk1Ukg5MDRsTXM1dG1QREVjZGxJWDJGa3hMSWl0TTZxbFdXVXh3?oc=5",
+       "source": "뉴스N연합",
+       "published": "2026-12-17T09:44:25+09:00"
+      },
+      {
+       "title": "전남광주통합특별시, 2027년부터 혼인지원금 최대 100만원 지급",
+       "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE9DWlJ5Vk5PbnhsTEJGajJDaGZTZy1WVzFkTi03WTh1V1pPSzlxcnZCT2ttVWFGWVBHRmFqN2hyTlk4cVJ3TWc?oc=5",
+       "source": "일등방송",
+       "published": "2026-12-16T15:30:00+09:00"
+      },
+      {
+       "title": "‘혼인지원금’ 부부당 최대 100만 원 지원된다",
+       "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9RWjhjaWpTc2JkZnc5aTdDdmpYWkhwWWdKQWg3NU5yZXlzZmtoYzFPSWVQUGEtSmdjcGtyWG5FVkpoa0JyQVpuUmZ6ZTVab09QVjhtVG9rbUpkS2VOeGtjTXpEUHZ1QQ?oc=5",
+       "source": "전남타임스",
+       "published": "2026-12-16T15:00:24+09:00"
+      },
+      {
+       "title": "전남광주, 내년부터 혼인지원금 최대 100만원 지급",
+       "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE11eFhYbVQzeGJsR0J4R1VhZnhVbFlVdHlyVWlXcmRWM1dLcUNvX29ackU2cUhyY1pmRTZKdkQ0NVRfQWJJNjJla0g5SXQ5bkx3TTFJcTh3NHE2WU9NNlJ0UUQ3SG5IU1hxbkl4Q1FvZ2E?oc=5",
+       "source": "신아일보",
+       "published": "2026-12-16T14:46:25+09:00"
+      },
+      {
+       "title": "결혼하면 부부당 최대 100만 원 지급… 전남광주, 내년 혼인지원금 도입",
+       "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5BMVB3dmFsVWI4d2lodHd0TllzNjZwcWZlQmhnLWl2ZDY5a1plWDdJQXB0aUdSUUxPNHNQODE5TmNlOTlxNkNUVHg3U3FOX2FZa1J4a1NsZkNnUHRMQldOcVhPTFJFZ3Nkay1r?oc=5",
+       "source": "충청메트로",
+       "published": "2026-12-16T14:43:43+09:00"
+      },
+      {
+       "title": "전남광주특별시, 2027년부터 부부당 최대 100만 원 혼인지원금 지급",
+       "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5ZNHhQZjNldllWeXZPZXNkWjB2YUNBWWJrNlFxbjNuYjBSU1o1cm9fMzAtOXhaMkx1RFpEMnhLNmFOcnJ2a0FEaEp0R0NXZy1WMmtnZ21oNWZzRFFUOExFRWRHQTl4eG5mYWJMR1pR?oc=5",
+       "source": "뉴스후플러스",
+       "published": "2026-12-16T13:55:00+09:00"
+      },
+      {
+       "title": "전남광주통합특별시, 내년부터 혼인지원금 부부당 최대 100만 원:장애인인식개선신문",
+       "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1vcGJ0NTJBME5lZmpWYzQ1WXZJeTFCLTVBaUY0NEVGRE1RUllUcW01Tk9qQi1KUWZkbUlnYmFZaGxzUXIybW8yYUpXVkJMNGPSAV9BVV95cUxPN3lnd0I4M3U0SFNiZjVjZXdTVjVZaU9OTllBazREWTloY2FpaDJ3ZDJmcWlQeGFyOXNFWVBSTUtsU05rZ21aVm5WTnMzME15U2xpbXNCbnFDaEpjZVNCWQ?oc=5",
+       "source": "장애인인식개선신문",
+       "published": "2026-12-16T11:21:00+09:00"
+      },
+      {
+       "title": "전남광주통합특별시, 2027년 7월 혼인지원금 지급…부부 최대 100만원",
+       "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1Yb2dDVElJUHBIMXNwbnJXanp0c0JrWThSRHU1eVdaZjU4cC1qWTVoZjhjWkNPOHd6N3d5akpWZFY5Rk1NTERDd1pELXYzZmNhdWNoQnNyaGNObVpTRWM1c2dtVDM4R3hmbzNma0NEbXdJc1RqcGI5UUFLdUx0dw?oc=5",
+       "source": "더파워",
+       "published": "2026-12-16T10:47:07+09:00"
+      },
+      {
+       "title": "전남광주시, 내년부터 부부당 최대 100만 원 혼인지원금 지급... 소득·연령 무관",
+       "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5NdndIS0FCZ3I1UkRqSW1icG9HT0NHWXNRSklrd05yVGhDWV9mdFJua2p6d3lKdUlrVmdUeEpqb0dRdUNiUmVKX1dGZEczU1JmVWtpOU9wY3R6N0NzaXVGMkVjVXRQRzUyT29PTUVxN1XSAXRBVV95cUxPUXlpbi1BY1AxbWFGVGV2WTNpR1NhdkVqUm9qcFZwNTFzNVdVc1Ywa3djSnN6Zy03Z2RSWmNrRklGLTRnMDRhaTFGdERvQ191U1o1VUcxdjFzTkY0SFd0TWNBcjIxeGxScTBSNG1la1QyT3BFOA?oc=5",
+       "source": "뉴스워커",
+       "published": "2026-12-16T10:05:00+09:00"
+      },
+      {
+       "title": "전남광주통합특별시, 부부 모두 요건 충족 시 혼인지원금 100만원",
+       "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBLeE5UakhnZS1JXzhpdEtvT3piamI5eEdXZFRDQUcyNjg3T1F3QnN1OU8tMlcycDJPVE1lWWd1bkl3OW1qTV9PMWVfRVdvUUFVYk9uZXBYYVB6ZHhwNnJPdXNGREY?oc=5",
+       "source": "매일일보",
+       "published": "2026-12-16T10:03:48+09:00"
+      },
+      {
+       "title": "전남광주통합특별시, 내년부터 혼인지원금 부부당 최대 100만 원",
+       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFAtT2tYbU5VNFdNOXdYODFsazlnZDE2bGtHcDYwUUtPUXFxbmUzQUhhaF9SVWFzMzB0TWhPYTdwWG96V2VzRUtobHppQUtMMzZUTl9CdEI3RjdVaDQ?oc=5",
+       "source": "연합뉴스",
+       "published": "2026-12-16T09:52:08+09:00"
+      }
+     ],
+     "name": "혼인지원금"
+    },
+    {
+     "id": "64a284b1a0eb",
+     "title": "‘청년 생애 첫 연금보험료’ 사전신청 75일 만에 10만 명 돌파",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9rQ09lOXpjdnVxYWYzQnRianljbS1yNmV3SmlYbXdONVZrY3BvSm1USkZHVnpDZ296V2VrTDhNYnU0Wm1ENUJ2OFhHOFZCdXk0bTNqX1R1clFDWWFyVUZfa0hqME5Mejhxbm9wSm1ZU2M?oc=5",
+     "source": "https://www.medicalworldnews.co.kr/",
      "published": "2026-12-17T08:34:31+09:00",
      "hot": [],
      "is_new": false,
@@ -4242,34 +4803,16 @@
        "published": "2026-12-16T14:36:34+09:00"
       },
       {
-       "title": "청년 첫 연금보험료 지원, 사전신청 10만명 넘어",
-       "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1Kbzk5SGtYd2N1UWN1YUpOenI4U0RDM2NsYlNQSnU1OURnS05hMmlnMWVnMGpIRXFsZDlFSmg1X2dZWk5CTnNqN2tPMFJpUVEwSGpGSExrXzNBMmFMdGtTcXMtdjQxOS1f?oc=5",
-       "source": "평택시민신문",
-       "published": "2026-12-16T10:56:52+09:00"
-      },
-      {
        "title": "「청년 생애 첫 연금보험료 지원」 “사전신청 10만 명” 돌파! 청년 ‧ 부모 관심 뜨거워",
        "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5wMWdnTzBxcjQ1V2I1bTF3bTdfWFRxMVhYaTFjcVMtNzVzTHJHRE5jeE5XTnZaS01STnhrODlOdy1KNkZhSEFCclZR?oc=5",
        "source": "얼리어답터뉴스",
        "published": "2026-12-16T10:27:05+09:00"
       },
       {
-       "title": "‘청년 생애 첫 연금보험료’ 사전신청 75일 만에 10만 명 돌파",
-       "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9rQ09lOXpjdnVxYWYzQnRianljbS1yNmV3SmlYbXdONVZrY3BvSm1USkZHVnpDZ296V2VrTDhNYnU0Wm1ENUJ2OFhHOFZCdXk0bTNqX1R1clFDWWFyVUZfa0hqME5Mejhxbm9wSm1ZU2M?oc=5",
-       "source": "https://www.medicalworldnews.co.kr/",
-       "published": "2026-12-16T10:18:45+09:00"
-      },
-      {
        "title": "18세 청년 국민연금 첫 보험료 전액 지원…사전신청 10만 명 돌파",
        "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5TQXlReWN2U2FaVjBUaXBYODU0SUl4Nm8tdGdkOUZjbGRiNnVzMjVhWHFzN0Q1UW1VdnlqM2FPakYtRzN2Z0xMQi1vM3c1SFpaWHN6SkVwa2g4NEhkZFByTFpKNEI0c3NNZE1LWmtHbTQ?oc=5",
        "source": "https://www.thedailyeconomy.kr/",
        "published": "2026-12-16T10:17:18+09:00"
-      },
-      {
-       "title": "보건복지부·국민연금공단 ‘청년 생애 첫 연금보험료 지원’ 사전신청자 10만 명 돌파",
-       "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1TNmR2Q3RCNDZ0WEJBa2p3cmxCbl8ybkhka0VxNl9hT1luOUYxLXRfMzUzdjFFRzNnQUtVN00xRklrVmEwWVBFRzBxdWJIc0VySlJYbzl5RDl4QWZfY3FZaE9KbVY1dWloZnh6ek5JcU9VQQ?oc=5",
-       "source": "디스커버리뉴스(DISCOVERYNEWS)",
-       "published": "2026-12-15T19:27:47+09:00"
       },
       {
        "title": "청년 첫 국민연금 지원 사전신청 10만 명 돌파…2009년생 대상",
@@ -4294,21 +4837,9 @@
        "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE16Zk9ZT1JIWEFPazJWLWFqSkJXN1pBT0twbEhfb3NndlE3ampoUDdpT1JudUFzb0IxNHM0NE02SXFpbEptVHluNHVCdjA5d1prZk9BR29SYjBWOEI0OTB4cnRHcmlJcmpKUnJrcUJXQjlQMHQ3eFZpdDBiSlI?oc=5",
        "source": "진해신문",
        "published": "2026-12-15T13:28:00+09:00"
-      },
-      {
-       "title": "접수 75일 만에 …‘생애 첫 연금보험료 지원’ 신청 10만명 넘어서",
-       "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE0xQ1ZmUEczUTI0S2tXdkxSbjB2VF9nSnJNWk9TakVHUDNpQ2tVY1FoXy02SE82bGZpTjRpVENoNmNwQkw0TEtvSENkd0t1NUZwb0EyeUdFbTRVMW56akhScGVuT1hZb21XWDNTQVdVOVU?oc=5",
-       "source": "팍스메디컬뉴스",
-       "published": "2026-12-15T07:36:23+09:00"
-      },
-      {
-       "title": "청년 첫 연금보험료 지원 사전신청 10만명 돌파…접수 75일 만",
-       "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1uUHNnak8wZXJkUm5pbWVjemlNMHJFTDlRbENWSHpLVXB1Q0tZM0F2YnktdGFkZkRBQVNaTHlHMDRCc0k4ZS0wd1M1NDJjWlBSOFYtYVJyTF9QYUJHVUpBWnRGNjJkelBZUWpLelF3?oc=5",
-       "source": "https://www.newfilenews.com/",
-       "published": "2026-12-15T00:57:19+09:00"
       }
      ],
-     "name": "청년 생애 첫 연금보험료 지원"
+     "name": "청년 생애 첫 연금보험료"
     },
     {
      "id": "917cfacba28c",
@@ -4346,143 +4877,129 @@
        "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1tRGFJODRuaG9xZzhwZWJwYVJSRC1IR19NX014bFRmc2lxeHo4NWJQRDFmSkZDSjN2a3Q4YkZYNXUtdFpubW9FY09CZEREXzZ5QmtEQWhvUXd0VzBTSGhqdFlyaG51cl96d3k4amxn?oc=5",
        "source": "S저널",
        "published": "2026-12-15T15:36:17+09:00"
-      },
-      {
-       "title": "\"국내주식 투자 시작하세요\"…삼성증권, 투자지원금 2만원 지급",
-       "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5hRk5ib2lhOExBYzdpQU5pQXpudnl1UHVFaHVrejYyT0VmWkFJcl83N0NGMmMwWjY1eEdaay1xaGpJZXVtV0RhdEF1OUxDY0g1OGZNMUYzSVhlQQ?oc=5",
-       "source": "파이낸셜뉴스",
-       "published": "2026-12-15T10:24:24+09:00"
-      },
-      {
-       "title": "삼성증권, 국내주식 투자지원금 이벤트 실시",
-       "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1FRm5Ja3NDZ2tZM2NfNzQzUFZsR2JtMW9UOEV5Xy14RElWUnpfeUJ5VWFyQUtaMWo0dmJWSy1DVjRTekdScktPaGtMOVdxRUZ5OGJnSzU5TDFEbXgyVFFOSEJWOV9nZXcxQXY5SA?oc=5",
-       "source": "뉴스웰",
-       "published": "2026-12-15T09:52:07+09:00"
-      },
-      {
-       "title": "삼성증권, 비대면 신규 고객 대상 국내주식 투자지원금 이벤트 진행",
-       "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9mSzl4R1BJcnpYeW9KbUdOSDQyLVVMcUVXVW5FX24tZjg1MFFIdzlIWkVZVll5NHp5LXFBSFIwNTRERmR4Y2U5UjE0blNzc1RkUnVKVjE0WUpVZzB1ZE4zSGR4U1FRVy1maW9BS0MtaEFiUdIBckFVX3lxTE9mSzl4R1BJcnpYeW9KbUdOSDQyLVVMcUVXVW5FX24tZjg1MFFIdzlIWkVZVll5NHp5LXFBSFIwNTRERmR4Y2U5UjE0blNzc1RkUnVKVjE0WUpVZzB1ZE4zSGR4U1FRVy1maW9BS0MtaEFiUQ?oc=5",
-       "source": "메가경제",
-       "published": "2026-12-15T09:26:27+09:00"
       }
      ]
     },
     {
-     "id": "e47e89a0f0cf",
-     "title": "‘혼인지원금’ 부부당 최대 100만 원 지원된다",
-     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9RWjhjaWpTc2JkZnc5aTdDdmpYWkhwWWdKQWg3NU5yZXlzZmtoYzFPSWVQUGEtSmdjcGtyWG5FVkpoa0JyQVpuUmZ6ZTVab09QVjhtVG9rbUpkS2VOeGtjTXpEUHZ1QQ?oc=5",
-     "source": "전남타임스",
-     "published": "2026-12-16T15:30:00+09:00",
-     "hot": [
-      "최대"
-     ],
-     "is_new": false,
+     "id": "87aa059bdbff",
+     "title": "봉화군 청소년바우처 가맹점 업종 확대 모집",
+     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1DaTNzQzI4RlN6QjJxUlpKb0F2NTNvU0FqOF9pX1BtaFplQzVRckwzU0tRZDNrd01GQXhFUmZKQXJhbDBuMlVlNGxLNkNTR0tVb3RVU09SdGdLU0RtTTZWeQ?oc=5",
+     "source": "www.newsgb.co.kr",
+     "published": "2026-12-18T09:10:18+09:00",
+     "hot": [],
+     "is_new": true,
+     "facts": {},
+     "guides": [],
+     "others": []
+    },
+    {
+     "id": "63606d040737",
+     "title": "2027 민생지원금 신청 대상?",
+     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBzQlNpOXF5UEltOXpoUXo4TDltWUZhYWg5UkNSdllvbUlhUVN6eWZER3hQd0h1MWI0X3FWQm9wU3J3WWZ6cnJWZXEwWXVuUXpVRlA3STlncnpabHJZb3o0MUp5NEc?oc=5",
+     "source": "bnt뉴스",
+     "published": "2026-12-17T23:56:17+09:00",
+     "hot": [],
+     "is_new": true,
+     "facts": {},
+     "guides": [],
+     "others": []
+    },
+    {
+     "id": "214962fdc1b5",
+     "title": "국세 환급금 조회 찾는법 홈택스 3분 환급 신청 가이드",
+     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1tTlBYaGFMNkRNTE9nTmMxcHNxcmhGZVBSd3hlbXBEQllDb0RLZjB0TjhsZ2VmZk12dEEtRDY4UlhielhVRnFNUng4Zw?oc=5",
+     "source": "재경일보",
+     "published": "2026-12-17T19:48:21+09:00",
+     "hot": [],
+     "is_new": true,
+     "facts": {},
+     "guides": [],
+     "others": []
+    },
+    {
+     "id": "4219c568757f",
+     "title": "교육급여 놓친 가정에 '추가 신청' 기회…서울교육청, 현장 접수 한시 운영",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5GeFNBVThrbF92YmJtckx0ckFEa0VuWTY1RmN4OVA3Z0VnQXRoU2lRVG0xOHpCSHF6NVFEWE91Zmt2WGR3akFVSThvNmt5M2lXdmdJYjU0NkNBZzZOV1hCb3FsNUVCTE4t?oc=5",
+     "source": "한국NGO신문",
+     "published": "2026-12-17T14:54:53+09:00",
+     "hot": [],
+     "is_new": true,
+     "facts": {},
+     "guides": [],
+     "others": [],
+     "name": "추가 신청"
+    },
+    {
+     "id": "d929f8aae1b2",
+     "title": "[단독] 숨은 돈 찾는다며 정보 싹쓸이… 뱅크샐러드도 마이데이터 부당 수집",
+     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOWTk4SmJiV25fZkZwcGRiZmdQbFlNRkx2b0pCaXJyc1p1eDBoOHRudU1xangtOEN6UnExU0NpSFNLNEZmbmlSZVBHOTF1VWh3emQ0cC1FVGI2cDNVT1RPMEhfV3ZWcnZVVWFjNUcxSHhfSHNkVlRnbGlSVm96bGdXdNIBlAFBVV95cUxONGpyQUY3SElJX2E1VE9YekRCenU3bWI1Y3p0Sm1tbFE4cWJnRjYzdjY1Q0pia05aZ1FfcGJDXzhUamtra1FUY0p1VDBGM3JnS3g5Q1dvT25IQzdZOVV4NDkxYTZ4aVdORVFqTXVnUTN6Q1FOQmJ0VGxYeHBjTXp3VUxsTmRoQy1UV1hYRUY3LVNtZnhJ?oc=5",
+     "source": "Chosunbiz",
+     "published": "2026-12-17T14:11:00+09:00",
+     "hot": [],
+     "is_new": true,
+     "facts": {},
+     "guides": [],
+     "others": []
+    },
+    {
+     "id": "9ec71ca2c7ed",
+     "title": "심리상담 시행령 근거로 든 바우처, 올해 지자체 곳곳 예산 바닥나 신청 마감",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9iT0tqdW9wckEya2szekl2a3VMb3gyeVhiSUpwOEVKcFpVdmVEM2kzUGVDX3FUOXZoakw5eGhULVRQQ3c4UW1icEZmSmIyRU9BM3ljYUlBUGstNDI4V190Nkt0eDVoOGIwUEFLN05R?oc=5",
+     "source": "https://www.seoulilbo.co.kr/",
+     "published": "2026-12-17T13:45:20+09:00",
+     "hot": [],
+     "is_new": true,
+     "facts": {},
+     "guides": [],
+     "others": []
+    },
+    {
+     "id": "8f97e7d56d35",
+     "title": "종합소득세 환급금 조회 방법 및 홈택스 지급일 확인 총정리",
+     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5yS2tfdmhHSGkzdHMxWFNUUEtKX25fX3BuVkRGUE9qQjkwOF9XN25xNHVJX3puQVVUWDFhWE9UaXdxek9zUFpnRS1VWQ?oc=5",
+     "source": "재경일보",
+     "published": "2026-12-17T13:44:32+09:00",
+     "hot": [],
+     "is_new": true,
      "facts": {
-      "amount": "100만원",
       "eligibility": [
        "소득 기준"
       ]
      },
      "guides": [],
-     "others": [
-      {
-       "title": "전남광주통합특별시, 2027년부터 혼인지원금 최대 100만원 지급",
-       "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE9DWlJ5Vk5PbnhsTEJGajJDaGZTZy1WVzFkTi03WTh1V1pPSzlxcnZCT2ttVWFGWVBHRmFqN2hyTlk4cVJ3TWc?oc=5",
-       "source": "일등방송",
-       "published": "2026-12-16T15:30:00+09:00"
-      },
-      {
-       "title": "전남광주, 내년부터 혼인지원금 최대 100만원 지급",
-       "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE11eFhYbVQzeGJsR0J4R1VhZnhVbFlVdHlyVWlXcmRWM1dLcUNvX29ackU2cUhyY1pmRTZKdkQ0NVRfQWJJNjJla0g5SXQ5bkx3TTFJcTh3NHE2WU9NNlJ0UUQ3SG5IU1hxbkl4Q1FvZ2E?oc=5",
-       "source": "신아일보",
-       "published": "2026-12-16T14:46:25+09:00"
-      },
-      {
-       "title": "결혼하면 부부당 최대 100만 원 지급… 전남광주, 내년 혼인지원금 도입",
-       "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5BMVB3dmFsVWI4d2lodHd0TllzNjZwcWZlQmhnLWl2ZDY5a1plWDdJQXB0aUdSUUxPNHNQODE5TmNlOTlxNkNUVHg3U3FOX2FZa1J4a1NsZkNnUHRMQldOcVhPTFJFZ3Nkay1r?oc=5",
-       "source": "충청메트로",
-       "published": "2026-12-16T14:43:43+09:00"
-      },
-      {
-       "title": "전남광주특별시, 2027년부터 부부당 최대 100만 원 혼인지원금 지급",
-       "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5ZNHhQZjNldllWeXZPZXNkWjB2YUNBWWJrNlFxbjNuYjBSU1o1cm9fMzAtOXhaMkx1RFpEMnhLNmFOcnJ2a0FEaEp0R0NXZy1WMmtnZ21oNWZzRFFUOExFRWRHQTl4eG5mYWJMR1pR?oc=5",
-       "source": "뉴스후플러스",
-       "published": "2026-12-16T13:55:00+09:00"
-      },
-      {
-       "title": "전남광주통합특별시, 내년부터 혼인지원금 부부당 최대 100만원 지급",
-       "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE04a1hxcUpxS3hYUE9tYzYtcEx6amlYMlg2QkI0aUtDS2xVbjNMb1h3WGhuM3lLbllObnJCQVlKU0pDem1oLXpldTJTWjVTeGlvR0tKRlBLSW9ERnlDUmhBVk1LT21FUTg0aXBOTG13?oc=5",
-       "source": "아시아투데이",
-       "published": "2026-12-16T13:45:56+09:00"
-      },
-      {
-       "title": "전남광주통합특별시, 내년부터 혼인지원금 부부당 최대 100만 원:장애인인식개선신문",
-       "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1vcGJ0NTJBME5lZmpWYzQ1WXZJeTFCLTVBaUY0NEVGRE1RUllUcW01Tk9qQi1KUWZkbUlnYmFZaGxzUXIybW8yYUpXVkJMNGPSAV9BVV95cUxPN3lnd0I4M3U0SFNiZjVjZXdTVjVZaU9OTllBazREWTloY2FpaDJ3ZDJmcWlQeGFyOXNFWVBSTUtsU05rZ21aVm5WTnMzME15U2xpbXNCbnFDaEpjZVNCWQ?oc=5",
-       "source": "장애인인식개선신문",
-       "published": "2026-12-16T11:21:00+09:00"
-      },
-      {
-       "title": "전남광주통합특별시, 2027년 7월 혼인지원금 지급…부부 최대 100만원",
-       "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1Yb2dDVElJUHBIMXNwbnJXanp0c0JrWThSRHU1eVdaZjU4cC1qWTVoZjhjWkNPOHd6N3d5akpWZFY5Rk1NTERDd1pELXYzZmNhdWNoQnNyaGNObVpTRWM1c2dtVDM4R3hmbzNma0NEbXdJc1RqcGI5UUFLdUx0dw?oc=5",
-       "source": "더파워",
-       "published": "2026-12-16T10:47:07+09:00"
-      },
-      {
-       "title": "전남광주시, 내년부터 부부당 최대 100만 원 혼인지원금 지급... 소득·연령 무관",
-       "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5NdndIS0FCZ3I1UkRqSW1icG9HT0NHWXNRSklrd05yVGhDWV9mdFJua2p6d3lKdUlrVmdUeEpqb0dRdUNiUmVKX1dGZEczU1JmVWtpOU9wY3R6N0NzaXVGMkVjVXRQRzUyT29PTUVxN1XSAXRBVV95cUxPUXlpbi1BY1AxbWFGVGV2WTNpR1NhdkVqUm9qcFZwNTFzNVdVc1Ywa3djSnN6Zy03Z2RSWmNrRklGLTRnMDRhaTFGdERvQ191U1o1VUcxdjFzTkY0SFd0TWNBcjIxeGxScTBSNG1la1QyT3BFOA?oc=5",
-       "source": "뉴스워커",
-       "published": "2026-12-16T10:05:00+09:00"
-      },
-      {
-       "title": "전남광주통합특별시, 부부 모두 요건 충족 시 혼인지원금 100만원",
-       "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBLeE5UakhnZS1JXzhpdEtvT3piamI5eEdXZFRDQUcyNjg3T1F3QnN1OU8tMlcycDJPVE1lWWd1bkl3OW1qTV9PMWVfRVdvUUFVYk9uZXBYYVB6ZHhwNnJPdXNGREY?oc=5",
-       "source": "매일일보",
-       "published": "2026-12-16T10:03:48+09:00"
-      },
-      {
-       "title": "전남광주특별시, 내년 7월 혼인지원금 지급…부부 최대 100만원",
-       "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5SZ0dUcFR4V0dEbmVybGw2ZGIxWVlEM2pKa2lDSW4wNk5uZFhEN29DcmRiVTBjd3RudEtZY3BHTTQteXJOUHMxUEh3N1B3ZnhuVVZHRkNVWlhBd3o0dE43T1pycjhGbHh2Q3BNNNIBcEFVX3lxTE5McDVoZlAyYmRDMUtRdlVVYlFwUllKS2pvNTVpeXhYRTM0STEtcC1rTVFQdXExZnlwQnpPOVFuNlZaVWRxQXZKcTB4XzQzMUVsS1RYWDNMeE9CS081OS14U3FlY1hncEJySmRJUVFQRFE?oc=5",
-       "source": "글로벌경제신문",
-       "published": "2026-12-16T09:56:03+09:00"
-      },
-      {
-       "title": "전남광주통합특별시, 2027년부터 혼인지원금 부부당 최대 100만 원",
-       "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5ycGtyOUpMVF9GZUxYVENJOHNpTHpjZVRJVlc5VTBEVHMxelBKeTVVSEJTQmszT2VLaGFERTlXTWd1VEpZOVRZX04tSmQ1R3JCMVlPdVBGVnlIWTVRVFNZZEFvYVhkek50Mks1M2d4WnJqMTRsb1lab1RMVdIBf0FVX3lxTFAzWUk2WkJXN0hsVmhCenVxUEhLSUNfbkVHbXV5d1RkZUlueFlkUWNaSkRNNE5fTFpEeW1NbGhPemItMHNBRUxYYWlULU9RQ1ZCeFRiV3pIQmUtRl94TUVsM1RtRFpPZlNQSWFtRENOenZHaFpTREZ4NXRBY0NUVFU?oc=5",
-       "source": "데일리스포츠한국",
-       "published": "2026-12-16T09:16:35+09:00"
-      }
-     ],
-     "name": "혼인지원금"
+     "others": []
     },
     {
-     "id": "5826030a2f2c",
-     "title": "[군산시] 21일부터 2027년 농식품 바우처 신청 접수…지원금 인상",
-     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1PSmM1TGJpUFFROC1Lek50MEM2VzB6a1RPaEJ6RWhwYzRlRkM0aFp1dUpWcE1hWjlSbDB4MExrS1NpNy1HdTBiOEl0VmxZRXM2VXR6Nk9xcHZob05TaTRPVlNkWlN2cVY0?oc=5",
-     "source": "투데이안",
-     "published": "2026-12-16T13:09:15+09:00",
+     "id": "e6bf56dbcd45",
+     "title": "청년동행센터, 개인회생 지원 청년 96.6% 절차 유지·변제 완료",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1kZF9ZQVBETG9ydll5MW9ZRFc2OUM2WjAzZnl1UWZiTUF6dmk1ejJzOGQzRFdFM3VaYkpSenMxai10WXQ3RGduWlVxVkx0ckhQdTJsTjc3WXZSZVRaUGF2NTFpa2pNLWszd3lVaHdPNA?oc=5",
+     "source": "뉴스파이어",
+     "published": "2026-12-17T13:08:13+09:00",
      "hot": [],
-     "is_new": false,
+     "is_new": true,
      "facts": {
-      "start": [
-       "2026-12-21",
-       "2026-12-21"
+      "eligibility": [
+       "청년"
       ]
      },
      "guides": [],
-     "others": [
-      {
-       "title": "군산시, 내년 농식품 바우처 지원 확대…21일부터 신청 접수",
-       "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9FSGFIZnlySExjR2ZveXJmTmRTX2xZQXh1MzJZeWNsN3JVd3loRGdhLUdwakh6NTZTdmV0NkNnZ0NxcWEyajFteVp4Z2JibnNDNlVXZmZCdnJzYzFLZmJDSU9nSQ?oc=5",
-       "source": "더펜뉴스",
-       "published": "2026-12-16T13:09:15+09:00"
-      },
-      {
-       "title": "군산시, 21일부터 2027년 농식품 바우처 사업 신청·접수",
-       "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9EZHlQZGlFV0RtLU1rdTNTYThLU0hKTWpUTlBQNTBZYjk3OE5rZzF0YXpNZ2o5bXpVUm1YemF3dzFpSWwtSENDQ3N3QjVsUGwzaHJlLVI4UTZ3WVFmRlAxTHhpZWJpVGl3VWk0dHNIbWF3WmIz?oc=5",
-       "source": "코리아안전뉴스",
-       "published": "2026-12-16T08:41:00+09:00"
-      }
-     ]
+     "others": []
+    },
+    {
+     "id": "fd901524c3ff",
+     "title": "'교육급여 최대 86만원 놓치지 마세요'",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9maXgwUWM5cUhhOWR4SUNoamNnNlp1N2VETXRPaUxUQ2hFS2FtV2ktSnZUdHYzUjk3NjFjbFNKNXZsOW1aaXBMWkplWXBhRXUtandLb0JkLUp4QQ?oc=5",
+     "source": "파이낸셜뉴스",
+     "published": "2026-12-17T12:00:00+09:00",
+     "hot": [
+      "최대"
+     ],
+     "is_new": true,
+     "facts": {
+      "amount": "86만원"
+     },
+     "guides": [],
+     "others": []
     },
     {
      "id": "f61222b66ffa",
@@ -4493,7 +5010,7 @@
      "hot": [
       "최대"
      ],
-     "is_new": true,
+     "is_new": false,
      "facts": {
       "deadline": [
        "2026-12-31",
@@ -4521,7 +5038,7 @@
      "source": "강릉뉴스",
      "published": "2026-12-17T06:05:36+09:00",
      "hot": [],
-     "is_new": true,
+     "is_new": false,
      "facts": {},
      "guides": [],
      "others": []
@@ -4556,7 +5073,7 @@
      "source": "다나와 자동차",
      "published": "2026-12-16T16:02:10+09:00",
      "hot": [],
-     "is_new": true,
+     "is_new": false,
      "facts": {},
      "guides": [],
      "others": []
@@ -4582,25 +5099,16 @@
      "name": "서류 없는 원스톱 신청"
     },
     {
-     "id": "797a3652db8e",
-     "title": "부산시, '소상공인 에너지바우처' 신청 이달 31일까지 연장…수도·택시비 등 사용처 확대",
-     "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFAwelZKaEktMUpDZENzYUhBMC1wSFM1dXZiYVBKYnBMOVNLeVZDTTJ2UHNWN0lFcHlCLVVSTFlYYW9HNkJ1MjlocVl3?oc=5",
-     "source": "뉴스N연합",
-     "published": "2026-12-16T15:13:00+09:00",
+     "id": "c2abe53f5eef",
+     "title": "예상 수출 환급액 상시 조회로 환급 사각지대 해소",
+     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE55My1fbVBvUXN5S0M3M0pITlQtMU5FQmFPVWtGeVJVOWxJT0hGQ0lHcVJ0dG1WQ24wdlNhd3VaUkYwUWVYQXcyY19mMGFfdUVaX09oMGsxWGJnR3o1b0l1R2RiRE0?oc=5",
+     "source": "한국세정신문",
+     "published": "2026-12-16T15:26:57+09:00",
      "hot": [],
-     "is_new": false,
-     "facts": {
-      "deadline": [
-       "2026-12-31",
-       "2026-12-31"
-      ],
-      "eligibility": [
-       "소상공인"
-      ]
-     },
+     "is_new": true,
+     "facts": {},
      "guides": [],
-     "others": [],
-     "name": "소상공인 에너지바우처"
+     "others": []
     },
     {
      "id": "785c6f231bd7",
@@ -4627,19 +5135,6 @@
      "others": []
     },
     {
-     "id": "cfa361076ff0",
-     "title": "김포시 모담도서관, ‘책 읽어주는 로봇’ 대여 서비스 시작",
-     "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE0ySGxMSi1YcjBPdFVyV295UVJRVklQVGVxUXNoSkN2WFZGeFZEYThQU2E4a0l3WVlfdVZsY2I0ZVg2S1lJMmxrcDh4S2pnbTRM?oc=5",
-     "source": "뉴스미터",
-     "published": "2026-12-16T11:20:40+09:00",
-     "hot": [],
-     "is_new": false,
-     "facts": {},
-     "guides": [],
-     "others": [],
-     "name": "책 읽어주는 로봇"
-    },
-    {
      "id": "4668f89482ed",
      "title": "정읍시, 2027년 ‘별별꿈 재능바우처’ 참여자 모집…아동·청소년 740명 지원 !",
      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE40OXVlY3dzZG9BS2NQRzg3RzF1SzI1R2dZeUxncnJhZzNFMExvSTl2MEFyNUdLMGdYaTRSN2JSRmdjaktreExZdUx6YmFDUXJvN1FVWWdPYk1JUEk?oc=5",
@@ -4653,30 +5148,11 @@
      "name": "별별꿈 재능바우처"
     },
     {
-     "id": "7439c7fff9ff",
-     "title": "고양시, 2027년 전기·수소차 등 6,105대 보급… 352억 원 투입",
-     "url": "https://news.google.com/rss/articles/CBMiP0FVX3lxTE5vLUVwaWdZa1VkVzI1RkV1VHQ2MVRZZF8tcS0xdF9lc2JTc3BHbjZMN3JpcDJwWnJDTmwyMmVwTQ?oc=5",
-     "source": "사회적경제뉴스",
-     "published": "2026-12-16T09:10:32+09:00",
-     "hot": [],
-     "is_new": false,
-     "facts": {},
-     "guides": [],
-     "others": [
-      {
-       "title": "고양시, 내년 전기·수소차 6105대 보급… 352억 원 투입",
-       "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9WTENmRzJ4Ni1EZkdOUE04MzRoVVJFU2RYdU5DNks5QW1GMzhkVEFIT2NpWVp1RGRfZ09zZ0hHcEQzNmtsWXBCYWNCNEZLNDRyUDQwNkQ2YUFxcGNrVG92QWRn?oc=5",
-       "source": "경인미래신문",
-       "published": "2026-12-16T09:10:32+09:00"
-      }
-     ]
-    },
-    {
      "id": "72515d5abd05",
      "title": "중기부, 영세 소상공인 고정비 바우처 25만원…12월 31일 접수 마감",
-     "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBaNENuVTRCMkh5d3NFNm15RXlOZVBXbndDX1dUVzNicW5fOENqM0ltamNLZS1BWlQ5b1JMc090bHpJcUJmUjBzUFhZRVBjRVlDVlIw?oc=5",
-     "source": "패트론타임스",
-     "published": "2026-12-16T08:12:16+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9TMnRGZXZXbU9udUppbUFWNUZPOTQ0QXlvRTV3VjlCSjFhSjNHLXNwcHJhQTlMU2pwMlpNQlVzRVV0M05IZER0c0xuTlhoLUE?oc=5",
+     "source": "https://www.didimkorea.net/",
+     "published": "2026-12-16T08:13:54+09:00",
      "hot": [],
      "is_new": false,
      "facts": {
@@ -4723,31 +5199,20 @@
      "source": "bnt뉴스",
      "published": "2026-12-16T05:41:37+09:00",
      "hot": [],
-     "is_new": true,
+     "is_new": false,
      "facts": {},
      "guides": [],
      "others": []
     },
     {
-     "id": "a613306236dd",
-     "title": "[오늘의 행사] 12월 16일(수) 노인일자리 신청 24일 마감, 서울라이트 DDP 17일 무료 개막",
-     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBrSjd2ZTQyMW44Z0RBazNvY0U3b0tQZzBlUi1MVGp1TlJkVGFNWGw3ZTdJRkczMFVEX2htdUd2SWZkZ2hrQUNSY3cwZG1td1NYNS1zVk1zaElqaXRQcFV4ajZzU3NmajZiS2hDTDZ3?oc=5",
-     "source": "캐어유 뉴스",
-     "published": "2026-12-16T04:00:00+09:00",
-     "hot": [
-      "무료"
-     ],
-     "is_new": false,
-     "facts": {
-      "receipt": [
-       "2026-12-16",
-       "2026-12-16"
-      ],
-      "deadline": [
-       "2026-12-24",
-       "2026-12-24"
-      ]
-     },
+     "id": "e2155648a71e",
+     "title": "연말정산 미리보기 12월 18일 종료, 예상 환급금 조회와 연말까지 절세 방법 확인하세요 > 뉴스",
+     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5WN292emwwVkl3V2E1RjQ3d1FDNmU3SzJSWVM3SGxGa2t3SXB5VHZFWG45d2s3NU9fZUpXWUVVRmItMUE1cjlpcXczT29NMWZuY1Z3dWlidkpTd1Y4MEUxT1FfclAzdll2ZGc1Y3BWeDh6ZGVkQUY4X1ByVEw?oc=5",
+     "source": "진해신문",
+     "published": "2026-12-16T01:55:00+09:00",
+     "hot": [],
+     "is_new": true,
+     "facts": {},
      "guides": [],
      "others": []
     },
@@ -4781,115 +5246,6 @@
      "facts": {},
      "guides": [],
      "others": []
-    },
-    {
-     "id": "f5c926c79f92",
-     "title": "조희대 탄핵심판 본격화… '100분 토론' 여야 격돌",
-     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1oaC1zQ2lrb21SaWpCajd0azVjRTBHVFhkYWxkVnhwMkZZT21xSWhsWS16dDF6NnFuT2k5Yk5RWURCSjFpSkZOYnZIY0lpd2ZrbXB1U3E4VDZSTnRpMnpWbGVzUTE?oc=5",
-     "source": "bnt뉴스",
-     "published": "2026-12-15T17:41:38+09:00",
-     "hot": [],
-     "is_new": false,
-     "facts": {},
-     "guides": [],
-     "others": []
-    },
-    {
-     "id": "741dee450288",
-     "title": "\"나도 광생이인데!\" 박보영, 이광수 버블 구독 중",
-     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBzMmRVOUV6SXdtTFhRVVk0ZnpiWDNqSHhCdDZsOGUwcFV4QnZaVFYtVC1rSWxYQ3hVQXYzb1hndUgwVGtTUUpIRmw1bUJSWWNieGJrTnA4bmVxY2FBMUdNU3YxTmE?oc=5",
-     "source": "bnt뉴스",
-     "published": "2026-12-15T17:40:44+09:00",
-     "hot": [],
-     "is_new": false,
-     "facts": {},
-     "guides": [],
-     "others": []
-    },
-    {
-     "id": "381fdfc90f37",
-     "title": "이효리, 지드래곤 한정판 신발 선물 인증",
-     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE0wb1h3T1RsS1k5dGlVY0F3cnNmajhZemtLeE50MkxMZGgxYzJ2SVFCNFY5Y2dFaldpMkhXU0JYalpHaFRWSUkxRHZUdmFvSUNJUWRiaWU1N0F1OHMxeWpid2hEMHQ?oc=5",
-     "source": "bnt뉴스",
-     "published": "2026-12-15T17:03:14+09:00",
-     "hot": [],
-     "is_new": false,
-     "facts": {},
-     "guides": [],
-     "others": []
-    },
-    {
-     "id": "a2005b2a33da",
-     "title": "순천시, 어르신 건강바우처 사용기한 12월 31일까지 연장",
-     "url": "https://news.google.com/rss/articles/CBMiNEFVX3lxTE4xMkphMjlYOUV5b2FTSlQtbHpFMmZNYVhXS1BIVXhZMHlMUnVUNUh2QUk5cG8?oc=5",
-     "source": "KJB광주방송",
-     "published": "2026-12-15T16:26:00+09:00",
-     "hot": [],
-     "is_new": false,
-     "facts": {
-      "deadline": [
-       "2026-12-31",
-       "2026-12-31"
-      ]
-     },
-     "guides": [],
-     "others": []
-    },
-    {
-     "id": "ebd94d8a2a82",
-     "title": "조현아, 17kg 감량 후 달라진 분위기",
-     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBWYjVvYkU2MVp0RWplUGNudFdNa21GMHhzSlNyU2xJeHhTMWJVQnRNZFFqYjRldVlIczQ4MEYzcjFHdTBUejZDbnBHc2FoTTdIcE5hOEVBZDFtZEpzSC1ub3F3Sm8?oc=5",
-     "source": "bnt뉴스",
-     "published": "2026-12-15T15:49:58+09:00",
-     "hot": [],
-     "is_new": false,
-     "facts": {},
-     "guides": [],
-     "others": []
-    },
-    {
-     "id": "8856556ac9e5",
-     "title": "박명수, 하정우 결혼식 불참 이유",
-     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBWbmxkX0VXTG5pTHFnbEs4VWRJY2U5QU1NaklNZU9IU0xHZDUzYWpvRkxKMWc1U1hDeGlCT3paNEFCM2pwNzdoWFBkaFRJbkJVRlpHbHhYcU8tWktiU2Z2SzNJRkU?oc=5",
-     "source": "bnt뉴스",
-     "published": "2026-12-15T15:48:12+09:00",
-     "hot": [],
-     "is_new": false,
-     "facts": {},
-     "guides": [],
-     "others": []
-    },
-    {
-     "id": "de3353116f7b",
-     "title": "식품진흥원, ‘27년 기업 기술지원사업’시작... ‘친환경 포장 전환’지원 신설",
-     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9qalFXWko4UFRfeWZQMDlqVnBtc29ZZkhNQllHa2tOVVI2YkkxbnFjZDByZnZtLTNoQmFMblV0RVRmZFY4NmhDSEdwMS1rdHRvMFg3QU1iRWo4UTFfTXpTYkNzcG5BSmdiMTZZ?oc=5",
-     "source": "익산시민뉴스",
-     "published": "2026-12-15T14:39:47+09:00",
-     "hot": [],
-     "is_new": false,
-     "facts": {},
-     "guides": [],
-     "others": [
-      {
-       "title": "식품기업 기술지원에 친환경 포장 전환 실증 신설…EU PPWR 대응 강화",
-       "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBPYmU0MlVlRmtIb3o0LUdIY0ZRdDA3c2w5NkJzQ3QtajZjWVNhMl84Zkl2U3FITzRXbUhLRmxVVEZENFlHSzQyekhDcFpyV1dCeDlvYTMtSmQ5VGNobUpaellYUW5qRlY0bWJLTQ?oc=5",
-       "source": "푸드아이콘",
-       "published": "2026-12-15T09:25:00+09:00"
-      }
-     ],
-     "name": "친환경 포장 전환"
-    },
-    {
-     "id": "87b53b06782c",
-     "title": "무명전설2 첫 방송 일정 언제? 방청 신청?",
-     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1od0w3Sy1nblNTbVpSa3RfVThMdFdBTEMtQ1JJamdxcmdUZ2EzYVdKWWpuYTNOMDUxNVp1MFVTRS1KZnJBY0ZTNWVSRWpEcE5zWU9QRk9aSWFQeDBONklRbmd1aWs?oc=5",
-     "source": "bnt뉴스",
-     "published": "2026-12-15T14:29:51+09:00",
-     "hot": [],
-     "is_new": false,
-     "facts": {},
-     "guides": [],
-     "others": []
     }
    ]
   },
@@ -4898,6 +5254,69 @@
    "name": "청년·신혼·출산",
    "icon": "🌱",
    "items": [
+    {
+     "id": "1f0079752184",
+     "title": "진천군, 인구정책 지원사업 3종 연말 마감…전입지원금 20만원·대출이자 지원",
+     "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9RS2xFY0VMZkh3ZzZUcHVqdXpfM1prcWl0OC1jb0tZQm4tdy0wM2p1U2NIM19pbG5pZ204VWxTTFMydFU0ZEpiR1ZKZXloTVI4VnBmNXptRDFoVXphbGNTcFBicw?oc=5",
+     "source": "뉴시니어",
+     "published": "2026-12-17T19:58:18+09:00",
+     "hot": [],
+     "is_new": false,
+     "facts": {
+      "amount": "20만원"
+     },
+     "guides": [],
+     "others": [
+      {
+       "title": "충북 진천군, 연말 마감 인구정책 지원사업 3종 집중 홍보…전입지원금·결혼공제 등",
+       "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1hcXBxMXQwYzJmVWR6RThxOGNFMXByaDBGMWtpbzJ1bzFOMXg4NVNHRkhGeFRBejJsVm4wdG5WSGROUWozOHVOd2o1ZjFjQm5YcDNYdl9zb1NDXzlUcGs1RkxiVWVLN0xxZlI0RdIBcEFVX3lxTFBGQk16eHIwbTh2MDNqR0dMU1FVYll5bVZlbVhNajJvNlNaaDF4TElUdC1lZzZLcVh0UFNsckxWYW42b2N0eEpLT3IwcWdBR29haVdEQzc5VXhtWUxOWDZocG5FaFBzQzF4VVhWRzE4N3k?oc=5",
+       "source": "내외뉴스통신",
+       "published": "2026-12-17T19:58:18+09:00"
+      },
+      {
+       "title": "진천군, 연말 마감 인구정책 지원사업 3종 집중 홍보···신청 누락 방지",
+       "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9BWWZUdWdDeV8xeUNKcFZMMFAyQzdia3o5M1FVZ01YSW52MFpwSXlBby1hZlJ0MThfYlBlV182VHF1TUhyTUphcDA3VmlSa1NjWERnZHp6QVJyUGxpbWZCZEhqOHN4eWRJNVBqZW9BWmXSAXRBVV95cUxPVWxsZmJ5Y1ZYNFlDb2l3a1NZQVFWbUNNSU9QcHdCMzN2VzFodkhBc3lmSHlIUU1PSUdlZkZaSk5PQ2drVVNYcVJ4X2FLZjRqNmFpZ2lFdC1saGJvSEFVOHFjWF8tTkhucWxVaDgyNG9rVnRoLQ?oc=5",
+       "source": "이뉴스투데이",
+       "published": "2026-12-17T16:55:00+09:00"
+      },
+      {
+       "title": "연말 마감 ‘인구정책 지원사업 3종’ 신청 서두르세요",
+       "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBTOUVEczQ3ZHhYU1dIV0JYTmh6S0s2S2ppRUxZdUItLUY3YjhfcU1MZ2JfVWdPYWUtRGh5WndDblpyVGx0WXp3b2ppcjgtNUc4RHg5SG9jNzdQa0plTUsxM25keTRQWDhWcDFF?oc=5",
+       "source": "동양일보",
+       "published": "2026-12-17T13:02:35+09:00"
+      },
+      {
+       "title": "진천군, 인구정책 지원사업 3종 연말 신청 독려",
+       "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5FT1V4UGx3UTI0Y0pyeFc5YkJFUDBUTDl6Q1pSbkhxV3YzaHZNWnF3V2lSNU9uSm1kUDRyal9IMzU1SXJycG1XVzFkdXNtM0swWGJCY1lHclNkeEJXM3hiV2dTbkcybUw2LWc?oc=5",
+       "source": "뉴스티앤티",
+       "published": "2026-12-17T11:44:58+09:00"
+      },
+      {
+       "title": "진천군, 인구정책 지원사업 3종 연말 마감…신청 서둘러요",
+       "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5XUUxiQV9IdmhBRWZPUUxYVEtVNGJoMlhIblpIRnJuZmdOZGdLRGdlTmJXT2JFVzktN1FtSDNWYlloMFlSZlpMeWl4cEU3QjZ2WjVUbXpGNC02RkpQMmdMbU4zVEpDN0Q3UzZGQWNDc2HSAXNBVV95cUxOeENpRENKa0VqbWk3LUp5QVhpcUVnaTROUzF1N2RuN2FvNm1VOUdNSWk4X1lUMHptc0NlcEFfQW9aTnY3eU1Nd2tPdzJlMU1oUmpKNmc0T2dBYnZORFNOUUdKZzVrSjhiZnF2Q1ppeTJyRXQ4?oc=5",
+       "source": "충청뉴스라인",
+       "published": "2026-12-17T11:38:13+09:00"
+      },
+      {
+       "title": "진천군 인구정책 지원사업 연말 마감 \"신청 서두르세요\"",
+       "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9GdE5uN2hpX2dNcmNYdFFOVmFleFNGeUp0REtUT1hUNHRJa0cxX1NBbjhrOTBFT1NuODFrWVFBYVhSbXF2MHl3cVdSdU9kQ2pLZE1yWWdKd0l2NW5wdXpj?oc=5",
+       "source": "뉴스1",
+       "published": "2026-12-17T11:20:58+09:00"
+      },
+      {
+       "title": "진천군 인구정책 지원금 신청기한 안내",
+       "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9HeHV0OTlPVU5ZRGtaVHZJTnR3cVpZOE1ySVVPUDJOc21MZERFT3ROV29KTnNNcWhIRVU0U2pPamVDS2FOa0pJcWNKNEZUQ2ZsV0JweFZ5TmsyOG50S1A3aW93?oc=5",
+       "source": "충북일보",
+       "published": "2026-12-17T10:45:46+09:00"
+      },
+      {
+       "title": "진천군 인구정책 지원사업 연말 마감...신청 서둘러야",
+       "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1JQW51eUhaRFp1bnNvOWZJejh6UTVIZlJuQVNydG9yb203X1VjWGdqOXpjZHoweEZScjhsdEZ2dUotN1VXWXQ1Wm1HY0s0c0Vka1lqTWVfV1Y3NWZ4cGlJanlDRy1oQ1FIWUhZ?oc=5",
+       "source": "퍼블릭뉴스통신",
+       "published": "2026-12-17T09:39:44+09:00"
+      }
+     ]
+    },
     {
      "id": "f3bbc847ab31",
      "title": "옥천군의회 안효익 의장, ‘옥천군 청년 및 신혼부부 공공임대주택 임대료 지원’ 조례 대표발의",
@@ -4933,6 +5352,12 @@
        "published": "2026-12-15T17:02:08+09:00"
       },
       {
+       "title": "옥천군의회, 청년 및 신혼부부 공공임대주택 임대료 지원 조례안 원안 가결",
+       "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBESC1oYXVMYlZBLTE1b2RRRF9JYVdheFh4aVp5SmVwdmRPZHpQNGx6Nkg5Z2czd1FQR3F0X1dZNjdJM1VXX05sUw?oc=5",
+       "source": "브레이크뉴스",
+       "published": "2026-12-15T15:23:00+09:00"
+      },
+      {
        "title": "옥천군의회 안효익 의장 대표발의, 임대료 지원 조례안 원안 가결",
        "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFA2RndZcXBPTFBoNUw5djJDVllFWUJuamFFVmVMbXE1SE9WUGt2ejNiMnE1QnM4ekk3ZDlxWEU2eFFDQzFyR2lzSlZlRF8yNEZWMGtobS0xOXFxc3lBX2poSVR4QUt0SWZObzdfWHJR?oc=5",
        "source": "국제뉴스",
@@ -4942,49 +5367,194 @@
      "name": "옥천군 청년 및 신혼부부 공공임대주택 임대료 지원"
     },
     {
-     "id": "031b4bae4db9",
-     "title": "진천군, '인구정책 지원 혜택 놓치지 마세요'…연말 신청 기한 안내",
-     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFByTXJZcnVNOHBzSElqUzFMWHhGV0pWU0ZUcHV0Vm9QR2E3Yk0zanRjLW5BdHRrQlhLU2hLU2JkMzFGY0p0ZHB6WGtxMlFyenFGeEUwZUprZVJKTDYySTlQdUpuaDY5WG9I?oc=5",
-     "source": "OTN뉴스",
-     "published": "2026-12-17T10:28:39+09:00",
+     "id": "0ad50f1af55e",
+     "title": "“부럽다 과천 신혼부부”…내년부터 혼인신고하면 현금 ‘100만원 지원금’",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9KTV9mamtvTzQ3UmpFSms3RVhENmNTbUpmc2dqM0Qxblhpb0NyWUx0dlFkaHNmSzRUbUxRWWI0ZTFibUN4S21hRFlodk9DOURvMGpLNUhRdFlBX00?oc=5",
+     "source": "경기일보",
+     "published": "2026-12-18T07:17:20+09:00",
      "hot": [],
-     "is_new": true,
-     "facts": {},
+     "is_new": false,
+     "facts": {
+      "amount": "100만원",
+      "eligibility": [
+       "자금 여력 필요",
+       "신혼부부"
+      ]
+     },
      "guides": [],
      "others": [
       {
-       "title": "진천군 \"전입세대 지원금 등 신청 기한 놓치지 마세요\"",
-       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE95NXJ5ejRfQzdmWVRwQ05UWHpLX21DTGpmb3JraUJOMHJHdnpmd1ltaWt1ZTFVMzNFczlUZURFQ2VndlhqcHVkd1hzNHhDaEZPUTMycGx1aUI0OTTSAWBBVV95cUxOT09QUkZwVGZqVVFYdDNKUzZPdDZfam9IQTJsUE9mMEhwdkV4RXF5SVNwUmRQcnllMlJIV21lVnUwQVhUak9OZUR5RlVxX1VveWZ0eW9nZ0E5MTRjRUVqTWU?oc=5",
-       "source": "연합뉴스",
-       "published": "2026-12-17T10:28:39+09:00"
+       "title": "혼인신고하면 현금 100만원…초혼·재혼 상관없이 정부가 쏜다",
+       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5NOXplVWlTenZJWU1wT0EtcGFjMldzX3M0ZlpwWVlvdU9hci1NekxQZkhGSlBwSVZzMndQNHVZRmtCY3F4OFl1bURWQTdxcjZSZC1YRGNUSFBQdFU?oc=5",
+       "source": "경기일보",
+       "published": "2026-12-18T07:17:20+09:00"
+      }
+     ],
+     "name": "부럽다 과천 신혼부부"
+    },
+    {
+     "id": "7c934e2739fb",
+     "title": "나주시, 2027년 농업 자체시책사업에 53억 원 투입…21일부터 신청 접수",
+     "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE0zdS1FRFNDNFAxLXhQMHlHTWhPajJzdkdnYUFFVkZYeXgzZjU4SFpPZGNTX2ZTMldPbWhwbVpGaWhNNzJqTWc?oc=5",
+     "source": "일등방송",
+     "published": "2026-12-18T03:00:58+09:00",
+     "hot": [],
+     "is_new": true,
+     "facts": {
+      "start": [
+       "2026-12-21",
+       "2026-12-21"
+      ]
+     },
+     "guides": [],
+     "others": [
+      {
+       "title": "나주시, ‘2027년 농업 분야 자체시책사업’ 신청 접수",
+       "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5RVTZzaWxFQVZLVFpVM0doekRtLTZha0NLa0otQmtxeFRUUnNENnlXYkw5WE5kd09NZ2dibXlZcHJBdXVWZ09heU9OUXdWSE1X?oc=5",
+       "source": "뉴스미터",
+       "published": "2026-12-18T03:00:58+09:00"
       }
      ]
     },
     {
-     "id": "42d26c15e5d1",
-     "title": "진천군, 연말 인구정책 지원사업 신청 마감 임박",
-     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE42UTQtaDZzeElEVlFGeEs4UGdRbUZBZDFLQ0RfdjgzbkdMLTlhWUFKbFFhTzF6TGtkd2pWTDdtZ0dDZkZycXJlTkdfQXJTeWtmSXk4emdfOUFydkx1endIMDVaaGhMbERzaXVCNEdaX0VrQQ?oc=5",
-     "source": "웹이코노미",
-     "published": "2026-12-17T09:14:48+09:00",
+     "id": "10e0835d73b2",
+     "title": "서울 청년 19~29세, 유료 AI 서비스 1년간 무료 이용…21일부터 우선 신청",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9LR0FsREpwNWdYSENVNmE0NkNnQmJLZFM3WDgwVGdfU2Vjd0h2R3dsVUdXS211TnFTbWE3cDdNMG4wVVRCaXJEWGVTcHFPWlVTLXlnRWV3?oc=5",
+     "source": "피앤피뉴스",
+     "published": "2026-12-17T16:30:29+09:00",
      "hot": [
-      "마감 임박"
+      "무료"
      ],
+     "is_new": true,
+     "facts": {
+      "start": [
+       "2026-12-21",
+       "2026-12-21"
+      ],
+      "eligibility": [
+       "청년"
+      ]
+     },
+     "guides": [],
+     "others": []
+    },
+    {
+     "id": "f2f05b131944",
+     "title": "어린이집·유치원 유해물질 관리 지원 확대…내년 예산 58억 원",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1lTnk4c3M2bHpFNWxxS3M2c0xUY1NvUXZVQ2dIMDJBeWNJODBIOHlJOEZoaFRYNm9DY2UxYnNaSThMd2ZXTnJsMjBBcjBONVRZbW1lZkUya3ZWU2VsTXB6ejNael9OeHpyS1k2Mw?oc=5",
+     "source": "베이비뉴스",
+     "published": "2026-12-17T16:10:35+09:00",
+     "hot": [],
      "is_new": true,
      "facts": {},
      "guides": [],
      "others": []
     },
     {
-     "id": "1f0079752184",
-     "title": "진천군, 인구정책 지원사업 3종 연말 마감…전입지원금 20만원·대출이자 지원",
-     "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9RS2xFY0VMZkh3ZzZUcHVqdXpfM1prcWl0OC1jb0tZQm4tdy0wM2p1U2NIM19pbG5pZ204VWxTTFMydFU0ZEpiR1ZKZXloTVI4VnBmNXptRDFoVXphbGNTcFBicw?oc=5",
-     "source": "뉴시니어",
-     "published": "2026-12-17T08:24:19+09:00",
+     "id": "751074231491",
+     "title": "[문화 트렌드] 한국문화예술회관연합회, 2027년 문예회관 특성화 지원 사업 공모 外",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE51enEtVkZlQmF0cmJKRTdmU3VrMmRKSlN5cEgtcktYbjNkSzl6VFNMVWU3YVV6SkMwSG96c1Q2dGpxZFIxdEJsbS1tLW5lOVUyemRoWi1yaWN4MHBKT3hNRzlSNk9aenQwRnNzaw?oc=5",
+     "source": "베이비뉴스",
+     "published": "2026-12-17T15:12:42+09:00",
+     "hot": [],
+     "is_new": true,
+     "facts": {},
+     "guides": [],
+     "others": []
+    },
+    {
+     "id": "7eda05929183",
+     "title": "나주시, 내년 농업 지원사업 53억 투입…22개 사업 신청 접수",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBhdTU2YmY1eF9zZ0tleDBYdXFFU2FFWnBuS2ZfVFlpc3cxT2VJTVc5a0FaUUhaVjhEMEgzMU9fdlhoZGk0LUpwYzNsNWIzN2c3Q2FvZnk4TmNRUQ?oc=5",
+     "source": "브릿지경제",
+     "published": "2026-12-17T14:42:00+09:00",
+     "hot": [],
+     "is_new": true,
+     "facts": {},
+     "guides": [],
+     "others": []
+    },
+    {
+     "id": "01f1954000ae",
+     "title": "“최대 250만원 혜택” 진천군 인구정책 3종 연말 접수 마감",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE00dUZIOTA1RDJfclRBaEJJUHZHLXJtdUFTem04Q3hDWFFPTGRiZy1YdTg5RzAzU3NVazFFVzZ5UzdHU2xJN2tVTnVBTUVIMmFxb0hjZWhibUx5bVBhQ3VBT2hJMUM5QU5wSURwT1VB?oc=5",
+     "source": "충청투데이",
+     "published": "2026-12-17T13:27:03+09:00",
+     "hot": [
+      "최대"
+     ],
+     "is_new": true,
+     "facts": {
+      "amount": "250만원"
+     },
+     "guides": [],
+     "others": []
+    },
+    {
+     "id": "291ceb0dd673",
+     "title": "다문화가족 아동수당 18개월분 못 받을 뻔…권익위, 심의 권고",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9jMEtQZWZteVBzWnd5b01nMnY5eFdEU09hU2xSWVc3dzFDTWNDQnlnVERVMmFHc3hPT3BTNHJTeF9LeFhmZW1BdFY5Z0R1MC1Uc1YxN2JPbVR5eEZvd2tZMUtva0xJUjNHeFdCeA?oc=5",
+     "source": "베이비뉴스",
+     "published": "2026-12-17T12:14:29+09:00",
+     "hot": [],
+     "is_new": true,
+     "facts": {},
+     "guides": [],
+     "others": []
+    },
+    {
+     "id": "634d11db330e",
+     "title": "진천군 \"전입세대 지원금 등 신청 기한 놓치지 마세요\"",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE95NXJ5ejRfQzdmWVRwQ05UWHpLX21DTGpmb3JraUJOMHJHdnpmd1ltaWt1ZTFVMzNFczlUZURFQ2VndlhqcHVkd1hzNHhDaEZPUTMycGx1aUI0OTTSAWBBVV95cUxOT09QUkZwVGZqVVFYdDNKUzZPdDZfam9IQTJsUE9mMEhwdkV4RXF5SVNwUmRQcnllMlJIV21lVnUwQVhUak9OZUR5RlVxX1VveWZ0eW9nZ0E5MTRjRUVqTWU?oc=5",
+     "source": "연합뉴스",
+     "published": "2026-12-17T10:28:39+09:00",
+     "hot": [],
+     "is_new": false,
+     "facts": {},
+     "guides": [],
+     "others": []
+    },
+    {
+     "id": "282528c9cc7a",
+     "title": "서울시교육청·서울시, 외국인 아동 초등 입학 정보 32개 언어로 안내",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE85TVUxcmtzSkZ1TzhJVndrMk9BamFWVGRBcFZHTnd6Rll1aEowR0xwVV9QanFST2JEcVgwY19tTXZiRHAxV2tYWERaOXpYVEp0TktIVWdqbndtYTJGYzU0U0R6Z29QNk9sMjVncw?oc=5",
+     "source": "베이비뉴스",
+     "published": "2026-12-17T08:09:04+09:00",
+     "hot": [],
+     "is_new": true,
+     "facts": {},
+     "guides": [],
+     "others": []
+    },
+    {
+     "id": "62f35358cffa",
+     "title": "청년·소아암 치료비 지원, 12월 4일 정규 접수…신청 대상·경로 확인해야",
+     "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBYbWZoejVVOEl2V0ZPYXJQdGtsd1lFaURXdkZkTXNnUGh2U0RkZUdGTGFsdW1ZM0xYTWNYSUJ2d1JIYmRMdHc1SnM2UHhKeTd2MXRv?oc=5",
+     "source": "유스연합",
+     "published": "2026-12-16T23:33:52+09:00",
      "hot": [],
      "is_new": true,
      "facts": {
-      "amount": "20만원"
+      "receipt": [
+       "2026-12-04",
+       "2026-12-04"
+      ],
+      "eligibility": [
+       "청년"
+      ]
      },
+     "guides": [],
+     "others": []
+    },
+    {
+     "id": "86632887db92",
+     "title": "진천군, 전입세대·결혼공제 등 인구정책 지원금 연말 마감 안내",
+     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE81OVgydmoxZ25Lb3hHVTJyS1lCYnlCbmtuclhqNHN3VFhzUFZlT1hsaXNEanNTOGVwU2lLVXE2V2hsN19qQWdiNUNwcDktTzRqTkd3MVE5Qldham9VLVE0SF8xYkc?oc=5",
+     "source": "Dosya Haber",
+     "published": "2026-12-16T19:04:00+09:00",
+     "hot": [],
+     "is_new": true,
+     "facts": {},
      "guides": [],
      "others": []
     },
@@ -5012,23 +5582,11 @@
      "source": "시흥신문",
      "published": "2026-12-16T13:43:00+09:00",
      "hot": [],
-     "is_new": true,
+     "is_new": false,
      "facts": {},
      "guides": [],
      "others": [],
      "name": "혜택알리미"
-    },
-    {
-     "id": "53fb520b83b9",
-     "title": "산후조리원 선택 고민된다면… 정부가 꼽은 우수기관 16곳",
-     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5hMFBZclRGaDRHVHoxR1BhNHduNzFObU05QTNGRjdtcmprRTNPNE93OTduenVzQUxlR2lEOV95VV9zQ3VXa3E4bnJFd1hsNEROanI3ZHpFWjE1NUhudE53T09wZDlZWGV6a214bw?oc=5",
-     "source": "베이비뉴스",
-     "published": "2026-12-16T13:26:36+09:00",
-     "hot": [],
-     "is_new": false,
-     "facts": {},
-     "guides": [],
-     "others": []
     },
     {
      "id": "e2f6c72f6158",
@@ -5045,38 +5603,6 @@
      },
      "guides": [],
      "others": []
-    },
-    {
-     "id": "0ad50f1af55e",
-     "title": "“부럽다 과천 신혼부부”…내년부터 혼인신고하면 현금 ‘100만원 지원금’",
-     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9KTV9mamtvTzQ3UmpFSms3RVhENmNTbUpmc2dqM0Qxblhpb0NyWUx0dlFkaHNmSzRUbUxRWWI0ZTFibUN4S21hRFlodk9DOURvMGpLNUhRdFlBX00?oc=5",
-     "source": "경기일보",
-     "published": "2026-12-16T10:49:46+09:00",
-     "hot": [],
-     "is_new": false,
-     "facts": {
-      "amount": "100만원",
-      "eligibility": [
-       "자금 여력 필요",
-       "신혼부부"
-      ]
-     },
-     "guides": [],
-     "others": [],
-     "name": "부럽다 과천 신혼부부"
-    },
-    {
-     "id": "c9f5dedc0608",
-     "title": "고양특례시육아종합지원센터, 크리스마스 특별공연 「도레미 크리스마스 음악놀이터」 개최",
-     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5uNkhKZGtXTm1sMlhTRmQ1U05jdmNha0pTcVRSNEk5ZE5oUm9xLVhGX3kzb0xrMG1nMjM3SEg5OU1pSnpCRGxjN0NuQXU0aU9sVEtTaVB1T3ptWHhOT2MzNHRadFdzTktYQWRmcA?oc=5",
-     "source": "베이비뉴스",
-     "published": "2026-12-16T10:47:36+09:00",
-     "hot": [],
-     "is_new": false,
-     "facts": {},
-     "guides": [],
-     "others": [],
-     "name": "도레미 크리스마스 음악놀이터"
     },
     {
      "id": "9e27d821de7a",
@@ -5110,35 +5636,6 @@
      "others": []
     },
     {
-     "id": "9dc66ba0e835",
-     "title": "제주교육청, 정신건강 위기학생 학습 지원 포럼…'하트포유' 2027년 3월 전국 시행",
-     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFA2YnZadHhLMzlPWHpyaW4tNmlwT1RfZHJ3SGFBMWlEdDlHVlNHeVRDdUpia01uUWRfa1RsMXV5aXFJZm9yRTg2Rm1SWTRwZG85aHIwclRhc0Q1dU5QOTUzMDRMVjJWTkRHTHEweg?oc=5",
-     "source": "베이비뉴스",
-     "published": "2026-12-16T08:13:38+09:00",
-     "hot": [],
-     "is_new": false,
-     "facts": {
-      "eligibility": [
-       "전국 거주자"
-      ]
-     },
-     "guides": [],
-     "others": [],
-     "name": "하트포유"
-    },
-    {
-     "id": "42dcdae7882d",
-     "title": "무안교육지원청·무안군, 교육발전위원회 정기회…유학경비·통학로 안전 논의",
-     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5Sd2ZQMWk5U1NNS1VyQVZYUldpODlqaHI3RXZiQmk4ZzdxZEp1dEFlZzFna0lvTnVXS2ZFejdJdzRNeFYxbk1saFJWS3Y4VGtlY1E3S0ZJTWRiek84RkJpRENIdlM5WjNqY0VmWQ?oc=5",
-     "source": "베이비뉴스",
-     "published": "2026-12-16T08:12:38+09:00",
-     "hot": [],
-     "is_new": false,
-     "facts": {},
-     "guides": [],
-     "others": []
-    },
-    {
      "id": "71024c151c67",
      "title": "이사비용 지원 제도와 신청 조건…어떤 경우에 해당되나",
      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE05c0ZMTVdFYzN6MHN2aUtwb3AzVFRIWmp3TnN0OXlRbkVzc3JXcnJVWHlJZmtmWmV2NHFJZjFlVlVabmx6d2htdEhjVXFVSWw4dU1uOFhwTkZNWXp1U2hNVHIyUGpIOGZLSkFkTi1FN0dlMnc?oc=5",
@@ -5151,52 +5648,26 @@
      "others": []
     },
     {
-     "id": "4e213b4f342e",
-     "title": "권익위 \"다문화 결혼·출산지원금 문턱 낮춰라\"…거주 요건 완화 권고",
-     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE4xd0c0c0JKczh1XzVGeWJWSGFjd05LRmFpWkluYUdEMmYtMVNEd2ItN1k3SDh0ZjFmQ29TTFpienJFUFliUV9tYkpfcExRbW13V2xIQnpNWlpXbkwwVDIwZQ?oc=5",
-     "source": "아시아경제",
+     "id": "4e3a8ed6f781",
+     "title": "제주도, 신혼·출산 가구 주거 부담 던다…대출이자 지원 확대",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1jY1cxaGRMSkhhMFVTYXJtV0FzdUthSHdOM01lZzRDeGsyZUltTUlLc2ZzRVRESmd0RDNmendhRXN3LXBjRTg1a0psUzE5TWk4VmNpWXJxYWRyUEFSZkZ4c1RQMGx3YU9DMW8wSQ?oc=5",
+     "source": "일간제주",
+     "published": "2026-12-16T02:19:50+09:00",
+     "hot": [],
+     "is_new": true,
+     "facts": {},
+     "guides": [],
+     "others": []
+    },
+    {
+     "id": "a3245c50e5c8",
+     "title": "권익위, 다문화가족 결혼·출산 지원금 지급 요건 완화 권고",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBLRlh6cExIM0dHSW9UZEpTM1Fkamg0elZXa2lEMzBoOFFpZUdMM1lBSDIzeWRNV3dBZ1V2OEI0UnV1N0k4cWM3dlNReTBia2ZnLUVHRUNXdUhIYlIxelgyakxadHpVQVkyamRkU1NXYw?oc=5",
+     "source": "미디어생활",
      "published": "2026-12-16T00:43:04+09:00",
      "hot": [],
      "is_new": false,
      "facts": {},
-     "guides": [],
-     "others": [
-      {
-       "title": "권익위, 다문화가족 결혼·출산 지원금 지급 요건 완화 권고",
-       "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBLRlh6cExIM0dHSW9UZEpTM1Fkamg0elZXa2lEMzBoOFFpZUdMM1lBSDIzeWRNV3dBZ1V2OEI0UnV1N0k4cWM3dlNReTBia2ZnLUVHRUNXdUhIYlIxelgyakxadHpVQVkyamRkU1NXYw?oc=5",
-       "source": "미디어생활",
-       "published": "2026-12-16T00:43:04+09:00"
-      }
-     ],
-     "name": "다문화 결혼·출산지원금 문턱 낮춰라"
-    },
-    {
-     "id": "38a017f5d1fc",
-     "title": "2009년생 국민연금 ‘첫 보험료’ 지원…부모도 신청 가능",
-     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFAwZEViX1ktU2lLdGNnR1FHTlk2R0xqdkZISDFwNE5kVUdUT3dmTkhkLVdtaWNtQnhickhOb3ZXS2ZDeFNiYzB3MHQ0MmJ2VTBLamU0amJFZHZZQ2M5aVBnYWxsd003YUXSAWtBVV95cUxQaEhMQm1WTTNoTkZ3WXE3cU5HZTl3Q1I0NllHOWV3eDJoTE03d3dBZGw2QXBTRlV3bldLWVYwLVRFQVdTTTlQZFdjNk1td0p5NEZ3SWItN0tRQXdBM2hBdjBnZjBQQ2JHak40TQ?oc=5",
-     "source": "창원특례신문",
-     "published": "2026-12-15T19:10:00+09:00",
-     "hot": [],
-     "is_new": false,
-     "facts": {},
-     "guides": [],
-     "others": [],
-     "name": "첫 보험료"
-    },
-    {
-     "id": "b8ff08269704",
-     "title": "오산시, 청년·신혼부부 주거비 지원 125% 늘었다",
-     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9uQUcxS1M3VjNLYW9ZR0hkb0xaT0RVQ2RUeU1GbkdkRk5zb0EwZEszelVpRzZ6QVZadFpoQTEzZ0tOWVNDX2Vod0N0SG14QmRZVGZhVjh6cEVLVFBWazRzT2VWenJYMkg4c0UxV25R?oc=5",
-     "source": "뉴스타운",
-     "published": "2026-12-15T18:14:15+09:00",
-     "hot": [],
-     "is_new": false,
-     "facts": {
-      "eligibility": [
-       "청년",
-       "신혼부부"
-      ]
-     },
      "guides": [],
      "others": []
     },
@@ -5270,115 +5741,6 @@
      "facts": {},
      "guides": [],
      "others": []
-    },
-    {
-     "id": "115dfe3f3488",
-     "title": "파주도시공사, 2027년 전세임대 100호 신청… 신혼부부·신생아 주거지원 이어간다",
-     "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9acEZSOHltVnFoRm9qcjhIYjJaYm11ZHZYcGh6TWt6c1lmUFdHU21UTUhHM2dvZm9RajMyUDMzQlhwUTYwa3IxWnZB?oc=5",
-     "source": "뉴스N연합",
-     "published": "2026-12-15T13:28:00+09:00",
-     "hot": [],
-     "is_new": false,
-     "facts": {
-      "supply": "100호",
-      "eligibility": [
-       "신혼부부"
-      ]
-     },
-     "guides": [
-      {
-       "name": "정책대출(디딤돌·버팀목·특례)",
-       "text": "무주택 세대주, 부부합산 소득·순자산 기준 충족 필요. 신생아 특례는 대출 신청일 기준 2년 내 출산 가구."
-      }
-     ],
-     "others": [
-      {
-       "title": "파주도시공사, ’27년 전세임대주택 희망수요 100호 신청",
-       "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE0zcm5pMWdwemstTzhPZkl3ckFqU0MxMEgzcDlfSE5iMUc1UnRuRGltMEdVSDQtLThjaGxkaC1tMFZEeXhxZ2ZtdEZJMA?oc=5",
-       "source": "파주시대",
-       "published": "2026-12-15T13:28:00+09:00"
-      }
-     ]
-    },
-    {
-     "id": "641886bbae67",
-     "title": "아동수당·부모급여 1월 21일생부터 신청 안 해도 받는다…20일생까지는 늦으면 220만원 놓친다",
-     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1TdzBGNU8zV3ZTdEpXU2d6bzVWY0lNelNGR3k5SDJqSW1NdUdhYXBRMGhLTTJNUF9WQS1LTndscHEwdlAtNXpKbGh6ZWN2dV9sdGR2MTQ3M1o3WHB1dzhXbFZYZkktZkJibkxNdEkzY2xlQjQ?oc=5",
-     "source": "경제시그널",
-     "published": "2026-12-15T12:00:00+09:00",
-     "hot": [],
-     "is_new": false,
-     "facts": {
-      "receipt": [
-       "2027-01-21",
-       "2027-01-21"
-      ],
-      "amount": "220만원"
-     },
-     "guides": [],
-     "others": []
-    },
-    {
-     "id": "ad0b4341f550",
-     "title": "결혼이민자 비자 늦어 지원금 못 받는 일 없도록…다문화가족 지원 기준 손본다",
-     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1fd1kzdTJSTUYxVWZrVGdwUTBfMVZ5TjhmZ3BJSmtvYm11N1RMSGlYS2xjdVRsTEZaWExxbC0xS2UwUzBjYUFWbTZRWUJrUTBuRTlpcDctS3BITXV6RFJybVNOVlVpNHZvUVo1LQ?oc=5",
-     "source": "베이비뉴스",
-     "published": "2026-12-15T08:50:07+09:00",
-     "hot": [],
-     "is_new": false,
-     "facts": {},
-     "guides": [],
-     "others": []
-    },
-    {
-     "id": "1d6651a3dc71",
-     "title": "외국인과 결혼한 게 불이익?…지원금 사각지대 없앤다",
-     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE13aHViRGlFS2xERk9IdlUzNVpzZFFQMks2ZTNOX0tRSFZnb3ROa2pIeXJuakJWd2xVN2x6N3lUNXI1R2NXQ2pVaHUyRDNkQjlwQ3Y0bGpCSU1kaW1Yenl1UHNGeGxaSVFYV0hMMFp3?oc=5",
-     "source": "더스쿠프",
-     "published": "2026-12-15T05:48:09+09:00",
-     "hot": [],
-     "is_new": false,
-     "facts": {},
-     "guides": [],
-     "others": []
-    },
-    {
-     "id": "d1e1ebb53cd6",
-     "title": "용인시, 임신지원금 30만 원에서 50만 원으로…2029년엔 100만 원 목표",
-     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1qU0FBM0trckhpUkRKSThFM050SUh6ZFlIbU9HbHM5RUkwcnVhQ3R5WWJ0RGtRVEpkV0p5WjBKREtMTnFhZlI5TzMySlNpMW1YTHlyU2NrdHRLNjhacWw2VmEtM1M?oc=5",
-     "source": "용인신문",
-     "published": "2026-12-15T00:11:10+09:00",
-     "hot": [],
-     "is_new": false,
-     "facts": {
-      "amount": "100만원"
-     },
-     "guides": [],
-     "others": []
-    },
-    {
-     "id": "84a3e4132cf1",
-     "title": "[달라지는 것] 출산하면 청약 기회 한 번 더…정부, 결혼 페널티 2차 대책 발표",
-     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9CMGJMOU9qcDBseVp3UHFzTFJiQjYtT055bUwweDluRjZSUWVMZVByZzZBT0llVEFiMlFRcWNOMUY0SS1qeUFIRTVCYmdrbkVZT3l3U0JRZUNPa3lBNXpERjIyaHBVeWNVZ3E2MQ?oc=5",
-     "source": "베이비뉴스",
-     "published": "2026-12-14T23:20:12+09:00",
-     "hot": [],
-     "is_new": false,
-     "facts": {},
-     "guides": [],
-     "others": []
-    },
-    {
-     "id": "47cba954c43b",
-     "title": "겨울방학 아이 돌봄 걱정 덜까…1~2주 단기 육아휴직, 급여도 받는다",
-     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFAzdGRUNFpfUFdBaHB3RlNNVjNzdUd5VTZoS0R4SkNKR1hTd19OdjhCQzZ6dEQxY25udFg5aWlkRGROcTNtWElhd2h5Ql83cUJacV9hWVR6Qlk5SS1fWjc5RFJXbFlKZGxkbldBZA?oc=5",
-     "source": "베이비뉴스",
-     "published": "2026-12-14T23:19:48+09:00",
-     "hot": [],
-     "is_new": false,
-     "facts": {},
-     "guides": [],
-     "others": []
     }
    ]
   },
@@ -5392,7 +5754,7 @@
      "title": "우리은행, 17일부터 주담대·전세대출 금리 최대 0.36%p 인하",
      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBmanVqNExDSjZYcUYtZUNPUXFSY1kwLWZBUXYtMXVyYVFDUGFtRkl4Q3RTOEttV19KX1A4SjNqY3pxVThQR1FRaVNSTmNNTDlWa3Rrc0pUcVRwRmfSAWBBVV95cUxOeFJXOXRfTERIVGRlWWFEQkliUVV4UGt2WUlWakdOaldsMjQtUHFPWEpRTzBGNVdHbzg2bHJzSGo3bGpMQTVHak1XN01DRjNuQ0E4NHd6enozNDJuTk1zSDg?oc=5",
      "source": "연합뉴스",
-     "published": "2026-12-14T08:05:18+09:00",
+     "published": "2026-12-12T09:12:08+09:00",
      "hot": [
       "최대"
      ],
@@ -5406,12 +5768,6 @@
      },
      "guides": [],
      "others": [
-      {
-       "title": "우리은행, 주담대 금리 최대 0.36%P 인하",
-       "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9hZXdfSEN6a0oyb1Vrd0dYeGpYS2RXeExCbGxiU3dJNEJGMnZKNDFjZ09HVVhHT20tWEtFSFJzd2pDb2htRlZtTTZwaG1hQmNqLXpiRU0xQmtGQUEyb3JPeWxOdE9lQQ?oc=5",
-       "source": "PRESS9",
-       "published": "2026-12-14T08:05:18+09:00"
-      },
       {
        "title": "우리은행, 주담대 금리 최대 0.36%p 인하…결혼 전 소형주택 2채 보유 부부도 청약 문턱 낮춘다",
        "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE4xQ0FFVTFqeGtRbC1ydUoySnVwMG4yRGRwdUJNT3VXZWl3QmZFSVRFSmtTQXZKcWZqajhkYlB2SV81LWNoSV83ZjVB?oc=5",
@@ -5458,16 +5814,55 @@
      ]
     },
     {
+     "id": "58e69dd1b794",
+     "title": "\"현금 3억대로 방3화2 서울 아파트?\"...신생아 특례로 가능한 '여기' [집 나와라 뚝딱!]",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE16ckZiaTBfUHpiT2RRYl9hSmxFXzJkY1FVM1pRQ1U2WnJ5eFk0cnBhaktKTVVFTDktMTJnNEJuaVJCRmZWTFZtcjlSd1dNaklWcEgyUlNwekNHUQ?oc=5",
+     "source": "파이낸셜뉴스",
+     "published": "2026-12-18T07:00:00+09:00",
+     "hot": [],
+     "is_new": true,
+     "facts": {
+      "eligibility": [
+       "자금 여력 필요"
+      ]
+     },
+     "guides": [
+      {
+       "name": "정책대출(디딤돌·버팀목·특례)",
+       "text": "무주택 세대주, 부부합산 소득·순자산 기준 충족 필요. 신생아 특례는 대출 신청일 기준 2년 내 출산 가구."
+      }
+     ],
+     "others": []
+    },
+    {
      "id": "dd802731cded",
-     "title": "주담대 금리 5% 턱밑…서울 아파트 거래절벽 깊어져...강남3구 급매물 늘었다",
+     "title": "주담대 금리 5% 턱밑…서울 아파트 거래절벽 깊어져, 강남3구 급매물 늘었다",
      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFB2TDhYVl9wcXhjaTBqWXhYUWZWcUhtNzVJcUppR093RTRBejEtMHBCc29jQUVsQThqVWstcExzVkItOV85clRQNnYxVQ?oc=5",
      "source": "재경일보",
      "published": "2026-12-17T09:49:00+09:00",
      "hot": [],
-     "is_new": true,
+     "is_new": false,
      "facts": {},
      "guides": [],
      "others": []
+    },
+    {
+     "id": "14f4cf757f3d",
+     "title": "PCP \"유럽 비스폰서 직접대출, 시장 리스크 속 버팀목 역할\"",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1PT2kxM19PazI0cVFTMzdITjhPRW1RUW1BaUtud1VsWnJ0eTFoaGpNck84cVVvc19JTkphNmZQMllMajA4bGZ0b0hrZENoVjFQT0pPbDUxd1Nob3NDS2FYOWZZZmRXOUVr?oc=5",
+     "source": "TradingView",
+     "published": "2026-12-16T20:27:14+09:00",
+     "hot": [],
+     "is_new": true,
+     "facts": {},
+     "guides": [
+      {
+       "name": "정책대출(디딤돌·버팀목·특례)",
+       "text": "무주택 세대주, 부부합산 소득·순자산 기준 충족 필요. 신생아 특례는 대출 신청일 기준 2년 내 출산 가구."
+      }
+     ],
+     "others": [],
+     "name": "유럽 비스폰서 직접대출, 시장 리스크 속 버팀목 역할"
     },
     {
      "id": "03186185817e",
@@ -5476,7 +5871,7 @@
      "source": "재경일보",
      "published": "2026-12-16T13:21:24+09:00",
      "hot": [],
-     "is_new": true,
+     "is_new": false,
      "facts": {},
      "guides": [
       {
@@ -5583,18 +5978,6 @@
      "others": []
     },
     {
-     "id": "3c16b670ad92",
-     "title": "예금금리 올리고 대출금리 내리고… 은행권의 달라진 셈법",
-     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1vcXk0NTdiYjdmTzJsLUowOV9obmxfSmoyN0JUQm9ubUhMM05aaUVTZ1g0bW82bWRLa1pmbzNJQUxTY1JKeG00N0d4b1F3anNKNTBHeA?oc=5",
-     "source": "이투데이",
-     "published": "2026-12-15T05:00:00+09:00",
-     "hot": [],
-     "is_new": false,
-     "facts": {},
-     "guides": [],
-     "others": []
-    },
-    {
      "id": "3e124b0e9252",
      "title": "신혼부부 맞벌이 연소득 9915만원, 대출 중앙값 1억9300만원…평균만 봐도 신혼 디딤돌 소득기준 8500만원 넘는다",
      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5ZTnE1OXpWdFNmaG96TDcyVmZldEpIWmpENmdJVnZ1RFpOQUZvRnVPTm5sNUdtNF81Zm50OXdFRlJ3cXZIZGxpSUNZZ0hDV1hzTVdSaTlIWWs5RUxXRkZKTWdHU1hwTUVnaVNwMWFLUkp0LTg?oc=5",
@@ -5613,25 +5996,6 @@
       {
        "name": "정책대출(디딤돌·버팀목·특례)",
        "text": "무주택 세대주, 부부합산 소득·순자산 기준 충족 필요. 신생아 특례는 대출 신청일 기준 2년 내 출산 가구."
-      }
-     ],
-     "others": []
-    },
-    {
-     "id": "fb2f739ee732",
-     "title": "서울 장기안심주택 7,000호, 우리 집 전세 보증금이면 무이자로 얼마를 지원받나? 10년 동안 전세대출 이자는 얼마나 아끼나?",
-     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBnOVFzMlB4YnFKN1hialp3OHdnWVY1eVJENlVpUXBlRWZYdVgxMF9ubXl2aTM0RjZZZHU2aEFWcHk5QU1NcVRLbWVxc2piNEd2X1R1SEV5V2FRV2c2MnFwcmtoQTNyQlJBcnE0NExQYTkwamNfdnFxejdacGI?oc=5",
-     "source": "네이버 프리미엄콘텐츠",
-     "published": "2026-12-14T17:00:00+09:00",
-     "hot": [],
-     "is_new": false,
-     "facts": {
-      "supply": "7,000호"
-     },
-     "guides": [
-      {
-       "name": "장기안심주택",
-       "text": "서울 거주 무주택 세대구성원, 소득·자산 기준 충족. 전세보증금 일부를 무이자로 지원."
       }
      ],
      "others": []
@@ -5661,6 +6025,28 @@
      "others": []
     },
     {
+     "id": "158b826914aa",
+     "title": "[짠富테크] 맞벌이 연소득 1억 신혼부부도…버팀목 전세대출 가능",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE15SU1iNUtsRzNhSGxWOFQ3SzNmR2VnUmZ1U3ZVSlBZMEx2R3RzUDYxNmg2MXlvRWlyUnljN3otWG5Sc05NcWxvRmowX2MtU01pVkhKQTZqUVJPR0I3MWF6alhETkoyeFNjU3lNeVJ5UdIBc0FVX3lxTE00RG9KejhTc3Ewd01RbGVIdHJPRzJ3Y1lkZEFmRzljbjhaeU84VGRrQWhTLVBZMC1lRVc1VzZTZ2tKdU9BWjI2NzdHOXVKcXhJWnBrYnNwdndIYmhXQVRWS3RnQUl4THhOVHhvVDZvLTZqd1k?oc=5",
+     "source": "뉴스웍스",
+     "published": "2026-12-12T11:00:00+09:00",
+     "hot": [],
+     "is_new": false,
+     "facts": {
+      "eligibility": [
+       "신혼부부",
+       "소득 기준"
+      ]
+     },
+     "guides": [
+      {
+       "name": "정책대출(디딤돌·버팀목·특례)",
+       "text": "무주택 세대주, 부부합산 소득·순자산 기준 충족 필요. 신생아 특례는 대출 신청일 기준 2년 내 출산 가구."
+      }
+     ],
+     "others": []
+    },
+    {
      "id": "d535d38574ac",
      "title": "은행들 주담대·전세대출 금리 인하…가계대출 금리 향방은",
      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9rUG1CWWNlMS1yUFlUejA4SnFGV1g0aUFPX3hHUFhwd0lKS0NtUXYtZDA4LXRjR3VhMmlwRURvLUJVcDF6VG1WbE9SSFY2T196S1p0bXgtVU51cjNiZG96N1VkTFE?oc=5",
@@ -5673,32 +6059,22 @@
      "others": []
     },
     {
-     "id": "f4a9f2904776",
-     "title": "증시 버팀목 SK하이닉스 자사주 매입, 이르면 다음 주 종료",
-     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE10MkxiTEE0T2dhejFLOVFxM1R0R0J5anUyUjFGcWFVaVhBdXBiNm9mN1lPblIta29VTF9nM2NfYmlRUXBreHE0OVJqUlNqaDVCSDFtS1dXVmExNFpfSTQxdFUwTHc?oc=5",
-     "source": "Dosya Haber",
-     "published": "2026-12-11T00:52:00+09:00",
+     "id": "fb2f739ee732",
+     "title": "서울 장기안심주택 7,000호, 우리 집 전세 보증금이면 무이자로 얼마를 지원받나? 10년 동안 전세대출 이자는 얼마나 아끼나?",
+     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBnOVFzMlB4YnFKN1hialp3OHdnWVY1eVJENlVpUXBlRWZYdVgxMF9ubXl2aTM0RjZZZHU2aEFWcHk5QU1NcVRLbWVxc2piNEd2X1R1SEV5V2FRV2c2MnFwcmtoQTNyQlJBcnE0NExQYTkwamNfdnFxejdacGI?oc=5",
+     "source": "네이버 프리미엄콘텐츠",
+     "published": "2026-12-11T16:05:00+09:00",
      "hot": [],
      "is_new": false,
-     "facts": {},
+     "facts": {
+      "supply": "7,000호"
+     },
      "guides": [
       {
-       "name": "정책대출(디딤돌·버팀목·특례)",
-       "text": "무주택 세대주, 부부합산 소득·순자산 기준 충족 필요. 신생아 특례는 대출 신청일 기준 2년 내 출산 가구."
+       "name": "장기안심주택",
+       "text": "서울 거주 무주택 세대구성원, 소득·자산 기준 충족. 전세보증금 일부를 무이자로 지원."
       }
      ],
-     "others": []
-    },
-    {
-     "id": "c392a1a3aa41",
-     "title": "가계대출 둔화에도 주담대는 확대…자본 부담 커진 은행권 여신 운용 고심",
-     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5BRFRDNWEySDRwQURwT3F6N25paGE5d3pobGFsVnJxTms3WFY3QXA4aFhXcXhGeURNWVh1TFNubEI2R042a3JKRnNRVkdRdjI5T0JlRnBZMmpXakRRczVyOENmMUcyMmVVWFhKQ1AyYnE?oc=5",
-     "source": "위키리크스한국",
-     "published": "2026-12-10T17:08:00+09:00",
-     "hot": [],
-     "is_new": false,
-     "facts": {},
-     "guides": [],
      "others": []
     }
    ]
@@ -5709,16 +6085,14 @@
    "icon": "💡",
    "items": [
     {
-     "id": "87238383355b",
-     "title": "경기도교육청, 학교 전기요금…연 17억 4000만 원 절감",
-     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5zYVRJLWxKZHRuVGZLRGRVendEY1A2cXVfdzVRZ25sYThUZzBLSTY3bk1NQWxsaTlWZ1V6N2Vjbi1vUGRMY3UwakpWQUNUeEZMUzJSSXk0ZHgwOXlHaWFQZEVn?oc=5",
-     "source": "경인미래신문",
+     "id": "ca69fd6e9863",
+     "title": "경기도교육청, 학교 전기요금 전수 진단…연간 17억 4천만 원 절감 추진",
+     "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBEM2VkY1lFdzRKOFpSZ0ZOWWNBNUV1RHVFOHpIemYyaklDc3IzY1VBNzVEc0dQMWpGNzFvZ0ZCbEFlZlZ1b1dR?oc=5",
+     "source": "신문고뉴스",
      "published": "2026-12-16T21:54:43+09:00",
      "hot": [],
      "is_new": false,
-     "facts": {
-      "amount": "4,000만원"
-     },
+     "facts": {},
      "guides": [],
      "others": [
       {
@@ -5740,28 +6114,34 @@
        "published": "2026-12-15T17:01:51+09:00"
       },
       {
-       "title": "경기도교육청, 학교 전기요금 전수 진단…연간 17억 4천만 원 절감 추진",
-       "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBEM2VkY1lFdzRKOFpSZ0ZOWWNBNUV1RHVFOHpIemYyaklDc3IzY1VBNzVEc0dQMWpGNzFvZ0ZCbEFlZlZ1b1dR?oc=5",
-       "source": "신문고뉴스",
-       "published": "2026-12-15T17:00:00+09:00"
+       "title": "[위클리오늘] 경기교육청, 학교 전기요금 절감 추진",
+       "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBBRndfTl9WX2NodjBMSDFpY1NLeGMwSG1ycVZ5LWpSUnA0MkRzaGJsTVUteWZfM0U2b1FVNUpSUlpPRlgzbU52Nlk5cXZyUlRmQUF2M0ZoNUlsQ0dNZmNPbF9kUXJFa1FiMHFiUWRFWQ?oc=5",
+       "source": "위클리오늘",
+       "published": "2026-12-15T14:10:43+09:00"
       },
       {
-       "title": "경기도교육청, 학교 전기요금 연 17억 절감 가능···60억 추가 부담 확인",
-       "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1HTG9tUk1YNkVzWF9PUG1WaUg5NERCNjlVLS1ZNWNmU3JHeWRNWEJ6VTQzNWJKUlpmdHJ4X25QZkxhUGk1eHlKYlJGWE1qbXhuVkV3azRlNU40TllBYlF5WGdfN1hZS0pyLWlDdA?oc=5",
-       "source": "스마트비즈",
-       "published": "2026-12-15T15:10:38+09:00"
+       "title": "경기도교육청, 학교 전기요금 진단 연간 17억4000만 원 아낀다",
+       "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBPYWtYck9wbUp6NVRwTThZU1ZpMVJDNk1MOEFseWcxYzBCYXMwSy1BMk0tUFNLc1daUnFYeFNqaUxuVGZOS05TUTZHUQ?oc=5",
+       "source": "아이뉴스24",
+       "published": "2026-12-15T13:49:31+09:00"
       },
       {
-       "title": "경기도교육청, 학교 전기요금 연간 17억여원 절감 추진",
-       "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFB5Q2ptYjNlUVBtTElKUXJNanZSWk5TVG9PeVZKQU05Q21SZ09WMnNtbkFrb21SQmx1TWJkUFBZdzg5SVlBaW9od1l6TmZlbnFHNUx5cDl5dVE0UWJFdzlzTUNMNkNEd2c1?oc=5",
-       "source": "일간경기",
-       "published": "2026-12-15T11:27:06+09:00"
+       "title": "경기도교육청, 학교 전기요금 진단으로 연간 17억 원 아낀다",
+       "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBKTmRabU1taHNOX1E0NlNqNGFNRG5JaHNrMENBX3ZjX24zck93YWNFLVl6Z3FKYlhqZFh3V01ubXRxd3Exa29pYkMybS1ucFNXMC1HX2hlRWxOa3o0WHRMSTVBWVBHRjlUNEdqM2dn?oc=5",
+       "source": "데일리중앙",
+       "published": "2026-12-15T12:25:53+09:00"
       },
       {
-       "title": "경기도교육청, 학교 전기요금 연간 17억 4천만 원 절감 추진",
-       "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE0tQi1BUTgwdkdvbUJMaDVLTzUyUnpuTXdNM0U5RWtVa0RXZjNVS1lYVW1EYjZCN2pNS2pJVXFNeEJwZW4ySUEySjRYUjhIUQ?oc=5",
-       "source": "한국IT산업뉴스",
-       "published": "2026-12-15T09:14:30+09:00"
+       "title": "경기도교육청, 학교 전기요금 연 17억 아낀다",
+       "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE84TVFwd09rV1lEWGY4QjBWWUV3aWRBYlhsRHpmT3M2M0FFbXotRTQ5RkdmbjJfWDRxSFRRUEN4cHFpZHZtTlJoRXo5REZnUzRkM3JYQ1lNRGItOHhpQUtWVnZfNWJGMG1IQ3E4NtIBb0FVX3lxTE8zXzRaMHhjOUt0OUV2TVVhU1pWb192ek41TERHZDRjR19mMVRsdUp2MlZrTXRXcWVlNmpVeEN5cUE3TzRxTjVlTTVhWHJMbDB6U1VCSGRXMnFnSW9zYkV4TzJrR2l6RnJTUkFYQmI5aw?oc=5",
+       "source": "뉴스로드",
+       "published": "2026-12-15T10:53:22+09:00"
+      },
+      {
+       "title": "경기도교육청, 학교 전기요금 부담 낮춘다…연 17억 절감",
+       "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9pZ3kzNEVZOWNGaDdCeUo5MHJpVUZQSDZwQTJSLUxGaUNTSVBnQnFoTVU0aXpXVnExeE9SX1ROem8yOTJ2WkU0Y3g2eVJ3bmgtOU5CeXRJWFBMWWV0WEFmR21KanN3MjZSaUVuWWt3?oc=5",
+       "source": "국제뉴스",
+       "published": "2026-12-15T10:05:32+09:00"
       }
      ]
     },
@@ -5771,6 +6151,18 @@
      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9aX3dmLVBmLTU1VVdPVzgtYXlCWl9wclNLZ3dWT0tDNE5lV1BSX0JjdF8zN0pwNDlabWFCV2p6NE1rY29TOXVmTDA4QQ?oc=5",
      "source": "재경일보",
      "published": "2026-12-16T20:01:33+09:00",
+     "hot": [],
+     "is_new": false,
+     "facts": {},
+     "guides": [],
+     "others": []
+    },
+    {
+     "id": "2ca17b4ade3e",
+     "title": "[패트롤] 경기도교육청-경기도의회-경기신용보증재단-경기도",
+     "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE00SXp3TWVQS1FqTk9RM3diUlFtZklDYnBGMVpKN1NvY2Q4MmJQNzhnN0s2cU1iT0pKZ2E2SHBNYktxel93RFhaYTBzX3F2UEJJNjh3b2pRXzczQnNpbnpYQ1loYw?oc=5",
+     "source": "에너지경제신문",
+     "published": "2026-12-15T14:55:43+09:00",
      "hot": [],
      "is_new": true,
      "facts": {},
@@ -5783,6 +6175,18 @@
      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFAtVlkzYzRkb1ZTS0JXVDNVeEVnVldiaUpwSXZkS3lVdzJwak1fSmJlS296b3QxLUNkazF2RmVyZUo3M25IeTlpellUWQ?oc=5",
      "source": "재경일보",
      "published": "2026-12-15T10:48:15+09:00",
+     "hot": [],
+     "is_new": false,
+     "facts": {},
+     "guides": [],
+     "others": []
+    },
+    {
+     "id": "12a8d4076e87",
+     "title": "[이로운 정보] 한파 앞두고 꼭 챙겨야 할 '겨울철 에너지 혜택 4종'",
+     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBoalhrODdSZ0dMaFJKdlpjSlViMTd0cS1MeVRSbDhHZDlYYzAzWkQwcDVjanpXdGVZQnhnV3daYjhYZ3Z2dEZjb2lLS3g5bmZtN05weGx6NUFIWFJWVkRsT1ZTNnFEUQ?oc=5",
+     "source": "이로운넷",
+     "published": "2026-12-14T12:27:22+09:00",
      "hot": [],
      "is_new": false,
      "facts": {},
